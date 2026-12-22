@@ -214,7 +214,7 @@ test("on claude.ai the page asks Claude, and the checks arrive one by one", asyn
   const k = withSample(sample);
   k.connect();
   assert.equal(k.route, "claude");
-  const r = await k.ask(JOB, { onChecks: (c) => seen.push([...c].filter(Boolean).length) });
+  const r = await k.ask(JOB, { onChecks: (c) => { seen.push([...c].filter(Boolean).length); assert.ok([...c].every((x) => !x || x.note), "a check waits for its explanation"); } });
   assert.equal(r.level, 3);
   assert.deepEqual([...new Set(seen)], [0, 1, 2, 3, 4].filter((n) => seen.includes(n)));
   assert.ok(seen.includes(2));

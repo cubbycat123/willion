@@ -478,7 +478,8 @@ ${list.map((s, i) => `${i + 1}. ${s.replace(/[<>]/g, " ")}`).join("\n")}`;
       if (route === "server") raw = await post(job, signal);
       else if (route === "claude") {
         const { rules, task } = prompt(job);
-        raw = await claude(`${rules}\n\n${task}`, { signal, onText: ({ text }) => { const got = early(text); if (got && onChecks) onChecks(tidyChecks(got.checks, job)); } });
+        const show = ({ text }) => { const got = early(text); if (got && onChecks) onChecks(tidyChecks(got.checks, job).map((c) => (c && c.note ? c : null))); };      // a check without its note is only half here
+        raw = await claude(`${rules}\n\n${task}`, { signal, onText: show });
       } else throw fail("sampling_disabled");
       const r = tidy(raw, job);
       if (!r) throw fail("invalid_json");
