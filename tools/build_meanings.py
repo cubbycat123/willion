@@ -24,7 +24,7 @@ for line in read("meanings.txt").split("\n"):
 
 out, i, used = {"*": {}}, 0, set()
 for line in read("../data/fits.js").split("\n"):
-    found = re.match(r'(\d+): \{ why|  \d+: "([^"]*)"', line)
+    found = re.match(r'(\d+): \{|  (?:perfect|strong|basic|niche|unfit): "([^"]*)"', line)
     if found and found[1]: i = found[1]
     elif found:
         for word in found[2].split():

@@ -60,3 +60,12 @@ test("progress survives a reload, and damaged or blocked storage can't break the
   blocked.WS.store.save({ best: 99 });
   assert.equal(blocked.WS.store.read().best, 99);
 });
+
+test("results from earlier versions, scored another way, are left behind, but the sound setting is kept", () => {
+  const files = ["js/config.js", "js/sentences.js", "js/store.js"];
+  for (const [shelf, sound] of [[{ "wordsmith.v2": '{"sound":false,"best":480,"streak":3}' }, false], [{ "wordsmith.v1": '{"sound":false}' }, false], [{ "wordsmith.v2": '{"sound":true,"best":480}' }, true], [{}, true], [{ "wordsmith.v2": "{broken" }, true]]) {
+    const d = load(files, { localStorage: { getItem: (k) => shelf[k] ?? null, setItem() {} } }).WS.store.read();
+    assert.equal(d.sound, sound, JSON.stringify(shelf));
+    assert.equal(d.best + d.streak, 0);
+  }
+});

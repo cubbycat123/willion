@@ -9,7 +9,7 @@ import vm from "node:vm";
 import zlib from "node:zlib";
 import { promisify } from "node:util";
 import { fileURLToPath } from "node:url";
-import { MODEL, judge, ready } from "./judge.mjs";
+import { CATEGORIES, MODEL, judge, ready } from "./judge.mjs";
 
 const ROOT = fileURLToPath(new URL("..", import.meta.url));
 const PORT = Number(process.env.PORT || 3000);
@@ -51,7 +51,7 @@ function send(res, code, body) {
   res.end(json ? JSON.stringify(body) : body);
 }
 
-/* ---------- POST /api/judge  { id, word, given? }  ->  { valid, score, reaction } ---------- */
+/* ---------- POST /api/judge  { id, word, given? }  ->  { valid, category, reaction } ---------- */
 const rulings = new Map(), visits = new Map();
 function tooMany(req) {
   const who = (process.env.TRUST_PROXY && String(req.headers["x-forwarded-for"] || "").split(",")[0].trim()) || req.socket.remoteAddress;
@@ -71,7 +71,7 @@ async function rule(req, res) {
   const word = ask && typeof ask.word === "string" ? ask.word.toLowerCase().trim() : "";
   // Only our own sentences and a single plain word ever reach the model.
   if (!s || !/^[a-z][a-z'-]{0,29}$/.test(word)) return send(res, 400, { error: "need a sentence id and one word" });
-  const given = Number.isInteger(ask.given) && ask.given >= 0 && ask.given <= 100 ? ask.given : undefined;
+  const given = CATEGORIES.includes(ask.given) ? ask.given : undefined;
   const key = `${s.id} ${word} ${given ?? ""}`;
   if (!rulings.has(key)) {
     if (tooMany(req)) return send(res, 429, { error: "slow down" });

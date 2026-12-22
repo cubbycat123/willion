@@ -8,7 +8,7 @@
 
   WS.appeal = {
     get on() { return !!C.judgeEndpoint; },
-    /* Resolves to { valid, score, reaction } or null. `given` is the score, if the word already has one. */
+    /* Resolves to { valid, category, reaction } or null. `given` is the category, if the word already has one. */
     async ask(word, s, given) {
       if (!C.judgeEndpoint) return null;
       const stop = new AbortController(), timer = setTimeout(() => stop.abort(), C.judgeTimeoutMs);
@@ -22,7 +22,7 @@
         if (!res.ok) return null;
         const a = await res.json();
         if (!a || typeof a.valid !== "boolean") return null;
-        return { valid: a.valid, reaction: typeof a.reaction === "string" ? a.reaction.slice(0, 160) : "", score: typeof a.score === "number" ? a.score : undefined };
+        return { valid: a.valid, reaction: typeof a.reaction === "string" ? a.reaction.slice(0, 160) : "", category: WS.TIERS.some((t) => t.id === a.category) ? a.category : undefined };
       } catch (e) {
         return null;
       } finally {

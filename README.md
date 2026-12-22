@@ -1,8 +1,8 @@
 # Wordsmith
 
-A daily word game that helps you learn English. You get a sentence with one word missing and 20 seconds to fill the blank. The word that makes the most sense scores highest, so a simple word can score 100 and a rare one earns nothing extra. Five rounds a day, plus endless practice.
+A daily word game that helps you learn English. You get a sentence with one word missing and 20 seconds to fill the blank. Simple words count, but the game asks you to do better: "sad" gets 70 points, and "melancholy", a strong word that fits exactly, gets 100. Five rounds a day, plus endless practice.
 
-After each round you see why your word worked or didn't, what it means, and the words that fit best.
+After each round you see what your word means and why it got its category, with three perfect words on one tab and three basic ones on another.
 
 ## Play it
 
@@ -36,16 +36,18 @@ Everything is in `js/config.js`.
 
 1. **Is it a word?** The dictionary holds about 118,000 words with their parts of speech. Misspelled words are corrected (see below). British and American spellings count the same.
 2. **Is it the right part of speech?** An adverb in a verb slot is refused, and so is a verb in the wrong tense.
-3. **Does it make sense here?** Each sentence has its own list of words that fit it (`data/fits.js`).
-4. **How well does it fit?** Every word on the list has a score from 0 to 100. The best words are the ones a fluent speaker would use.
+3. **Does it make sense here?** Each sentence has its own list of words that can go in the blank (`data/fits.js`).
+4. **Which category is it in?** The list says that too. There are five, and each is worth a fixed number of points. The examples are for "The violin played a ___ tune in the rain."
 
-| Score | Level | What it means |
-| --- | --- | --- |
-| 0 to 20 | Barely Fits | The grammar works, but the meaning is strange |
-| 21 to 45 | Sounds Odd | People would understand it, but nobody would say it |
-| 46 to 70 | Makes Sense | Correct, but too general, too formal or not quite right |
-| 71 to 89 | Sounds Natural | A fluent speaker could say it |
-| 90 to 100 | Perfect Fit | Just what a fluent speaker would say |
+| Category | Points | What it means | Example |
+| --- | --- | --- | --- |
+| Perfect | 100 | A strong word that fits exactly | melancholy |
+| Strong | 85 | A good, clear word that is almost perfect | gloomy |
+| Basic | 70 | A simple word. It works, but you can do better | sad |
+| Too Niche | 60 | It fits, but very few people use it | lugubrious |
+| Doesn't Fit | 60 | The grammar works, but the meaning is wrong | hungry |
+
+If you run out of time, the round is worth 0.
 
 The judge also explains mistakes that learners often make: "runned" and "ran", "bored" and "boring", "angry" and "angrily", "fast" and "quickly".
 
@@ -97,16 +99,16 @@ Claude only ever sees one of the game's own sentences and a single typed word.
 and answers with this (only `valid` is required):
 
 ```json
-{ "valid": true, "score": 74, "reaction": "One line from the judge, in simple English." }
+{ "valid": true, "category": "strong", "reaction": "One line from the judge, in simple English." }
 ```
 
-If the game has already scored the word, the request also has `"given"` with that score. Then only the reaction is used.
+The category is `perfect`, `strong`, `basic`, `niche` or `unfit`. If the game has already accepted the word, the request also has `"given"` with its category. Then only the reaction is used.
 
 ## Add a sentence
 
-Copy a block in `js/sentences.js` and give it a new `id`. It works straight away, accepting any word with the right part of speech, but every word gets a middling score until you grade some.
+Copy a block in `js/sentences.js` and give it a new `id`. It works straight away: any word with the right part of speech is accepted as Basic, Strong or Too Niche. Nothing can be Perfect until you sort some words for it.
 
-1. Grade the words you can think of in `tools/fit_grades.txt`, best ones first. Four or more should score 90 or higher, because the game shows those as "Words that fit best".
+1. List its words in `tools/categories.txt`, best ones first. Give it at least four Perfect and four Basic words, because the game shows three of each after a round and leaves out the player's own.
 2. Write what those words mean in `tools/meanings.txt`.
 3. Rebuild:
 
@@ -114,21 +116,25 @@ Copy a block in `js/sentences.js` and give it a new `id`. It works straight away
 python3 tools/build_fits.py && python3 tools/build_meanings.py
 ```
 
-Once a sentence has a list, words that aren't on it are refused, so be generous. The included sentences have between 500 and 5,700 each.
+Once a sentence has a list, words that aren't on it are refused, so be generous. The included sentences accept between 500 and 4,500 words each.
 
 New sentences change which ones fall on which day.
 
-## Change a score, a meaning or a ruling
+## Change a category, a meaning or a ruling
 
-Each of these is a line in a text file. Rebuild afterwards with the command above.
+Each of these is a line in a text file. The number is the sentence's `id`. Rebuild afterwards with the command above.
 
 | To change | Edit | Example |
 | --- | --- | --- |
-| How well a word fits | `tools/fit_grades.txt` | `1 98: crawled scrambled jumped` |
-| Why it lost points | the same line, with a letter (the top of the file lists them) | `2 56 f: ambulated perambulated` |
+| Which category a word is in | `tools/categories.txt` | `1 perfect: scrambled clambered scurried` |
+| Which words are simple, or too rare, in every sentence | `tools/basic_words.txt`, `tools/rare_words.txt` | `past: walked moved went` |
+| Which stronger word the judge offers | `tools/better_words.txt` | `1 climbed>clambered crawled>crept` |
+| Why a word lost points | `tools/fit_grades.txt`, with a letter (the top of the file lists them) | `1 48 f: departed exited` |
 | What a word means | `tools/meanings.txt` | `crept: moved slowly and quietly, so nobody would notice` |
 | What it means in one sentence only | the same file, with the sentence's number | `16 made: “made his way” means moved forward` |
 | Whether a word is accepted | the end of `tools/sense_by_hand.txt` | `1 yes: orbited` or `1 no: orbited` |
+
+The first nine Perfect words of a sentence are the ones players are shown as examples, so put the most useful ones there.
 
 A word the judge has never heard of isn't in the dictionary yet. Add it to `tools/extra_words.json` and rebuild the dictionary first (see below).
 
@@ -138,7 +144,7 @@ A word the judge has never heard of isn't in the dictionary yet. Add it to `tool
 npm install && npm test
 ```
 
-They cover the judge, the scores and meanings, the daily deal, saved progress and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
+They cover the judge, the categories and meanings, the daily deal, saved progress and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
 
 ## Rebuild the word data
 
@@ -146,14 +152,18 @@ You only need this to change the dictionary itself. Build the dictionary first a
 
 `tools/build_lexicon.py` makes `data/lexicon.js`. It needs `pip install wordfreq lemminflect` and a folder with WordNet 3.1, the CMU Pronouncing Dictionary and the npm packages `wordlist-english`, `naughty-words` and `cuss`. The top of the file shows the layout. Swear words are left out; only their hashes ship, so the judge doesn't take them for typos.
 
-`tools/build_fits.py` makes `data/fits.js`. The scores come from two files next to it:
+`tools/build_fits.py` makes `data/fits.js`. It puts each word in a category with these files:
 
 | File | What is in it |
 | --- | --- |
-| `fit_grades.txt` | About 10,600 grades that Claude gave while building the game. This is the one to edit |
-| `fit_learned.txt` | Everything else, worked out from the graded words closest in meaning. Never above 79, so only a graded word can be a perfect fit |
+| `categories.txt` | About 4,500 rulings, sentence by sentence. This is the one to edit |
+| `basic_words.txt` | About 2,100 simple words. One that fits is Basic |
+| `rare_words.txt` | About 2,300 words few people use. One that would fit is Too Niche |
+| `better_words.txt` | The stronger word to offer for a simpler one that means nearly the same |
+| `fit_grades.txt` | How well about 10,800 words fit, from 0 to 100. Players never see this number. A word that scores too low is Doesn't Fit |
+| `fit_learned.txt` | The same for all other words, worked out from the graded ones closest in meaning |
 
-Which words are accepted at all comes from five more. Where they disagree, the higher one wins:
+Which words are accepted at all comes from five more files. Where they disagree, the higher one wins:
 
 | File | What is in it |
 | --- | --- |
@@ -163,6 +173,6 @@ Which words are accepted at all comes from five more. Where they disagree, the h
 | `sense_learned.txt` | Rarer words, judged by a classifier trained on the rulings above |
 | `sense_scores.tsv` | Everything else: how strongly a small language model, Qwen3-8B, agreed that the finished sentence works |
 
-`tools/build_meanings.py` makes `data/meanings.js` from `meanings.txt`, about 1,600 short meanings that Claude wrote in simple English.
+`tools/build_meanings.py` makes `data/meanings.js` from `meanings.txt`, short meanings for about 2,260 words in simple English.
 
-Sources and licenses are in [CREDITS.md](CREDITS.md).
+Claude sorted and graded the words and wrote the meanings while building the game. Sources and licenses are in [CREDITS.md](CREDITS.md).

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <title>Wordsmith</title>
-<meta name="claude:search" content="Wordsmith is a daily word game for people learning English. Players see a sentence with a missing word and a 20-second clock, and type the word that fits best. Simple, natural words score highest, out of 100. After every round the game shows the best words with short meanings and explains mistakes in plain English. Five rounds a day, endless practice, streaks and an emoji scorecard to share.">
-<meta name="description" content="Learn English one sentence at a time. Fill in the blank with the word that fits best. Five sentences a day, 20 seconds each.">
+<meta name="claude:search" content="Wordsmith is a daily word game for people learning English. Players see a sentence with a missing word and a 20-second clock, and type the strongest word that fits. Each word gets a category: Perfect, Strong, Basic, Too Niche or Doesn't Fit. Simple words are accepted, and the game offers a stronger one. After every round it shows perfect words and basic words with short meanings, and explains mistakes in plain English. Five rounds a day, endless practice, streaks and an emoji scorecard to share.">
+<meta name="description" content="Learn English one sentence at a time. Fill in the blank with the strongest word that fits. Five sentences a day, 20 seconds each.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4553d' d='M2 20h5v10H2z'/%3E%3Cpath fill='%2358b6f5' d='M8 15h5v15H8z'/%3E%3Cpath fill='%236b2d73' d='M14 10h5v20h-5z'/%3E%3Cpath fill='%2315141b' d='M20 6h5v24h-5z'/%3E%3Cpath fill='%23ffc526' d='M26 2h5v28h-5z'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4553d' d='M2 21h6v9H2z'/%3E%3Cpath fill='%2358b6f5' d='M9.300 15h6v15h-6z'/%3E%3Cpath fill='%2315141b' d='M16.700 8.500h6V30h-6z'/%3E%3Cpath fill='%23ffc526' d='M24 2h6v28h-6z'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,10 +16,10 @@
 
 <svg class="sprite" aria-hidden="true">
   <symbol id="t0" viewBox="0 0 48 48"><path fill="currentColor" d="M18 2h12v5H18z"/><path fill="currentColor" d="M37.500 8.500l4 4-3 3-4-4z"/><circle cx="24" cy="27" r="18" fill="currentColor"/><path d="M24 16v11l7 5" fill="none" stroke="var(--hole)" stroke-width="3.600" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="t1" viewBox="0 0 48 48"><path d="M13.500 17.500c0-6.300 4.700-10.500 10.800-10.500s10.700 4 10.700 10c0 8-9.700 7.800-9.700 16" fill="none" stroke="currentColor" stroke-width="8.400"/><circle cx="25.200" cy="41.600" r="5" fill="currentColor"/></symbol>
-  <symbol id="t2" viewBox="0 0 48 48"><path fill="currentColor" d="M7 15h29v29H7z"/><circle cx="21.500" cy="10.500" r="6.500" fill="currentColor"/><circle cx="40.500" cy="29.500" r="6.500" fill="currentColor"/><circle cx="11" cy="29.500" r="5.800" fill="var(--hole)"/><circle cx="21.500" cy="40" r="5.800" fill="var(--hole)"/></symbol>
-  <symbol id="t3" viewBox="0 0 48 48"><path fill="currentColor" d="M24 2C14.300 2 7.500 8.900 7.500 17.800c0 6 3 9.700 6.100 13.100 1.700 1.900 2.700 3.300 2.900 5.600h15c.2-2.300 1.200-3.700 2.900-5.600 3.100-3.400 6.100-7.100 6.100-13.100C40.500 8.900 33.700 2 24 2z"/><path fill="currentColor" d="M16.500 38.500h15V42h-15zM19.500 44h9v2.500h-9z"/><path d="M17.500 19l6.500 5.500 6.500-5.500M24 24.500v12" fill="none" stroke="var(--hole)" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="t4" viewBox="0 0 48 48"><path fill="currentColor" d="M8.500 5h31A5.500 5.500 0 0145 10.500v20a5.500 5.500 0 01-5.500 5.500H25L13 45.500V36H8.500A5.500 5.500 0 013 30.500v-20A5.500 5.500 0 018.500 5z"/><circle cx="14" cy="20.500" r="3.200" fill="var(--hole)"/><circle cx="24" cy="20.500" r="3.200" fill="var(--hole)"/><circle cx="34" cy="20.500" r="3.200" fill="var(--hole)"/></symbol>
+  <symbol id="t1" viewBox="0 0 48 48"><path fill="currentColor" d="M7 15h29v29H7z"/><circle cx="21.500" cy="10.500" r="6.500" fill="currentColor"/><circle cx="40.500" cy="29.500" r="6.500" fill="currentColor"/><circle cx="11" cy="29.500" r="5.800" fill="var(--hole)"/><circle cx="21.500" cy="40" r="5.800" fill="var(--hole)"/></symbol>
+  <symbol id="t2" viewBox="0 0 48 48"><path d="M13.500 17.500c0-6.300 4.700-10.500 10.800-10.500s10.700 4 10.700 10c0 8-9.700 7.800-9.700 16" fill="none" stroke="currentColor" stroke-width="8.400"/><circle cx="25.200" cy="41.600" r="5" fill="currentColor"/></symbol>
+  <symbol id="t3" viewBox="0 0 48 48"><path fill="currentColor" d="M8.500 5h31A5.500 5.500 0 0145 10.500v20a5.500 5.500 0 01-5.500 5.500H25L13 45.500V36H8.500A5.500 5.500 0 013 30.500v-20A5.500 5.500 0 018.500 5z"/><circle cx="14" cy="20.500" r="3.200" fill="var(--hole)"/><circle cx="24" cy="20.500" r="3.200" fill="var(--hole)"/><circle cx="34" cy="20.500" r="3.200" fill="var(--hole)"/></symbol>
+  <symbol id="t4" viewBox="0 0 48 48"><path fill="currentColor" d="M24 2C14.300 2 7.500 8.900 7.500 17.800c0 6 3 9.700 6.100 13.100 1.700 1.900 2.700 3.300 2.900 5.600h15c.2-2.300 1.200-3.700 2.900-5.600 3.100-3.400 6.100-7.100 6.100-13.100C40.500 8.900 33.700 2 24 2z"/><path fill="currentColor" d="M16.500 38.500h15V42h-15zM19.500 44h9v2.500h-9z"/><path d="M17.500 19l6.500 5.500 6.500-5.500M24 24.500v12" fill="none" stroke="var(--hole)" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="t5" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21.500" fill="currentColor"/><circle cx="24" cy="24" r="15.200" fill="var(--hole)"/><circle cx="24" cy="24" r="9.600" fill="currentColor"/><circle cx="24" cy="24" r="3.800" fill="var(--hole)"/></symbol>
   <symbol id="i-on" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4 4 0 010 6M18 6.500a7.700 7.700 0 010 11"/></symbol>
   <symbol id="i-off" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5"/></symbol>
@@ -48,7 +48,7 @@
       <p class="demo">Grandma <span class="blank"><b id="demoWord"></b></span> across the dance floor.</p>
     </div>
     <div class="front">
-      <p class="pitch">Learn English one sentence at a time. <span>Fill in the blank with the word that fits best. You have <i data-seconds>20</i> seconds.</span></p>
+      <p class="pitch">Learn English one sentence at a time. <span>Fill in the blank with the strongest word that fits. You have <i data-seconds>20</i> seconds.</span></p>
       <div class="actions">
         <button type="button" class="btn" id="playDaily">Play Daily <span>(5 Rounds)</span></button>
         <button type="button" class="btn ghost" id="playEndless">Endless Practice</button>
@@ -92,11 +92,8 @@
     <div class="scene t0" id="scene">
       <div class="stack" id="stack" aria-hidden="true"></div>
       <div class="rail" id="rail" aria-hidden="true"></div>
-      <p class="tag" id="tag" aria-hidden="true"><span id="tagWord"></span><b id="tagScore">0</b></p>
-      <div class="readout" aria-hidden="true">
-        <p class="word" id="rWord"></p>
-        <p class="score" id="rScore">0</p>
-      </div>
+      <p class="tag" id="tag" aria-hidden="true"><span id="tagWord"></span></p>
+      <p class="word" id="rWord" aria-hidden="true"></p>
       <button type="button" class="icon corner" data-act="sound" aria-label="Sound effects"><svg><use href="#i-on"/></svg></button>
     </div>
     <div class="card" id="card">
@@ -106,10 +103,14 @@
         <p class="note" id="rNote" hidden></p>
         <p class="finished" id="rSentence"></p>
         <p class="gloss" id="rMine" hidden></p>
-        <section class="best">
-          <h2 id="rBestTitle">Words that fit best</h2>
-          <div class="gloss" id="rBest"></div>
-        </section>
+        <div class="tabs" role="tablist" aria-label="Words for this sentence">
+          <button type="button" role="tab" id="tab-perfect" aria-controls="list-perfect" aria-selected="true"><span class="tile t5"><svg aria-hidden="true"><use href="#t5"/></svg></span>Perfect words</button>
+          <button type="button" role="tab" id="tab-basic" aria-controls="list-basic" aria-selected="false" tabindex="-1"><span class="tile t3"><svg aria-hidden="true"><use href="#t3"/></svg></span>Basic words</button>
+        </div>
+        <div class="lists">
+          <div class="gloss" role="tabpanel" id="list-perfect" aria-labelledby="tab-perfect"></div>
+          <div class="gloss off" role="tabpanel" id="list-basic" aria-labelledby="tab-basic"></div>
+        </div>
         <p class="common">Most common answer: <b id="rCommon"></b></p>
       </div>
       <div class="foot">
@@ -144,15 +145,11 @@
 <dialog id="help" aria-labelledby="helpTitle">
   <div class="helpHead"><h2 id="helpTitle">How to play</h2><button type="button" class="icon" data-act="closeHelp" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
   <p>Read the sentence and type one word for the blank. You have <i data-seconds>20</i> seconds.</p>
-  <p>The best answer is the word a fluent speaker would use. It doesn’t have to be long or rare. “Ran” can score 100.</p>
-  <table>
-    <caption class="sr">What the scores mean</caption>
-    <thead><tr><th scope="col">Score</th><th scope="col">How well your word fits</th></tr></thead>
-    <tbody id="scale"></tbody>
-  </table>
+  <p>Simple words work, but a strong word that fits exactly scores more. Try this sentence: “The violin played a <span class="gap"></span> tune in the rain.”</p>
+  <ul class="recap" id="scale" aria-label="What different words score in this sentence"></ul>
   <p>If a word can’t go in the blank, the judge tells you why. The clock keeps running, so try another word, or press Submit to use the one the judge suggests.</p>
   <p>Small spelling mistakes are corrected for you. When time runs out, the word in the box is your answer.</p>
-  <p>After each round, you see the words that fit best and what they mean. Play the daily game every day to keep your streak. You can practice as much as you like.</p>
+  <p>After each round, you can read perfect words and basic words for the sentence, and what they mean. Play the daily game every day to keep your streak. You can practice as much as you like.</p>
   <p class="small">The percentages for common answers are simulated. <span id="judgeNote">The judge is built in and works offline.</span></p>
 </dialog>
 

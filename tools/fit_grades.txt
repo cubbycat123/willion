@@ -2,6 +2,7 @@
 #   sentence  score  [reason]: words
 # 90+ is what a fluent speaker would say. A short, everyday word can score 100. A rare word gets nothing extra.
 # Reasons, used to explain a lower score:  p too general   f formal or old-fashioned   u rarely used   c needs "a" or "an"   r repeats the sentence
+#          h says when, how often or how sure, but not how (only counts for adverbs)
 # Words that are not listed get a score from the listed words closest in meaning (see build_fits.py).
 
 # 1 The raccoon ___ out of the recycling bin at 2 a.m.
@@ -520,7 +521,8 @@
 13 46 f: stolid phlegmatic inexpressive
 13 22: smart fast loud hungry beautiful
 13 75: surprised concerned
-13 63: interested afraid crazy fixed unbothered
+13 63: interested crazy fixed unbothered
+13 0: afraid
 13 54: broken sick mad comfortable natural proud wild cool drunk white emotional quiet funny patient
 13 46: missing aware sorry sure clear dark deep crying negative evil honest careful critical impossible solid weak simple slow similar fine frank glad new kind tough
 13 34: clean awesome sweet strong mental lovely terrible blue dying
@@ -717,28 +719,28 @@
 17 70: nothing war stress pain suffering
 17 62: violence fear drama nonsense waste trouble depression anxiety trauma danger
 17 60 c: failure joke crisis riot flood
+17 50 c: marsh spectacle bayou wetland jumble ruckus lagoon tempest morass meltdown bloodbath debacle cataclysm deluge pantomime massacre storm battle battlefield dump wreck struggle breakdown siege carnival void pit fight bust pond clash
 17 52: death poison conflict collapse noise dirt anger theater theatre rage laughter liquid entertainment
-17 43: hate cold rain heaven adventure tears excitement hunger sweat paradise dark damage storm fighting pollution survival pit happiness crazy
+17 43: hate cold rain heaven adventure tears excitement hunger sweat paradise dark damage fighting pollution survival happiness crazy
 17 26: art poetry fiction shame buzz ink
 17 82: craziness
 17 68: agony discomfort disruption
 17 64: doom swamp
 17 62: distress frustration
 17 58: discord flooding turbulence
-17 56: circus defeat embarrassment marsh meltdown spectacle
+17 56: circus defeat embarrassment
 17 54: apocalypse dread slaughter
 17 52: inconvenience
-17 50: desperation disgust massacre poop
+17 50: desperation disgust poop
 17 48: sorrow uncertainty unrest
 17 46: badness emptiness junk sewage stew
-17 44: bust
 17 42: din fog
 17 40: pudding
 17 38: awesomeness blackness blur brutality crises cruelty decay demolition diarrhea disasters dissolution fury hardship hostility humiliation instability loss mash nausea negativity poo riots starvation stink stupidity suspense tension warfare
 17 34: parody
-17 32: ashes battle bitterness blackout brawl carnival combat debris degradation distortion flop glamor glory grease grief horrors irony litter loneliness magic meanness menace misunderstanding nightmares opera oppression perfection piracy pulp regret remorse revolt revolution rot satire screams scum sensation shouts tar tyranny vengeance void vomit wilderness wonderland
+17 32: ashes bitterness blackout brawl combat debris degradation distortion flop glamor glory grease grief horrors irony litter loneliness magic meanness menace misunderstanding nightmares opera oppression perfection piracy pulp regret remorse revolt revolution rot satire screams scum sensation shouts tar tyranny vengeance vomit wilderness wonderland
 17 30: gravy
-17 26: chill cinema coolness demise distraction exhaustion famine glitter graveyard maze mob pile rebellion romance sauce scare siege underworld uprising
+17 26: chill cinema coolness demise distraction exhaustion famine glitter graveyard maze mob pile rebellion romance sauce scare underworld uprising
 17 22: plague sickness
 17 20: confinement drowning fatigue scrap
 17 14: wartime
@@ -1050,8 +1052,9 @@
 24 71: abuse trouble opposition threats discussion attacks emotion
 24 64: problems comments action division discussions appeals emotions war challenges concern concerns demands horror
 24 55 c: scandal dispute complaint war-of-words
+24 50 c: yell critique uprising rift chant schism crackdown meltdown melee eruption heckle insurgency laugh scream shout clash battle breakdown explosion boo upsurge farce
 24 54: conversation stress jokes incidents destruction revenge interest passion surprise crying activity crisis
-24 44: crime danger comedy dialogue worry worries terror singing injuries regret struggle cry laugh
+24 44: crime danger comedy dialogue worry worries terror singing injuries regret struggle cry
 24 32: murder relief pain reform pride
 24 86: madness
 24 80: disappointment
@@ -1064,10 +1067,10 @@
 24 62: bitterness buzz contempt despair friction fuss objection speculation tensions yells
 24 58: dislike surprize
 24 56: cries divisions rivalry roaring suspicion
-24 54: accusation activism arrogance bashing battles brutality critique debating defiance demonstrations desperation disrespect embarrassment fallout harassment insecurity intolerance meanness negativity prejudice rejection retaliation rift scrutiny solidarity uprising venom
-24 52: allegations din distress eruption turbulence
-24 46: anxiety doubts exodus meltdown
-24 38: arguing assaults attitudes blame breakdown collapse combat competition contention crises cruelty demand denial disasters distraction explosion explosions gossip horrors humiliation hype hypocrisy inquiries instability intervention interventions misery noises passions patriotism recession remorse revolution sanctions sarcasm scandals surge suspense suspicions sympathy threat thunder trolls troubles uncertainty vengeance warfare wars whining
+24 54: accusation activism arrogance bashing battles brutality debating defiance demonstrations desperation disrespect embarrassment fallout harassment insecurity intolerance meanness negativity prejudice rejection retaliation scrutiny solidarity venom
+24 52: allegations din distress turbulence
+24 46: anxiety doubts exodus
+24 38: arguing assaults attitudes blame collapse combat competition contention crises cruelty demand denial disasters distraction explosions gossip horrors humiliation hype hypocrisy inquiries instability intervention interventions misery noises passions patriotism recession remorse revolution sanctions sarcasm scandals surge suspense suspicions sympathy threat thunder trolls troubles uncertainty vengeance warfare wars whining
 24 34: looting publicity
 24 32: flames
 24 30: agony amusement atmosphere banter creativity crimes curiosity discourse distractions doubt dread echoes entertainment envy fears greed grief hardship hassle humor hunger injustice jealousy justice laughing laughs nostalgia persecution rant resignation romance shame sickness sobbing sorrow spite stupidity teasing trauma videos vomiting wrestling
@@ -1131,3 +1134,4 @@
 * 15: racist sexist homophobic incestuous masturbatory pornographic whorish erotically eroticism arousal arousing sexualized perverted oriental
 * 40 u: queer queerly gayly gay
 * 60: homicidal psychopathic sexy
+* 45 h: only really never sometimes usually earlier certainly clearly indeed previously twice surely hopefully frequently normally typically barely occasionally lastly simultaneously briefly practically seemingly temporarily technically nonetheless presently interestingly undoubtedly famously routinely admittedly incidentally often definitely forever notably inevitably exactly originally ultimately merely nevertheless virtually subsequently fortunately unfortunately consequently ironically seldom nearly luckily thankfully always next specifically somehow rarely recently truly still initially coincidentally understandably crucially doubtless habitually infamously reputedly oftentimes ordinarily unsurprisingly definitively unquestionably customarily supposedly ostensibly allegedly apparently evidently presumably arguably possibly probably perhaps maybe almost just even already yet soon now then later thrice daily weekly formerly obviously lately shortly generally mostly mainly additionally likewise regardless accordingly conversely paradoxically

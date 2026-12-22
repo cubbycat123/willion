@@ -6,7 +6,7 @@
   const root = document.documentElement;
   const SENTENCE = Object.fromEntries(window.WS_SENTENCES.map((s) => [s.id, s]));
   const BLANK = "______", LEAD = 550;     // ms before the clock starts, so the sentence can land first
-  const twoLines = (name) => [name.slice(0, name.lastIndexOf(" ")), name.slice(name.lastIndexOf(" ") + 1)];
+  const twoLines = (name) => [name.split(" ").slice(0, -1).join(" "), name.split(" ").pop()];
   const LEVEL = ["Out of Time"].concat(WS.TIERS.map((t) => t.name)).map(twoLines);
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const touch = matchMedia("(pointer: coarse)");
@@ -28,7 +28,7 @@
   const svg = (id, cls) => `<svg${cls ? ` class="${cls}"` : ""} aria-hidden="true"><use href="#${id}"/></svg>`;
   const tile = (t) => { const n = el("span", "tile t" + t); n.innerHTML = svg("t" + t); return n; };
   const totalOf = (rounds) => rounds.reduce((sum, r) => sum + r.score, 0);
-  const rankOf = (rounds) => WS.tierOf(Math.round(totalOf(rounds) / rounds.length));
+  const rankOf = (rounds) => WS.rankOf(totalOf(rounds) / rounds.length);
   const persist = () => { if (game && game.mode === "daily") D.save({ game }); };
 
   function show(name) {
@@ -65,7 +65,8 @@
     if (need > room) node.style.fontSize = Math.floor((parseFloat(getComputedStyle(node).fontSize) * room) / need * 10) / 10 + "px";
   }
   function bookHtml(t, extra) {
-    return `<div class="book t${t}">${extra || ""}${svg("t" + t, "mark")}<p class="lock"><span>${LEVEL[t][0]}</span><b>${LEVEL[t][1]}</b></p></div>`;
+    const [first, last] = LEVEL[t];
+    return `<div class="book t${t}">${extra || ""}${svg("t" + t, "mark")}<p class="lock${first ? " two" : ""}">${first ? `<span>${first}</span>` : ""}<b>${last}</b>${t ? `<small>${WS.TIERS[t - 1].points} points</small>` : ""}</p></div>`;
   }
 
   /* ---------- how much screen the keyboard leaves us ---------- */
@@ -89,22 +90,22 @@
   if (window.visualViewport) { visualViewport.addEventListener("resize", onResize); visualViewport.addEventListener("scroll", onResize); }
 
   /* ---------- title ---------- */
-  // One word per level: the plain, exact word wins, and the long, rare one doesn't.
-  const DEMO = [["melted", 14], ["perambulated", 41], ["went", 64], ["moved", 80], ["danced", 98]];
+  // One word per category, lowest first
+  const DEMO = ["melted", "perambulated", "danced", "swayed", "twirled"];
   let demoTimer = 0;
   function demo(i) {
     clearTimeout(demoTimer);
     const p = $("poster");
     if (!p.dataset.ready) {
       p.dataset.ready = "1";
-      $("posterStack").innerHTML = DEMO.map(([, n], k) => bookHtml(k + 1).replace("</p></div>", `</p><b class="pts">${n}</b></div>`)).join("");
+      $("posterStack").innerHTML = DEMO.map((_, k) => bookHtml(k + 1)).join("");
     }
     const put = (k) => {
       p.className = "poster t" + (k + 1);
       $("posterStack").style.setProperty("--n", k);
     };
-    if (calm.matches) { put(4); $("demoWord").textContent = DEMO[4][0]; return; }
-    const word = DEMO[i][0], out = $("demoWord");
+    if (calm.matches) { put(4); $("demoWord").textContent = DEMO[4]; return; }
+    const word = DEMO[i], out = $("demoWord");
     let n = 0;
     const type = () => {
       if (screen !== "title") return;
@@ -318,8 +319,7 @@
   function outOfTime(typed, r) {
     const word = typed.toLowerCase();
     if (r && r.suggest && (r.reason === "typo" || r.suggest.startsWith(word))) return finish(J.rule(r.suggest, round.s, round.ctx, word));
-    const line = typed ? `Time’s up. “${J.cap(word)}” doesn’t fit here, but “${WS.best(round.s, 1)[0]}” does.` : J.blank(round.s, round.ctx.used);
-    finish({ ok: false, word, score: 0, tier: 0, reaction: line });
+    finish({ ok: false, word, score: 0, tier: 0, reaction: J.blank(round.s, round.ctx.used, word) });
   }
 
   /* The LLM judge, if there is one, hears every refusal. The clock waits for it. */
@@ -357,15 +357,14 @@
 
   /* ---------- reveal ---------- */
   function reveal(rec, ruling) {
-    const s = SENTENCE[rec.id], scene = $("scene"), card = $("card");
-    if (!$("rail").firstChild) {
-      $("stack").innerHTML = [0, 1, 2, 3, 4, 5].map((t) => bookHtml(t, t === 5 ? '<div class="rays"></div>' : "")).join("");
-      $("rail").innerHTML = WS.TIERS.slice().reverse().map((t) => `<i class="t${t.n}" style="flex:${t.max - t.min + 1} 1 0">${svg("t" + t.n)}</i>`).join("") + '<b id="needle"></b>';
-    }
+    const s = SENTENCE[rec.id], scene = $("scene"), card = $("card"), low = rec.tier === 2 ? 2 : 1;
+    // The way up. Too Niche and Doesn't Fit are the same level, so a word only ever passes one of them.
+    const path = [0].concat([low, 3, 4, 5].slice(0, Math.max(rec.tier && 1, rec.tier - 1)));
+    $("stack").innerHTML = path.map((t) => bookHtml(t, t === 5 ? '<div class="rays"></div>' : "")).join("");
+    $("rail").innerHTML = [5, 4, 3, low].map((t) => `<i class="t${t}">${svg("t" + t)}</i>`).join("") + '<b id="needle"></b>';
     show("reveal");
     card.classList.remove("up");
     scene.className = "scene t0";
-    document.querySelectorAll("#stack .home").forEach((b) => b.classList.remove("home"));
 
     const word = $("rWord");
     word.textContent = rec.word;
@@ -377,22 +376,25 @@
     $("rNote").hidden = !rec.note;
     const top = WS.crowdOf(s)[0];
     $("rCommon").textContent = `${top.word} — ${top.pct}%`;
-    // What there is to learn: the player's word, and the words that fit best
+    // What there is to learn: the player's word, the strong words that fit exactly and, on a tab of their own, the simple ones that work
     gloss($("rMine"), s.id, rec.word).hidden = !rec.ok || !WS.meaning(s.id, rec.word);
-    $("rBestTitle").textContent = rec.tier === 5 ? "More words that fit" : "Words that fit best";
-    $("rBest").textContent = "";
-    WS.best(s, 3, rec.ok ? rec.word : "").forEach((w) => $("rBest").append(gloss(el("p"), s.id, w)));
+    TABS.forEach((c) => {
+      $("list-" + c).textContent = "";
+      WS.words(s, c, 3, rec.word).forEach((w) => $("list-" + c).append(gloss(el("p"), s.id, w)));
+    });
+    openTab("perfect");
+    document.querySelector(".tabs").hidden = !$("list-perfect").firstChild;      // a new sentence whose words nobody has sorted yet
     $("next").textContent = game.rounds.length < game.ids.length ? "Next Round" : "See Results";
     $("leave").hidden = game.rounds.length >= game.ids.length;
     $("leave").textContent = game.mode === "daily" ? "Finish Later" : "End Practice";
     $("rSay").textContent = "";
 
-    climb = { rec, game, landed: false, t0: performance.now(), length: rec.score ? 850 + 25 * rec.score : 500, tier: 0, pts: -1, beep: 0 };
+    climb = { rec, game, path, landed: false, t0: performance.now(), length: rec.tier ? 850 + 640 * (path.length - 1) : 500, tier: 0, beep: 0 };
     layoutReveal();
     const mine = climb;
     // With an LLM judge on hand, a made-to-measure line can arrive while the levels go by.
     if (rec.ok && ruling && WS.appeal.on && !ruling.appealed) {
-      WS.appeal.ask(J.keyOf(rec.word), s, rec.score).then((a) => {
+      WS.appeal.ask(J.keyOf(rec.word), s, WS.TIERS[rec.tier - 1].id).then((a) => {
         if (!a || !a.valid || !a.reaction || climb !== mine || mine.landed) return;
         rec.line = J.nice(a.reaction);
         $("rLine").textContent = rec.line;
@@ -403,54 +405,63 @@
     raf = requestAnimationFrame(step);
   }
 
+  const TABS = ["perfect", "basic"];
+  function openTab(name, focus) {
+    TABS.forEach((c) => {
+      const on = c === name, b = $("tab-" + c);
+      b.setAttribute("aria-selected", on);
+      b.tabIndex = on ? 0 : -1;
+      $("list-" + c).classList.toggle("off", !on);
+      if (on && focus) b.focus({ preventScroll: true });
+    });
+  }
+
   /* The levels are taller than the screen, so the camera has a real distance to travel.
-     Each time a gap between two levels passes the middle of the score, the score crosses into the next one. */
+     Each time a gap between two levels passes the middle of the view, the word crosses into the next one. */
   function layoutReveal() {
-    const scene = $("scene"), H = scene.clientHeight, side = wide.matches, card = $("card"), inner = card.querySelector(".inner"), t = climb.rec.tier;
+    const scene = $("scene"), H = scene.clientHeight, side = wide.matches, card = $("card"), inner = card.querySelector(".inner"), up = climb.path.length - 1;
     // On a small screen, leave out what matters least so that the card never needs scrolling
-    const spare = Array.from($("rBest").children).slice(1).reverse().concat($("rMine"), $("rCommon").parentNode);
-    const crowded = () => (side ? inner.scrollHeight > inner.clientHeight + 1 : card.offsetHeight > Math.max(H * 0.62, H - 330));
-    spare.forEach((n) => n.classList.remove("spare"));
-    for (const n of spare) if (crowded()) n.classList.add("spare");
+    const row = (i) => TABS.map((c) => $("list-" + c).children[i]).filter(Boolean);
+    const spare = [row(2), [$("rMine")], [$("rSentence")], row(1), [$("rCommon").parentNode]];
+    const crowded = () => (side ? inner.scrollHeight > inner.clientHeight + 1 : card.offsetHeight > Math.max(H * 0.66, H - 215));
+    spare.flat().forEach((n) => n.classList.remove("spare"));
+    for (const group of spare) if (crowded()) group.forEach((n) => n.classList.add("spare"));
     const V = side ? H : H - card.offsetHeight, under = side ? 0 : 34;
-    const B = Math.round(Math.max(V + under, H * (side ? 1 : 0.7))), G = Math.round(H + under - (t ? V * 0.1 : 0));
+    const B = Math.round(Math.max(V + under, H * (side ? 1 : 0.7))), G = Math.round(H + under - (up ? V * 0.1 : 0));
     scene.style.setProperty("--view", V + "px");
     scene.style.setProperty("--under", under + "px");
     scene.style.setProperty("--book", B + "px");
     scene.style.setProperty("--ground", G + "px");
     // The first label sits just above the card, like the names of the levels do.
     $("stack").firstChild.style.setProperty("--under", H - V + "px");
-    const middle = V * 0.5;
-    const end = t ? G + (t - 1) * B - (H - V - under) : 0;
-    const marks = [[0, 0]];
-    for (let k = 1; k < t; k++) marks.push([G + k * B - (H - middle), WS.TIERS[k - 1].max + 0.5]);
-    if (t > 0) marks.push([end, climb.rec.score]);
+    const end = up ? G + (up - 1) * B - (H - V - under) : 0, marks = [[0, 0]];
+    for (let k = 1; k < up; k++) marks.push([G + k * B - (H - V * 0.5), k]);
+    if (up) marks.push([end, up - 0.5]);
     Object.assign(climb, { V, end, marks });
-    // Set each level's name, the word and the score as large as the space allows.
-    const rail = $("rail").offsetWidth, room = scene.clientWidth - rail;
+    // Set each level's name and the word as large as the space allows.
+    const room = scene.clientWidth - $("rail").offsetWidth;
     document.querySelectorAll("#stack .lock").forEach((n) => {
+      n.style.removeProperty("--fs");
       const size = parseFloat(getComputedStyle(n).fontSize);
       n.style.setProperty("--fs", Math.floor((size * (room - (side ? 72 : 42))) / n.offsetWidth) + "px");
     });
     fitWidth($("rWord"), room - (side ? 130 : 88));
-    $("rScore").textContent = climb.rec.score;
-    fitWidth($("rScore"), room - (side ? 90 : 42));
     $("tagWord").style.fontSize = "";
-    fitWidth($("tagWord"), room - (side ? 190 : 112));
-    if (climb.landed) place(end, climb.rec.score);
+    fitWidth($("tagWord"), room - 70);
+    if (climb.landed) place(end, marks[marks.length - 1][1]);
   }
-  function place(y, pts) {
+  // `h` is how high the word has got, counted in levels: 1.5 is halfway up the second one.
+  function place(y, h) {
     $("stack").style.transform = `translate3d(0,${y}px,0)`;
-    const up = ((pts + 0.5) / 101) * climb.V, half = $("tag").offsetHeight / 2;
+    const up = (h / 4) * climb.V, half = $("tag").offsetHeight / 2;
     $("needle").style.transform = `translateY(${-up}px)`;
     $("tag").style.transform = `translateY(${Math.max(half + 6, Math.min(climb.V - half - 6, climb.V - up))}px)`;
-    if (pts !== climb.pts) { climb.pts = pts; $("tagScore").textContent = pts; }
-    const t = climb.rec.tier === 0 ? 0 : WS.tierOf(pts).n;
+    const level = Math.min(climb.path.length - 1, Math.max(1, Math.ceil(h))), t = climb.path[level];
     if (t !== climb.tier) {
-      if (t > climb.tier && t > 1 && !climb.landed) WS.sound.floor(t);
+      if (level > 1 && !climb.landed) WS.sound.floor(t);
       climb.tier = t;
       $("scene").className = "scene t" + t + (climb.landed ? " landed" : "");
-      document.querySelectorAll("#rail i").forEach((i, k) => i.classList.toggle("lit", 5 - k <= t));
+      document.querySelectorAll("#rail i").forEach((i, k) => i.classList.toggle("lit", 4 - k <= level));
     }
   }
   function step(now) {
@@ -460,14 +471,13 @@
     // quick off the mark, then slower and slower, so the last tier line is a nail-biter
     const e = 1 - Math.pow(1 - Math.pow(x, 1.25), 2.6);
     const y = climb.end * e;
-    let pts = 0;
+    let h = 0;
     for (let i = 1; i < climb.marks.length; i++) {
-      const [y0, s0] = climb.marks[i - 1], [y1, s1] = climb.marks[i];
-      if (y <= y1 || i === climb.marks.length - 1) { pts = s0 + ((s1 - s0) * (y - y0)) / Math.max(1, y1 - y0); break; }
+      const [y0, h0] = climb.marks[i - 1], [y1, h1] = climb.marks[i];
+      if (y <= y1 || i === climb.marks.length - 1) { h = h0 + ((h1 - h0) * (y - y0)) / Math.max(1, y1 - y0); break; }
     }
-    pts = Math.max(0, Math.min(climb.rec.score, Math.round(pts)));
-    if (pts >= climb.beep + 3) { climb.beep = pts; WS.sound.climb(pts / 100); }
-    place(y, pts);
+    if (h >= climb.beep + 0.12) { climb.beep = h; WS.sound.climb(h / 4); }
+    place(y, h);
     raf = requestAnimationFrame(step);
   }
 
@@ -477,10 +487,10 @@
     cancelAnimationFrame(raf);
     climb.landed = true;
     climb.tier = -1;
-    place(climb.end, rec.score);
-    $("stack").children[t].classList.add("home");
+    place(climb.end, climb.marks[climb.marks.length - 1][1]);
+    $("stack").lastChild.classList.add("home");
     $("card").classList.add("up");
-    $("rSay").textContent = rec.ok ? `${rec.word}: ${rec.score} out of 100. ${WS.TIERS[t - 1].name}.` : "No points this round.";
+    $("rSay").textContent = rec.ok ? `${rec.word}: ${WS.TIERS[t - 1].name}, ${rec.score} points.` : "No points this round.";
     WS.sound.land(t);
     if (t > 0) WS.sound.stamp();
     if (t === 5) {
@@ -514,10 +524,10 @@
 
   const VERDICT = {
     1: "A good start. Read the words below, then play again.",
-    2: "You are learning. Read the words below, and try one tomorrow.",
-    3: "People would understand you. Now look for more exact words.",
-    4: "This is natural English. A few words could be a little closer.",
-    5: "The right words in the right places. A fluent speaker would say the same."
+    2: "You are learning. Pick one word below, and use it tomorrow.",
+    3: "People understand you easily. Now trade simple words for stronger ones.",
+    4: "Strong, clear English. A few words could be even more exact.",
+    5: "Strong words in the right places. The judge has a new favorite."
   };
   let shown = null;
   function summary(g, fresh) {
@@ -529,19 +539,18 @@
     $("sMark").setAttribute("href", "#t" + rank.n);
     $("sKind").textContent = daily ? `Daily no. ${g.day}` : "Endless practice";
     $("sRank").innerHTML = "";
-    $("sRank").append(el("span", "", twoLines(rank.rank)[0] + " "), el("b", "", twoLines(rank.rank)[1]));
+    $("sRank").append(el("span", "", twoLines(rank.name)[0] + " "), el("b", "", twoLines(rank.name)[1]));
     $("sQuip").textContent = VERDICT[rank.n];
     $("recap").textContent = "";
     g.rounds.forEach((r) => {
-      const li = el("li"), p = el("p"), t = tile(r.tier);
-      t.setAttribute("role", "img");
-      t.setAttribute("aria-label", r.tier ? WS.TIERS[r.tier - 1].name : "No answer");
+      const li = el("li"), head = el("p", "got"), p = el("p");
+      head.append(el("b", "", r.tier ? WS.TIERS[r.tier - 1].name : "Out of Time"), el("span", "n", r.score));
       finished(p, r);
-      // One word to remember from each sentence: the player's own if it fits perfectly, otherwise the best one
-      const mine = r.ok && r.tier === 5, word = mine ? r.word : WS.best(SENTENCE[r.id], 1)[0], means = WS.meaning(r.id, word);
-      const learn = el("p", "learn", mine ? "" : "Best word: ");
-      learn.append(el("b", "", word), means ? ` (${means})` : "");
-      li.append(t, p, el("span", "n", r.score), learn);
+      // One word to remember from each sentence: the player's own if it was Perfect, otherwise the one the judge offered
+      const mine = r.tier === 5, word = mine ? r.word : WS.words(SENTENCE[r.id], "perfect", 1, r.word)[0], means = word && WS.meaning(r.id, word);
+      const learn = el("p", "learn", mine || !word ? "" : "Next time: ");
+      if (word) learn.append(el("b", "", word), means ? ` (${means})` : "");
+      li.append(tile(r.tier), head, p, learn);
       $("recap").append(li);
     });
     notes();
@@ -583,7 +592,7 @@
     return [
       `${C.name} ${g.mode === "daily" ? "#" + g.day : "practice"}  ${totalOf(g.rounds)}/${g.rounds.length * 100}`,
       g.rounds.map((r) => (r.tier ? WS.TIERS[r.tier - 1].emoji : "⬜")).join(" "),
-      `English level: ${rankOf(g.rounds).rank}`,
+      `English level: ${rankOf(g.rounds).name}`,
       link
     ].filter(Boolean).join("\n");
   }
@@ -626,7 +635,13 @@
       b.querySelector("use").setAttribute("href", on ? "#i-on" : "#i-off");
     });
   }
-  $("scale").innerHTML = WS.TIERS.map((t) => `<tr><td>${t.min}–${t.max}</td><td><span class="tile t${t.n}">${svg("t" + t.n)}</span><b>${t.name}</b><small>${t.note}</small></td></tr>`).join("");
+  // The five categories in How to play, best first
+  WS.TIERS.slice().reverse().forEach((t) => {
+    const li = el("li"), head = el("p", "got");
+    head.append(el("b", "", t.name), el("span", "n", t.points + " points"));
+    li.append(tile(t.n), head, el("p", "", t.note));
+    $("scale").append(li);
+  });
   if (WS.appeal.on) $("judgeNote").textContent = "When the built-in judge refuses a word, an AI judge checks it.";
 
   function stopAll() {
@@ -672,6 +687,10 @@
   $("fix").onclick = () => { round.offer = null; input.value = $("fixWord").textContent; mirror(); submit(); };
   // Tapping these must not close the keyboard.
   ["submit", "wipe", "fix"].forEach((id) => $(id).addEventListener("mousedown", (e) => e.preventDefault()));
+  TABS.forEach((c, i) => {
+    $("tab-" + c).onclick = (e) => { e.stopPropagation(); openTab(c); };
+    $("tab-" + c).onkeydown = (e) => { if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); openTab(TABS[1 - i], true); } };
+  });
 
   document.addEventListener("keydown", (e) => {
     if ($("help").open) return;

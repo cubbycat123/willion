@@ -3,7 +3,7 @@
 (function () {
   "use strict";
   const WS = (window.WS = window.WS || {});
-  const KEY = "wordsmith.v2", OLD = "wordsmith.v1";      // v1 scored rare words, so its results don't compare
+  const KEY = "wordsmith.v3", OLD = ["wordsmith.v2", "wordsmith.v1"];      // these scored words differently, so their results don't compare
   const FRESH = { streak: 0, bestStreak: 0, lastDay: 0, best: 0, bestPractice: 0, games: 0, sound: true, days: {}, game: null, deck: [] };
   let data = null;
 
@@ -12,7 +12,7 @@
     let saved = null;
     try {
       saved = JSON.parse(localStorage.getItem(KEY));
-      if (!saved && (JSON.parse(localStorage.getItem(OLD)) || {}).sound === false) saved = { sound: false };
+      if (!saved) saved = { sound: OLD.map((k) => JSON.parse(localStorage.getItem(k))).filter(Boolean).every((d) => d.sound !== false) };
     } catch (e) { /* private mode, blocked storage or damaged data */ }
     data = Object.assign({}, FRESH, saved && typeof saved === "object" ? saved : {});
     if (!data.days || typeof data.days !== "object") data.days = {};

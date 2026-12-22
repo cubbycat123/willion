@@ -2,6 +2,9 @@ Licence notices for the data in this folder. CREDITS.md in the source says what 
 
 lexicon.js and fits.js are derived from wordfreq and ConceptNet Numberbatch data and are available under
 the Creative Commons Attribution-ShareAlike 4.0 licence: https://creativecommons.org/licenses/by-sa/4.0/
+fits.js also uses the Octanove Vocabulary Profile C1/C2 1.0 by Octanove Labs, under the same licence, and
+the CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from
+http://www.cefr-j.org/download.html on 1/20/2020.
 The word filter also uses LDNOOBW, under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
 
 ==============================================================================
