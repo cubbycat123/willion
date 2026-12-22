@@ -1,4 +1,5 @@
-/* The game: four screens (title, round, reveal, summary) and the state that moves between them. */
+/* The game: four screens (title, round, reveal, summary) and the state that moves between them.
+   The title has two sections, Words and Essays. The essay coach behind the second one lives in essay.js. */
 (function () {
   "use strict";
   const WS = window.WS, C = window.WS_CONFIG, J = WS.judge, D = WS.store;
@@ -82,7 +83,8 @@
     const v = view();
     root.style.setProperty("--vh", v.h + "px");
     root.style.setProperty("--vt", v.top + "px");
-    if (screen === "title") $("poster").style.setProperty("--ph", $("poster").clientHeight + "px");
+    if (screen === "title") [$("poster"), $("posterEssay")].forEach((n) => n.hidden || n.style.setProperty("--ph", n.clientHeight + "px"));
+    WS.essay.resize(screen);
     if (screen === "round") fitRound();
     if (screen === "reveal" && climb) layoutReveal();
   }
@@ -108,7 +110,7 @@
     const word = DEMO[i], out = $("demoWord");
     let n = 0;
     const type = () => {
-      if (screen !== "title") return;
+      if (screen !== "title" || section !== "words") return;
       out.textContent = word.slice(0, ++n);
       if (n < word.length) demoTimer = setTimeout(type, 62);
       else { put(i); demoTimer = setTimeout(() => demo((i + 1) % DEMO.length), i === DEMO.length - 1 ? 3600 : 2300); }
@@ -117,13 +119,27 @@
     demoTimer = setTimeout(type, i ? 60 : 420);
   }
 
-  function title() {
+  const SECTIONS = ["words", "essays"];
+  let section = "words";
+  function title(to) {
     stopAll();
+    if (SECTIONS.includes(to)) section = to;
     show("title");
+    const essays = section === "essays";
+    $("poster").hidden = $("frontWords").hidden = essays;
+    $("posterEssay").hidden = $("frontEssays").hidden = !essays;
+    [["navWords", !essays], ["navEssays", essays]].forEach(([id, on]) => (on ? $(id).setAttribute("aria-current", "page") : $(id).removeAttribute("aria-current")));
+    if (essays ? location.hash !== "#essays" : location.hash === "#essays") try { history.replaceState(null, "", "#" + section); } catch (e) { /* the address is only a convenience */ }
+    if (D.read().section !== section) D.save({ section });
     refreshTitle();
     onResize();
-    demo(0);
+    if (essays) WS.essay.front(); else demo(0);
   }
+  // The address decides, so each section can be bookmarked and sent. Without a name it means the words.
+  addEventListener("hashchange", () => {
+    const to = location.hash.slice(1) || "words";
+    if (SECTIONS.includes(to) && (screen !== "title" || to !== section)) title(to);
+  });
   function openDaily() {
     const g = D.read().game;
     return g && g.mode === "daily" && g.day === WS.dayNumber() && Array.isArray(g.ids) && Array.isArray(g.rounds) && g.ids.every((id) => SENTENCE[id]) ? g : null;
@@ -588,22 +604,22 @@
 
   /* ---------- sharing: levels and score only, never the words ---------- */
   function shareText(g) {
-    const onClaude = !!window.claude || /claude/.test(location.hostname);
-    const link = C.playUrl || (onClaude && C.artifactUrl) || (/^https?:$/.test(location.protocol) ? location.origin + location.pathname : "");
     return [
       `${C.name} ${g.mode === "daily" ? "#" + g.day : "practice"}  ${totalOf(g.rounds)}/${g.rounds.length * 100}`,
       g.rounds.map((r) => (r.tier ? WS.TIERS[r.tier - 1].emoji : "⬜")).join(" "),
       `English level: ${rankOf(g.rounds).name}`,
-      link
+      address()
     ].filter(Boolean).join("\n");
   }
-  async function share() {
-    const text = shareText(shown);
+  function address() {                    // where to play, for the last line of a scorecard
+    const onClaude = !!window.claude || /claude/.test(location.hostname);
+    return C.playUrl || (onClaude && C.artifactUrl) || (/^https?:$/.test(location.protocol) ? location.origin + location.pathname : "");
+  }
+  async function copy(text, button, box) {
     let ok = false;
     try { await navigator.clipboard.writeText(text); ok = true; } catch (e) { ok = oldCopy(text); }
-    if (ok) { toast("Copied!", $("share")); WS.sound.copy(); return; }
-    const box = $("copyBox");              // copying blocked: show the text so it can be copied by hand
-    box.hidden = false; box.value = text; box.focus(); box.select();
+    if (ok) { toast("Copied!", button); WS.sound.copy(); return; }
+    box.hidden = false; box.value = text; box.focus(); box.select();       // copying blocked: show the text so it can be copied by hand
     toast("Select the text to copy it", box);
   }
   function oldCopy(text) {
@@ -649,6 +665,7 @@
     cancelAnimationFrame(raf);
     clearTimeout(demoTimer);
     WS.confetti.stop();
+    WS.essay.rest();
     if (round) round.over = true;
     climb = null;
     shown = null;
@@ -656,10 +673,13 @@
 
   const ACT = {
     sound() { const on = !D.read().sound; setSound(on, true); if (on) WS.sound.floor(4); if (screen === "round") input.focus({ preventScroll: true }); },
-    help() { $("help").showModal ? $("help").showModal() : $("help").setAttribute("open", ""); },
-    closeHelp() { $("help").close ? $("help").close() : $("help").removeAttribute("open"); },
-    quit() { title(); }
+    help() { openDialog(section === "essays" ? "coachHelp" : "help"); },
+    coachHelp() { openDialog("coachHelp"); },
+    closeHelp() { document.querySelectorAll("dialog[open]").forEach((d) => (d.close ? d.close() : d.removeAttribute("open"))); },
+    quit() { title(); },
+    essays() { title("essays"); }
   };
+  const openDialog = (id) => ($(id).showModal ? $(id).showModal() : $(id).setAttribute("open", ""));
   document.addEventListener("click", (e) => {
     WS.sound.wake();
     const b = e.target.closest("[data-act]");
@@ -670,10 +690,10 @@
   $("playDaily").onclick = startDaily;
   $("playEndless").onclick = startPractice;
   $("next").onclick = (e) => { e.stopPropagation(); WS.sound.wake(); next(); };
-  $("share").onclick = share;
+  $("share").onclick = () => copy(shareText(shown), $("share"), $("copyBox"));
   $("again").onclick = startPractice;
-  $("home").onclick = title;
-  $("help").addEventListener("click", (e) => { if (e.target === $("help")) ACT.closeHelp(); });
+  $("home").onclick = () => title();
+  ["help", "coachHelp"].forEach((id) => $(id).addEventListener("click", (e) => { if (e.target === $(id)) ACT.closeHelp(); }));
 
   $("answer").addEventListener("submit", (e) => { e.preventDefault(); WS.sound.wake(); submit(); });
   input.addEventListener("input", () => {
@@ -722,14 +742,16 @@
     D.adopt(saved && saved.wordsmith);
     setSound(D.read().sound !== false);
     applySettings();
+    WS.essay.start({ el, svg, tile, show, toast, copy, title, address, calm, touch, wide, twoLines, get screen() { return screen; } });
     onResize();
-    const open = openDaily();
+    const open = openDaily(), to = location.hash.slice(1);
+    section = SECTIONS.includes(to) ? to : D.read().section === "essays" ? "essays" : "words";
     if (open && open.end && Date.now() < open.end) { game = open; play(open.end); }   // reloaded mid-round: the clock kept running
-    else title();
+    else if (!(saved && WS.essay.resume(saved.essay))) title();
     setTimeout(() => J.load(), 250);      // unpack the dictionary while the player reads the title
   }
   WS.app = { shareText, view, get state() { return { screen, game, round, climb, shown }; } };
   const hot = window.claude && window.claude.hot;
-  if (hot && hot.snapshot) hot.snapshot(() => ({ wordsmith: D.read() }));
+  if (hot && hot.snapshot) hot.snapshot(() => ({ wordsmith: D.read(), essay: WS.essay.where() }));
   if (hot && hot.ready) hot.ready(boot); else boot(hot && hot.data);
 })();

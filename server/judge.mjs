@@ -1,13 +1,7 @@
 /* The LLM judge: one word, one sentence, one ruling. */
-import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
-
-// A smaller model answers faster and costs less. Set JUDGE_MODEL to use one; the README lists the choices.
-export const MODEL = process.env.JUDGE_MODEL || "claude-opus-5-6";
-
-// If the model declines a word, a substitute model answers instead. Haiku has no substitute: there the built-in ruling stands.
-const SUBSTITUTE = MODEL.includes("haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" };
+import { MODEL, SUBSTITUTE, api } from "./claude.mjs";
 
 export const CATEGORIES = ["perfect", "strong", "basic", "niche", "unfit"];     // the ids in js/judge.js, best first
 
@@ -35,23 +29,6 @@ niche: it fits, but it is so rare, old or formal that few people would know it o
 unfit: the grammar works, but the meaning is strange in this sentence. Also for words that don't count
 
 The reaction is one sentence, or two very short ones, at most 90 characters together. The player's English is at level A2 to B1, so use short, everyday words. Be kind, and a little funny if it stays clear. For a perfect word, say why it is right. For a strong or basic word, accept it and offer a stronger one that means nearly the same, as in "OK, “sad” works. Can you do better? Try “melancholy”." For the other two categories, and for a word that doesn't count, give the reason and name a better word, as in "“Quickly” is an adverb. We need a past-tense verb, like “scrambled”." Never make fun of the player. Keep it suitable for all ages. No emoji.`;
-
-let client;
-const api = () => (client ||= new Anthropic({ maxRetries: 1, timeout: 9000 }));
-
-/* Resolves to true if there are working credentials and the model exists. Costs nothing. */
-export async function ready() {
-  try {
-    await api().models.retrieve(MODEL);
-    return { ok: true };
-  } catch (e) {
-    if (e instanceof Anthropic.AuthenticationError) return { ok: false, why: "the API key was not accepted" };
-    if (e instanceof Anthropic.PermissionDeniedError) return { ok: false, why: `this key has no access to ${MODEL}` };
-    if (e instanceof Anthropic.NotFoundError) return { ok: false, why: `there is no model called ${MODEL}` };
-    if (e instanceof Anthropic.APIConnectionError) return { ok: false, why: "the API could not be reached" };
-    return { ok: false, why: "no Anthropic credentials were found" };
-  }
-}
 
 /* Resolves to { valid, category, reaction }, or null when there is no usable answer.
    `given` is the category of a word the game has accepted already. Then only the reaction is needed. */

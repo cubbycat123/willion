@@ -4,7 +4,7 @@
   "use strict";
   const WS = (window.WS = window.WS || {});
   const KEY = "wordsmith.v3", OLD = ["wordsmith.v2", "wordsmith.v1"];      // these scored words differently, so their results don't compare
-  const FRESH = { streak: 0, bestStreak: 0, lastDay: 0, best: 0, bestPractice: 0, games: 0, sound: true, days: {}, game: null, deck: [] };
+  const FRESH = { streak: 0, bestStreak: 0, lastDay: 0, best: 0, bestPractice: 0, games: 0, sound: true, days: {}, game: null, deck: [], section: "words", essays: [] };
   let data = null;
 
   function read() {
@@ -17,6 +17,7 @@
     data = Object.assign({}, FRESH, saved && typeof saved === "object" ? saved : {});
     if (!data.days || typeof data.days !== "object") data.days = {};
     if (!Array.isArray(data.deck)) data.deck = [];
+    if (!Array.isArray(data.essays)) data.essays = [];
     return data;
   }
   function save(change) {

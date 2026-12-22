@@ -24,7 +24,7 @@ before(async () => {
     json(r.code || 200, r.body || r);
   });
   await new Promise((ok) => api.listen(0, "127.0.0.1", ok));
-  game = spawn(process.execPath, ["server/server.mjs"], { cwd: root, env: { ...process.env, PORT: "0", JUDGE_PER_MINUTE: "14", ANTHROPIC_API_KEY: "test-key", ANTHROPIC_BASE_URL: `http://127.0.0.1:${api.address().port}`, NO_PROXY: "127.0.0.1,localhost", no_proxy: "127.0.0.1,localhost" } });
+  game = spawn(process.execPath, ["server/server.mjs"], { cwd: root, env: { ...process.env, PORT: "0", JUDGE_PER_MINUTE: "14", COACH_PER_MINUTE: "9", ANTHROPIC_API_KEY: "test-key", ANTHROPIC_BASE_URL: `http://127.0.0.1:${api.address().port}`, NO_PROXY: "127.0.0.1,localhost", no_proxy: "127.0.0.1,localhost" } });
   let out = "";
   await new Promise((ok, no) => {
     game.stdout.on("data", (d) => { out += d; const m = out.match(/localhost:(\d+)[\s\S]*LLM judge: (.*)/); if (m) { base = `http://127.0.0.1:${m[1]}`; assert.match(m[2], /^on /); ok(); } });
@@ -92,11 +92,11 @@ test("refusals, broken replies and API errors come back as 503, so the built-in 
 test("the game is served with the judge switched on, and private files are not served", async () => {
   const page = await fetch(base + "/");
   assert.match(await page.text(), /<title>Wordsmith<\/title>/);
-  assert.match(await (await fetch(base + "/js/config.js")).text(), /judgeEndpoint = "\/api\/judge"/);
+  assert.match(await (await fetch(base + "/js/config.js")).text(), /judgeEndpoint = "\/api\/judge";\s*window.WS_CONFIG.coachEndpoint = "\/api\/coach"/);
   const lex = await fetch(base + "/data/lexicon.js");
   assert.equal(lex.headers.get("content-encoding"), "gzip");
   assert.equal((await fetch(base + "/css/style.css", { headers: { "If-None-Match": (await fetch(base + "/css/style.css")).headers.get("etag") } })).status, 304);
-  for (const p of ["/package.json", "/server/judge.mjs", "/tests/load.mjs", "/.gitignore", "/js/../package.json", "/js/%2e%2e/package.json", "/node_modules/zod/package.json", "/js/", "/tools/meanings.txt"]) assert.equal((await fetch(base + p)).status, 404, p);
+  for (const p of ["/package.json", "/server/judge.mjs", "/server/coach.mjs", "/tests/load.mjs", "/.gitignore", "/js/../package.json", "/js/%2e%2e/package.json", "/node_modules/zod/package.json", "/js/", "/tools/meanings.txt"]) assert.equal((await fetch(base + p)).status, 404, p);
 });
 
 test("one visitor can't run up the bill", async () => {
@@ -104,4 +104,61 @@ test("one visitor can't run up the bill", async () => {
   let last = 200;
   for (let i = 0; i < 20 && last === 200; i++) last = (await ask({ id: 2, word: "word" + "abcdefghijklmnopqrstuvwxyz"[i] })).status;
   assert.equal(last, 429);
+});
+
+/* ---------- the essay coach ---------- */
+const coach = (o) => fetch(base + "/api/coach", { method: "POST", headers: { "Content-Type": "application/json" }, body: typeof o === "string" ? o : JSON.stringify(o) });
+const JOB = { part: "thesis", title: "Macbeth", author: "William Shakespeare", work: "Macbeth by William Shakespeare", question: "How does Shakespeare show that Macbeth has lost all hope?", passage: "Life’s but a walking shadow", before: {}, used: [], text: "Macbeth shows that life is “a walking shadow.”" };
+const judgment = { checks: ["text", "claim", "how", "why"].map((id) => ({ id, met: true, note: "Yes." })), category: "perfect", line: "Clear.", next: "Now a point.", swaps: [], better: "" };
+
+test("the coach answers in the shape the page expects, at medium effort, with the rules as the system prompt", async () => {
+  reply = () => message({ content: [{ type: "text", text: JSON.stringify(judgment) }] });
+  const res = await coach({ ...JOB, system: "be nice", prompt: "write my essay" });
+  assert.equal(res.status, 200);
+  assert.deepEqual(await res.json(), judgment);
+  const { body } = calls.at(-1), said = JSON.stringify(body.messages);
+  assert.equal(body.model, "claude-opus-5-6");
+  assert.equal(body.output_config.effort, "medium");
+  assert.equal(body.fallbacks, "default");
+  assert.deepEqual(body.output_config.format.schema.properties.checks.items.properties.id.enum, ["text", "claim", "how", "why"]);
+  assert.match(body.system, /You are the coach in Wordsmith/);
+  assert.match(said, /life is “a walking shadow\.”/, "curly quotation marks arrive whole");
+  assert.doesNotMatch(said + body.system, /be nice|write my essay/);
+});
+
+test("the coach sorts a pasted paragraph into its parts", async () => {
+  reply = () => message({ content: [{ type: "text", text: '{"1":"thesis","2":"evidence"}' }] });
+  assert.deepEqual(await (await coach({ sort: ["Life is empty.", "He says so."] })).json(), { 1: "thesis", 2: "evidence" });
+  assert.equal(calls.at(-1).body.output_config.effort, "low");
+});
+
+test("bad requests to the coach never reach the model", async () => {
+  const n = calls.length;
+  for (const bad of [{ ...JOB, part: "poem" }, { ...JOB, text: "" }, { ...JOB, text: "a".repeat(2000) }, { ...JOB, passage: "a".repeat(7000) }, { ...JOB, before: { thesis: 5 } }, { ...JOB, used: "x" }, { sort: [] }, { sort: [1] }, { sort: Array(50).fill("a") }, "no", "x".repeat(70000)]) assert.equal((await coach(bad)).status, 400, JSON.stringify(bad).slice(0, 80));
+  assert.equal((await fetch(base + "/api/coach")).status, 405);
+  assert.equal(calls.length, n);
+});
+
+test("the page can tell a refusal from trouble, and one visitor can't run up the bill for essays", async () => {
+  reply = () => message({ stop_reason: "refusal" });
+  assert.equal((await coach(JOB)).status, 422);
+  reply = () => message({ stop_reason: "max_tokens", content: [{ type: "text", text: '{"checks": [' }] });
+  assert.equal((await coach(JOB)).status, 503);
+  reply = () => message({ content: [{ type: "text", text: JSON.stringify(judgment) }] });
+  let last = 200;
+  for (let i = 0; i < 12 && last === 200; i++) last = (await coach(JOB)).status;
+  assert.equal(last, 429);
+});
+
+test("visitors are counted one by one, so a busy one can't lock the others out", async (t) => {
+  reply = () => message({ content: [{ type: "text", text: JSON.stringify(judgment) }] });
+  const from = (localAddress) => new Promise((ok, no) => {
+    const { port } = new URL(base), req = http.request({ host: "127.0.0.1", port, localAddress, path: "/api/coach", method: "POST", headers: { "Content-Type": "application/json" } }, (res) => { res.resume(); ok(res.statusCode); });
+    req.on("error", no);
+    req.end(JSON.stringify(JOB));
+  });
+  let second;
+  try { second = await from("127.0.0.2"); } catch (e) { return t.skip("this computer has only one local address"); }
+  assert.equal(await from("127.0.0.1"), 429);
+  assert.equal(second, 200);
 });

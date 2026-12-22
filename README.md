@@ -1,14 +1,16 @@
 # Wordsmith
 
-A daily word game that helps you learn English. You get a sentence with one word missing and 20 seconds to fill the blank. Simple words count, but the game asks you to do better: "sad" gets 70 points, and "melancholy", a strong word that fits exactly, gets 100. Five rounds a day, plus endless practice.
+Two ways to build your English, on one page.
 
-After each round you see what your word means and why it got its category, with three perfect words on one tab and three basic ones on another.
+**Words** is a daily game. You get a sentence with one word missing and 20 seconds to fill the blank. Simple words count, but the game asks you to do better: "sad" gets 70 points, and "melancholy", a strong word that fits exactly, gets 100. After each round you see what your word means and why it got its category, with three perfect words on one tab and three basic ones on another. Five rounds a day, plus endless practice.
 
-## Play it
+**Essays** is an AI coach for analytical writing. You write a thesis and then a PEA paragraph (Point, Evidence, Analysis), one part at a time, about a short text or your own topic. Claude checks every part, puts it in a category from Basic to Perfect, and tells you what to do next.
 
-Open `index.html` in a browser. There is nothing to install or build.
+## Open it
 
-To play it on your phone while you work on it, serve the folder and open your computer's address on the same Wi-Fi:
+Open `index.html` in a browser. There is nothing to install or build. The word game works at once. The writing coach needs a connection to Claude (see below). Without one it gives students a checklist instead.
+
+To use it on your phone while you work on it, serve the folder and open your computer's address on the same Wi-Fi:
 
 ```bash
 python3 -m http.server 8000
@@ -16,7 +18,7 @@ python3 -m http.server 8000
 
 ## Put it online
 
-Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole game is about 690 KB compressed.
+Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole page is about 730 KB compressed.
 
 ## Settings
 
@@ -31,6 +33,41 @@ Everything is in `js/config.js`.
 | `roundSeconds`, `roundsPerGame` | 20 and 5 |
 | `judgeEndpoint` | Address of an AI judge. Empty means the built-in judge works alone |
 | `judgeTimeoutMs` | How long to wait for the AI judge before the built-in ruling stands |
+| `coachEndpoint` | Address of the writing coach. The included server fills this in |
+| `coachTimeoutMs` | How long to wait for the writing coach |
+
+## How the writing coach works
+
+A student picks one of 15 short texts, from Macbeth to Alice in Wonderland, or brings their own text, question or topic. A paragraph that is already written can be pasted in, and the coach sorts it into its parts.
+
+Each part has four checks:
+
+| Part | What the coach looks for |
+| --- | --- |
+| Thesis | Names the text and the writer, makes a claim, says how the writer shows it, says why it matters |
+| Point | Gives one reason, helps to prove the thesis, is an idea and not the plot, uses exact words |
+| Evidence | Quotes the text, says who or when, fits into the student's sentence, proves the point |
+| Analysis | Looks closely at a word, explains how it proves the point, goes further than the story, goes back to the thesis |
+
+An essay about a topic, such as "Should phones be banned at school?", has no writer to name, so some of its checks are different.
+
+The checks decide the category: Perfect (100), Strong (85), Basic (70), Too Fancy (60, for long words that hide a simple idea) or Doesn't Fit (60). Perfect needs all four. The coach also offers stronger words and an improved version, but it doesn't do the thinking: where an idea is missing, it leaves a blank.
+
+The page checks some things itself, before Claude is asked. A quotation that isn't in the text gets a warning, and an improved version with an invented quotation is never shown.
+
+### Where Claude comes from
+
+| Where the page runs | How it reaches Claude |
+| --- | --- |
+| claude.ai, as an artifact | Directly, with the reader's own account. No key needed. The artifact has to declare the `sample` capability |
+| The included server | With your Anthropic credentials (see [Connect it to Claude](#connect-it-to-claude-optional)) |
+| Anywhere else | Not at all. Students tick the four checks themselves, and nothing gets points |
+
+### Change the coach
+
+- **Checks, sentence starters and strong words:** `PARTS` and `TOPIC` in `js/coach.js`.
+- **How strict it is, and how it talks:** `prompt()` in the same file. The server uses that file too.
+- **Texts:** copy a block in `js/texts.js`. Use texts that are in the public domain. A test checks that every quotation in your model paragraph is in the passage.
 
 ## How a word is judged
 
@@ -65,9 +102,9 @@ The judge suggests a word instead of playing it in three cases. Pressing Enter a
 
 Gibberish and swear words are refused, never corrected. The two limits that decide how close is close enough are in `meant()` in `js/judge.js`.
 
-## Add an AI judge (optional)
+## Connect it to Claude (optional)
 
-The included server plays the same game and asks Claude for a second opinion on words the built-in judge refuses. It also writes the comment on each answer. The clock waits while it thinks. If no answer comes within 6 seconds, the built-in ruling stands.
+The included server shows the same page and switches on the writing coach. In the word game it asks Claude for a second opinion on words the built-in judge refuses, and Claude writes the comment on each answer. The clock waits while it thinks. If no answer comes within 6 seconds, the built-in ruling stands.
 
 ```bash
 npm install
@@ -84,13 +121,14 @@ npm start
 | Variable | Default | What it does |
 | --- | --- | --- |
 | `PORT` | `3000` | |
-| `JUDGE_MODEL` | `claude-opus-5-6` | `claude-haiku-5-5` is faster and much cheaper. Opus 5.6 needs 30-day data retention on your account |
+| `JUDGE_MODEL` | `claude-opus-5-6` | The model for both the game and the coach. `claude-haiku-5-5` is faster and much cheaper. Opus 5.6 needs 30-day data retention on your account |
 | `JUDGE_PER_MINUTE` | `30` | Most rulings one visitor can ask for in a minute |
+| `COACH_PER_MINUTE` | `8` | Most parts of an essay one visitor can have checked in a minute |
 | `TRUST_PROXY` | off | Set to `1` if the server sits behind a proxy, so visitors are told apart by `X-Forwarded-For` |
 
-Claude only ever sees one of the game's own sentences and a single typed word.
+In the word game, Claude only ever sees one of the game's own sentences and a single typed word. The writing coach sends it the student's writing, the text and the question. The server keeps none of it.
 
-**Using another service.** Point `judgeEndpoint` at any address that accepts this:
+**Using another service for the word game.** Point `judgeEndpoint` at any address that accepts this:
 
 ```json
 { "id": 1, "word": "yoinked", "sentence": "The raccoon ______ out of the recycling bin at 2 a.m.", "pos": "past" }
@@ -145,7 +183,7 @@ A word the judge has never heard of isn't in the dictionary yet. Add it to `tool
 npm install && npm test
 ```
 
-They cover the judge, the categories and meanings, the daily deal, saved progress and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
+They cover the judge, the categories and meanings, the daily deal, saved progress, the writing coach and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
 
 ## Rebuild the word data
 

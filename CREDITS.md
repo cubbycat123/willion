@@ -15,6 +15,10 @@
 
 wordfreq draws on Wikipedia, OpenSubtitles, ParaCrawl, the Leeds Internet Corpus, [Google Books Ngrams](http://books.google.com/ngrams) and the freely available SUBTLEX word lists by Marc Brysbaert and colleagues.
 
+## Texts in the writing coach
+
+The 15 passages in `js/texts.js` were all published before 1930 and are in the public domain in the United States. Each one was compared word for word with its [Project Gutenberg](https://www.gutenberg.org) edition: William Shakespeare, Mary Shelley, Emily Dickinson (as printed in 1891), Robert Frost, Percy Bysshe Shelley, William Blake, Charles Dickens, Jane Austen, Charlotte Brontë, F. Scott Fitzgerald, Frederick Douglass, Lewis Carroll, Walt Whitman and Edgar Allan Poe. The introductions, questions, word meanings and model paragraphs were written for this page by Claude.
+
 ## Used to build the word lists
 
 | Source | Used for | License |

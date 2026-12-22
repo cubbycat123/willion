@@ -1,6 +1,6 @@
 /* Settings you can change without touching the game code.
    When you run server/server.mjs it serves its own version of this file,
-   with judgeEndpoint filled in if an API key is available. */
+   with judgeEndpoint and coachEndpoint filled in if an API key is available. */
 window.WS_CONFIG = {
   name: "Wordsmith",
   playUrl: "",              // link at the end of the share text; empty means this page's own address
@@ -9,5 +9,7 @@ window.WS_CONFIG = {
   roundSeconds: 20,
   roundsPerGame: 5,
   judgeEndpoint: "",        // optional LLM judge, for example "/api/judge"
-  judgeTimeoutMs: 6000      // after this the built-in judge decides
+  judgeTimeoutMs: 6000,     // after this the built-in judge decides
+  coachEndpoint: "",        // optional essay coach, for example "/api/coach". Not needed on claude.ai, where the page asks Claude itself
+  coachTimeoutMs: 60000     // reading a paragraph takes longer than judging a word
 };

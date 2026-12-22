@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <title>Wordsmith</title>
-<meta name="claude:search" content="Wordsmith is a daily word game for people learning English. Players see a sentence with a missing word and a 20-second clock, and type the strongest word that fits. Each word gets a category: Perfect, Strong, Basic, Too Niche or Doesn't Fit. Simple words are accepted, and the game offers a stronger one. After every round it shows perfect words and basic words with short meanings, and explains mistakes in plain English. Five rounds a day, endless practice, streaks and an emoji scorecard to share.">
-<meta name="description" content="Learn English one sentence at a time. Fill in the blank with the strongest word that fits. Five sentences a day, 20 seconds each.">
+<meta name="claude:search" content="Wordsmith helps students with English in two ways. Words: a daily game with a missing word and a 20-second clock, where every answer is Perfect, Strong, Basic, Too Niche or Doesn't Fit. Essays: an AI writing coach for analytical paragraphs. Students write a thesis and a PEA paragraph (Point, Evidence, Analysis) about a short text or their own topic. Claude makes four checks on each part, gives it a category, offers stronger words and says what to do next. It has sentence starters, a quote picker, 15 classic texts and a scorecard to share.">
+<meta name="description" content="Learn English one sentence at a time. Fill in the blank with the strongest word that fits, or write a thesis and a PEA paragraph with an AI coach.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4553d' d='M2 21h6v9H2z'/%3E%3Cpath fill='%2358b6f5' d='M9.300 15h6v15h-6z'/%3E%3Cpath fill='%2315141b' d='M16.700 8.500h6V30h-6z'/%3E%3Cpath fill='%23ffc526' d='M24 2h6v28h-6z'/%3E%3C/svg%3E">
 <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/essay.css">
 </head>
 <body>
 
@@ -21,11 +22,16 @@
   <symbol id="t3" viewBox="0 0 48 48"><path fill="currentColor" d="M8.500 5h31A5.500 5.500 0 0145 10.500v20a5.500 5.500 0 01-5.500 5.500H25L13 45.500V36H8.500A5.500 5.500 0 013 30.500v-20A5.500 5.500 0 018.500 5z"/><circle cx="14" cy="20.500" r="3.200" fill="var(--hole)"/><circle cx="24" cy="20.500" r="3.200" fill="var(--hole)"/><circle cx="34" cy="20.500" r="3.200" fill="var(--hole)"/></symbol>
   <symbol id="t4" viewBox="0 0 48 48"><path fill="currentColor" d="M24 2C14.300 2 7.500 8.900 7.500 17.800c0 6 3 9.700 6.100 13.100 1.700 1.900 2.700 3.300 2.900 5.600h15c.2-2.300 1.200-3.700 2.900-5.600 3.100-3.400 6.100-7.100 6.100-13.100C40.500 8.900 33.700 2 24 2z"/><path fill="currentColor" d="M16.500 38.500h15V42h-15zM19.500 44h9v2.500h-9z"/><path d="M17.500 19l6.500 5.500 6.500-5.500M24 24.500v12" fill="none" stroke="var(--hole)" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="t5" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21.500" fill="currentColor"/><circle cx="24" cy="24" r="15.200" fill="var(--hole)"/><circle cx="24" cy="24" r="9.600" fill="currentColor"/><circle cx="24" cy="24" r="3.800" fill="var(--hole)"/></symbol>
+  <symbol id="t-own" viewBox="0 0 48 48"><path d="M7 25.500l11.500 11.500L41 12.500" fill="none" stroke="currentColor" stroke-width="8.400"/></symbol>
   <symbol id="i-on" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4 4 0 010 6M18 6.500a7.700 7.700 0 010 11"/></symbol>
   <symbol id="i-off" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5"/></symbol>
   <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M9.600 9.600a2.500 2.500 0 114 2c-1 .7-1.600 1.200-1.600 2.300M12 16.800v.1"/></symbol>
   <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15.500V4M7.800 7.800L12 3.600l4.200 4.200M8 11H5.500v9h13v-9H16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5.500M11.500 5.500L5 12l6.500 6.500"/></symbol>
+  <symbol id="i-to" viewBox="0 0 24 24"><path d="M5 12h13.500M12.500 5.500L19 12l-6.500 6.500"/></symbol>
+  <symbol id="i-yes" viewBox="0 0 24 24"><path d="M5 12.500l4.700 4.700L19.500 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M5.500 9l6.500 6.500L18.500 9"/></symbol>
   <symbol id="i-enter" viewBox="0 0 24 24"><path d="M19 5.500v7.500H5M9.500 8.500L5 13l4.500 4.500"/></symbol>
 </svg>
 
@@ -36,7 +42,7 @@
     <header class="plate">
       <div><h1>Wordsmith</h1></div>
       <div class="dateline">
-        <p id="dateline">Daily no. 1</p>
+        <nav class="sections" aria-label="Sections"><a href="#words" id="navWords" aria-current="page">Words</a><a href="#essays" id="navEssays">Essays</a></nav>
         <button type="button" class="icon" data-act="sound" aria-label="Sound effects"><svg><use href="#i-on"/></svg></button>
         <button type="button" class="icon" data-act="help" aria-label="How to play"><svg><use href="#i-help"/></svg></button>
         <!-- On claude.ai this opens the page's own Share menu. Anywhere else it stays hidden. -->
@@ -47,7 +53,9 @@
       <div class="stack" id="posterStack"></div>
       <p class="demo">Grandma <span class="blank"><b id="demoWord"></b></span> across the dance floor.</p>
     </div>
-    <div class="front">
+    <div class="poster bars" id="posterEssay" aria-hidden="true" hidden></div>
+    <div class="front" id="frontWords">
+      <p class="issue" id="dateline">Daily no. 1</p>
       <p class="pitch">Learn English one sentence at a time. <span>Fill in the blank with the strongest word that fits. You have <i data-seconds>20</i> seconds.</span></p>
       <div class="actions">
         <button type="button" class="btn" id="playDaily">Play Daily <span>(5 Rounds)</span></button>
@@ -59,6 +67,20 @@
         <div><dt>High score</dt><dd id="stBest">0</dd></div>
         <div><dt>Practice best</dt><dd id="stPractice">0</dd></div>
       </dl>
+    </div>
+    <div class="front" id="frontEssays" hidden>
+      <p class="pitch">Write a paragraph that proves something. <span id="esPitch">The AI coach checks every part and helps you do better.</span></p>
+      <div class="actions">
+        <button type="button" class="btn" id="esKeep" hidden>Keep Writing <span id="esKeepPart"></span></button>
+        <button type="button" class="btn" id="esToday">Today’s Text</button>
+        <button type="button" class="btn ghost" id="esOwn">My Own Essay</button>
+      </div>
+      <p class="tonight" id="esNote"></p>
+      <section class="shelf" id="shelf" hidden>
+        <h2>Your writing</h2>
+        <ul id="shelfList"></ul>
+        <button type="button" class="btn plain" id="shelfAll" hidden></button>
+      </section>
     </div>
   </main>
 
@@ -140,6 +162,111 @@
       <textarea id="copyBox" readonly hidden rows="4" aria-label="Your scorecard, ready to copy"></textarea>
     </div>
   </main>
+
+  <!-- Essay coach: read the text -->
+  <main id="read" class="screen desk" hidden>
+    <header class="head">
+      <div class="deskTop"><button type="button" class="icon" data-act="essays" aria-label="Back to Essays"><svg><use href="#i-back"/></svg></button><p id="rdKind">Today’s text</p><button type="button" class="icon" data-act="coachHelp" aria-label="How the coach works"><svg><use href="#i-help"/></svg></button></div>
+    </header>
+    <section class="page" id="rdPage" aria-label="The text"></section>
+    <section class="work">
+      <h2 class="question" id="rdAsk" tabindex="-1"></h2>
+      <p class="job">Answer the question in one sentence. That sentence is your thesis, and your paragraph will prove it.</p>
+      <div class="actions">
+        <button type="button" class="btn" id="rdStart">Write My Thesis</button>
+        <button type="button" class="btn plain" id="rdOther">Another Text</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Essay coach: the student's own topic -->
+  <main id="own" class="screen desk" hidden>
+    <header class="head">
+      <div class="deskTop"><button type="button" class="icon" data-act="essays" aria-label="Back to Essays"><svg><use href="#i-back"/></svg></button><p>My own essay</p><button type="button" class="icon" data-act="coachHelp" aria-label="How the coach works"><svg><use href="#i-help"/></svg></button></div>
+    </header>
+    <form class="work" id="ownForm" autocomplete="off" novalidate>
+      <h2 id="ownTitle" tabindex="-1">What are you writing about?</h2>
+      <p class="ask"><label for="ownWork">Text and writer <span>(leave this empty if there is no text)</span></label><input id="ownWork" type="text" maxlength="160" placeholder="Macbeth by William Shakespeare"></p>
+      <p class="ask"><label for="ownAsk">Your question or topic</label><textarea id="ownAsk" rows="2" maxlength="600" placeholder="How does guilt change Macbeth?"></textarea></p>
+      <p class="ask"><label for="ownLines">Lines from the text <span>(optional)</span></label><small id="ownLinesTip">Paste the lines you want to quote. The coach checks your quotes against them.</small><textarea id="ownLines" rows="4" maxlength="6000" aria-describedby="ownLinesTip"></textarea></p>
+      <p class="ask" id="ownDraftBox"><label for="ownDraft">A paragraph you already have <span>(optional)</span></label><small id="ownDraftTip">The coach sorts it into thesis, point, evidence and analysis, and you go on from there.</small><textarea id="ownDraft" rows="4" maxlength="5000" aria-describedby="ownDraftTip"></textarea></p>
+      <p class="say" id="ownSay" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn" id="ownStart">Start Writing</button>
+    </form>
+  </main>
+
+  <!-- Essay coach: write one part -->
+  <main id="write" class="screen desk" hidden>
+    <header class="head">
+      <div class="deskTop"><button type="button" class="icon" data-act="essays" aria-label="Save and go back to Essays"><svg><use href="#i-back"/></svg></button><p id="wName"></p><span class="pips" id="wPips" aria-hidden="true"></span><button type="button" class="icon" data-act="coachHelp" aria-label="How the coach works"><svg><use href="#i-help"/></svg></button></div>
+      <h2 id="wPart" tabindex="-1">Thesis</h2>
+      <p class="job" id="wJob"></p>
+    </header>
+    <details class="page" id="wPage"><summary><span id="wPageName">Read the text</span><svg aria-hidden="true"><use href="#i-down"/></svg></summary><div id="wPageIn"></div></details>
+    <form class="work" id="work" autocomplete="off" novalidate>
+      <dl class="sofar" id="wSoFar"></dl>
+      <div class="hint" id="wHint" hidden></div>
+      <div class="paper">
+        <label class="sr" for="draft" id="wLabel">Your thesis</label>
+        <textarea id="draft" rows="4" maxlength="1800" enterkeyhint="go" aria-describedby="wJob wSay"></textarea>
+      </div>
+      <p class="say" id="wSay" role="status" aria-live="polite"></p>
+      <button type="submit" class="btn" id="wCheck">Check It</button>
+      <button type="button" class="btn ghost" id="wSelf" hidden>Use the Checklist Instead</button>
+      <div class="aid">
+        <div class="tabs" role="tablist" aria-label="Help with this part">
+          <button type="button" role="tab" id="aid-starters" aria-controls="aidBox" aria-selected="true">Starters</button>
+          <button type="button" role="tab" id="aid-words" aria-controls="aidBox" aria-selected="false" tabindex="-1">Strong words</button>
+          <button type="button" role="tab" id="aid-checks" aria-controls="aidBox" aria-selected="false" tabindex="-1">Checklist</button>
+        </div>
+        <div id="aidBox" role="tabpanel" aria-labelledby="aid-starters"></div>
+      </div>
+      <button type="button" class="btn plain" id="wDelete">Delete This Paragraph</button>
+    </form>
+  </main>
+
+  <!-- Essay coach: what the coach says -->
+  <main id="mark" class="screen" hidden>
+    <div class="stage t0" id="mStage">
+      <div class="stack" id="mStack" aria-hidden="true"></div>
+      <button type="button" class="icon corner" data-act="sound" aria-label="Sound effects"><svg><use href="#i-on"/></svg></button>
+    </div>
+    <div class="ruling" id="mCard">
+      <p class="sr" id="mSay" role="status" aria-live="polite"></p>
+      <p class="why" id="mWhy" hidden></p>
+      <p class="quote" id="mLine" tabindex="-1"></p>
+      <p class="mine" id="mText"></p>
+      <ul class="checks" id="mChecks"></ul>
+      <div class="later" id="mLater">
+        <section id="mNextBox"><h3 id="mNextHead">Do this next</h3><p id="mNext"></p></section>
+        <section id="mSwapBox"><h3>Stronger words</h3><ul class="swaps" id="mSwaps"></ul><p class="better" id="mNow" aria-live="polite" hidden></p></section>
+        <section id="mBetterBox"><button type="button" class="btn plain" id="mShow">Show a stronger version</button><div id="mBetterIn" hidden><h3>A stronger version</h3><p class="better" id="mBetter"></p><button type="button" class="btn ghost" id="mUse">Use This Version</button></div></section>
+      </div>
+      <div class="foot"><button type="button" class="btn" id="mAgain">Try Again</button><button type="button" class="btn ghost" id="mGo">Next: Point</button></div>
+    </div>
+  </main>
+
+  <!-- Essay coach: the finished paragraph -->
+  <main id="paper" class="screen" hidden>
+    <div class="verdict t1" id="pField">
+      <svg class="mark" aria-hidden="true"><use id="pMark" href="#t1"/></svg>
+      <p class="kind" id="pKind"></p>
+      <p class="total"><b id="pTotal">0</b> <span id="pMax">out of 400</span></p>
+      <h2 class="lock" id="pRank" tabindex="-1"></h2>
+      <p class="quip" id="pQuip"></p>
+    </div>
+    <div class="sheet">
+      <ol class="recap parts" id="pParts"></ol>
+      <div class="actions">
+        <button type="button" class="btn" id="pCopy">Copy My Writing</button>
+        <button type="button" class="btn ghost" id="pShare">Share Score</button>
+        <button type="button" class="btn ghost" id="pMore">Add a PEA Paragraph</button>
+      </div>
+      <textarea id="pBox" readonly hidden rows="6" aria-label="Your writing, ready to copy"></textarea>
+      <details class="model" id="pModel"><summary><span>Compare with an example</span><svg aria-hidden="true"><use href="#i-down"/></svg></summary><ol class="recap parts" id="pExample"></ol></details>
+      <div class="actions"><button type="button" class="btn plain" data-act="essays">Back to Essays</button><button type="button" class="btn plain" id="pDelete">Delete This Paragraph</button></div>
+    </div>
+  </main>
 </div>
 
 <dialog id="help" aria-labelledby="helpTitle">
@@ -151,6 +278,18 @@
   <p>Small spelling mistakes are corrected for you. When time runs out, the word in the box is your answer.</p>
   <p>After each round, you can read perfect words and basic words for the sentence, and what they mean. Play the daily game every day to keep your streak. You can practice as much as you like.</p>
   <p class="small">The percentages for common answers are simulated. <span id="judgeNote">The judge is built in and works offline.</span></p>
+</dialog>
+
+<dialog id="coachHelp" aria-labelledby="coachHelpTitle">
+  <div class="helpHead"><h2 id="coachHelpTitle">How it works</h2><button type="button" class="icon" data-act="closeHelp" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
+  <p>You write a thesis, and then a PEA paragraph that proves it. PEA means Point, Evidence, Analysis. Here is one about Macbeth:</p>
+  <ol class="recap parts" id="chParts"></ol>
+  <div id="chCoach">
+    <p>The coach makes four checks on each part. Then the part gets a category:</p>
+    <ul class="recap" id="chScale"></ul>
+    <p>Below Perfect? Change your sentence and check it again, as often as you like. The coach gives you ideas and better words, but where a thought is missing, it leaves a blank for you.</p>
+  </div>
+  <p class="small" id="chWho"></p>
 </dialog>
 
 <div id="toast" role="status" aria-live="polite"></div>
@@ -166,6 +305,9 @@
 <script src="js/sound.js"></script>
 <script src="js/confetti.js"></script>
 <script src="js/appeal.js"></script>
+<script src="js/texts.js"></script>
+<script src="js/coach.js"></script>
+<script src="js/essay.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>

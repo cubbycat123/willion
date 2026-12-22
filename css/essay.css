@@ -1,0 +1,249 @@
+/* The essay coach. Colours, type, buttons and categories come from style.css.
+   On a phone everything is one column that scrolls. On a wide screen the text (or the verdict) stands on the left
+   and the student's work on the right. */
+
+/* ---------- title: the four parts, one bar each ---------- */
+.bars { display: grid; grid-template-rows: repeat(4, 1fr); }
+.bar { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 16px 0 20px; background: var(--field); color: var(--on); transition: background-color .35s, color .35s; }
+.bar p { position: relative; line-height: 1.2; }
+.bar b { display: block; font: 900 clamp(23px, min(7.6cqw, var(--ph, 340px) * .1), 84px)/1 var(--serif); letter-spacing: -.04em; }
+.bar span { display: block; margin-top: .25em; font-weight: 500; font-size: clamp(14px, var(--ph, 340px) * .03, 21px); }
+.bar em { position: relative; font: 700 clamp(15px, var(--ph, 340px) * .034, 24px)/1.2 var(--sans); white-space: nowrap; }
+.bar .mark { right: 2%; top: 50%; width: calc(var(--ph, 340px) * .25 * .92); height: calc(var(--ph, 340px) * .25 * .92); transform: translateY(-50%); }
+
+.shelf h2 { padding: 6px 0 8px; font: 800 20px/1.2 var(--serif); letter-spacing: -.03em; }
+.shelf li { border-top: 1px solid var(--line); }
+.shelf li button { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0 14px; width: 100%; min-height: 60px; padding: 8px 0; border: 0; background: none; text-align: left; line-height: 1.25; }
+.shelf b { font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.shelf .tiles { grid-row: 1 / 3; }
+.shelf > .btn { width: 100%; }
+.shelf li button > span:last-child { font-size: 15px; color: var(--soft); }
+.tiles { display: grid; grid-template-columns: 20px 20px; gap: 2px; }
+.tiles .tile { width: 20px; height: 20px; }
+
+/* ---------- the desk: read, own topic, write ---------- */
+.desk { padding: var(--safe-t) 20px calc(28px + var(--safe-b)); }
+.deskTop { display: flex; align-items: center; gap: 6px; min-height: 52px; margin: 0 -10px; font-weight: 600; font-size: 15px; line-height: 1.2; }
+.deskTop p { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.desk h2 { font: 900 38px/1 var(--serif); letter-spacing: -.05em; outline: 0; text-wrap: balance; }
+.job { margin-top: 8px; font-size: 16px; line-height: 1.4; color: var(--soft); text-wrap: pretty; }
+.head { padding-bottom: 14px; }
+.pips i.ticked { background: var(--ink); }
+.pips i.now { background: none; }
+
+/* the text itself */
+.page { margin: 0 -20px; background: var(--tint); }
+section.page { padding: 20px 20px 22px; }
+.page h3 { outline: 0; font: 900 30px/1.02 var(--serif); letter-spacing: -.045em; text-wrap: balance; }
+.page .by { margin-top: 6px; font-weight: 600; font-size: 15px; line-height: 1.35; }
+.page .intro { margin-top: 10px; font-size: 16px; line-height: 1.45; color: var(--soft); text-wrap: pretty; }
+.lines { margin-top: 16px; font: 500 19px/1.55 var(--serif); letter-spacing: -.01em; }
+.lines p + p { margin-top: .55em; }
+.lines.verse { font-size: clamp(15.5px, 4.3vw, 19px); letter-spacing: -.018em; }
+.lines.verse p + p { margin-top: 0; }
+.lines.verse p { padding-left: 1.2em; text-indent: -1.2em; }
+.lines.verse p.space { margin-top: .9em; }
+.lines .cut { color: var(--soft); }
+.know { display: grid; gap: 4px; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 15px; line-height: 1.4; }
+.know dt, .know dd { display: inline; }
+.know dt { margin-right: .4em; font-weight: 700; }
+.know dd { color: var(--soft); }
+.page > .btn, #wPageIn > .btn { margin-top: 18px; }
+details.page > summary { display: flex; align-items: center; justify-content: space-between; min-height: 50px; padding: 0 20px; font-weight: 700; font-size: 16px; cursor: pointer; list-style: none; }
+details.page > summary::-webkit-details-marker { display: none; }
+details > summary svg { flex: none; width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s; }
+details[open] > summary svg { transform: rotate(180deg); }
+details.page > div { padding: 6px 20px 22px; }
+
+/* choosing a quotation */
+.how { margin-top: 14px; font-weight: 700; font-size: 16px; line-height: 1.35; }
+.pickable { cursor: text; }
+.pickable .w { padding: .1em 0; border-radius: 3px; cursor: pointer; }
+.pickable .w.on { background: #ffc526; color: #131313; box-shadow: .16em 0 0 #ffc526, -.16em 0 0 #ffc526; border-radius: 0; }
+.pick { position: sticky; bottom: calc(12px + var(--safe-b)); width: 100%; font-family: var(--serif); }
+@media (hover: hover) { .pickable .w:not(.on):hover { background: color-mix(in srgb, var(--ink) 12%, transparent); } }
+
+/* the student's side */
+.work { padding-top: 18px; }
+.question { font-size: 27px !important; line-height: 1.12 !important; letter-spacing: -.035em !important; }
+.work > .actions { margin-top: 20px; }
+.sofar { display: grid; gap: 10px; }
+.sofar:empty { display: none; }
+.sofar + .hint, .sofar + .hint[hidden] + .paper, .hint + .paper { margin-top: 16px; }
+.sofar:empty + .hint, .sofar:empty + .hint[hidden] + .paper { margin-top: 0; }
+.sofar dt { font-weight: 700; font-size: 14px; line-height: 1.35; }
+.sofar dd { font: 500 17px/1.42 var(--serif); letter-spacing: -.01em; overflow-wrap: anywhere; }
+.edit { min-height: 28px; margin: -4px -6px; padding: 4px 6px; border: 0; background: none; font: 600 15px/1.2 var(--sans); letter-spacing: 0; text-decoration: underline; text-underline-offset: 3px; }
+.edit { position: relative; } .edit::after { content: ""; position: absolute; inset: -8px 0; }        /* 44px to touch, 28px to look at */
+.parts .edit::after { inset: -2px 0; }
+.hint { display: flex; align-items: flex-start; gap: 12px; padding: 14px 0; border-block: 1px solid var(--line); font-size: 16px; line-height: 1.42; }
+.hint .tile { width: 36px; height: 36px; margin-top: 2px; }
+.hint p { flex: 1; min-width: 0; text-wrap: pretty; }
+#draft, .ask input, .ask textarea { display: block; width: 100%; padding: 12px 14px; border: 2px solid var(--ink); border-radius: var(--r); background: var(--bg); -webkit-appearance: none; appearance: none; }
+#draft { min-height: 124px; overflow: hidden; resize: none; font: 500 20px/1.45 var(--serif); letter-spacing: -.012em; }
+#draft::placeholder, .ask ::placeholder { color: var(--soft); opacity: 1; }
+#draft:focus, .ask :focus { outline: 0; box-shadow: inset 0 0 0 1.5px var(--ink); }
+.desk .say { display: block; min-height: 0; max-width: none; padding: 10px 0 0; text-wrap: pretty; }
+.desk .say:empty { display: none; }
+#work > .btn { width: 100%; margin-top: 12px; }
+#work > #wDelete { margin-top: 22px; }
+.ask { margin-top: 18px; }
+.ask label { display: block; margin-bottom: 6px; font-weight: 700; font-size: 16px; line-height: 1.3; }
+.ask label span { font-weight: 500; color: var(--soft); }
+.ask small { display: block; margin: -3px 0 8px; font-size: 15px; line-height: 1.35; color: var(--soft); }
+.ask textarea { resize: vertical; line-height: 1.45; }
+#ownForm > .btn { width: 100%; margin-top: 20px; }
+
+/* starters, strong words, checklist */
+.aid { margin-top: 18px; }
+.aid .tabs { gap: 20px; }
+.aid ul { margin-top: 4px; }
+.aid li + li { border-top: 1px solid var(--line); }
+.aid li button { display: block; width: 100%; min-height: 48px; padding: 10px 0 11px; border: 0; background: none; text-align: left; text-wrap: pretty; }
+.starters small { display: block; margin-bottom: 3px; font-size: 14px; line-height: 1.3; color: var(--soft); }
+.starters button > span { font: 500 18px/1.45 var(--serif); letter-spacing: -.01em; }
+.words button { line-height: 1.35; }
+.words b { margin-right: .5em; font: 800 19px/1.2 var(--serif); letter-spacing: -.025em; }
+.words span { font-size: 16px; color: var(--soft); }
+.aid .checks li { padding: 11px 0; line-height: 1.38; }
+.aid .checks b, .aid .checks span { display: block; font-size: 16px; }
+.aid .checks span { color: var(--soft); }
+@media (hover: hover) { .aid li button:hover, .shelf li button:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; } }
+
+/* ---------- the coach's answer ---------- */
+.stage { position: relative; height: clamp(196px, 36vh, 340px); overflow: hidden; background: var(--field); color: var(--on); container-type: inline-size; transition: color .3s .3s; }
+.stage.self { --field: var(--tint); --shade: var(--line); --on: var(--ink); }
+.stage .stack { top: 0; transition: transform 1s cubic-bezier(.6, 0, .15, 1); transform: translateY(calc(var(--n, 0) * 100%)); }
+.stage .book { flex: 0 0 100%; }
+.stage.self .book { --field: var(--tint); --shade: var(--line); --on: var(--ink); }
+.stage .mark { width: min(80cqw, var(--ph, 260px) * .9); height: min(80cqw, var(--ph, 260px) * .9); right: -9cqw; bottom: calc(var(--ph, 260px) * .05); }
+.stage .lock { position: absolute; left: 20px; bottom: calc(var(--ph, 260px) * .1); font-size: clamp(38px, min(14.5cqw, var(--ph, 260px) * .25), 150px); }
+.stage .corner { color: var(--on); }
+.ruling { padding: 20px 20px 0; }
+.ruling .quote { font-size: 23px; line-height: 1.22; }
+.why { margin-bottom: 14px; font-size: 16px; line-height: 1.42; text-wrap: pretty; }
+.waiting .quote { font-weight: 500; color: var(--soft); min-height: 3.66em; }
+.ruling.self .quote { font-size: 20px; }
+.mine { margin-top: 14px; font: 500 18px/1.48 var(--serif); letter-spacing: -.01em; overflow-wrap: anywhere; }
+.ruling > .checks { margin-top: 14px; border-top: 1px solid var(--line); }
+.ruling > .checks li { display: flex; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.box { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border: 2px solid var(--soft); border-radius: 50%; }
+.box svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.yes .box { border-color: #1a7f4e; background: #1a7f4e; color: #fff; }
+.no .box { border-color: var(--bad); color: var(--bad); }
+.ruling > .checks b { display: block; font-weight: 700; font-size: 17px; line-height: 1.45; }
+.ruling > .checks p, .says > span { display: block; font-size: 16px; line-height: 1.38; color: var(--soft); text-wrap: pretty; }
+.ruling > .checks p:empty { display: none; }
+.ruling.self > .checks li { padding: 0; }
+.ruling.self > .checks button { display: flex; gap: 12px; width: 100%; padding: 11px 0; border: 0; background: none; text-align: left; }
+.later section { margin-top: 20px; }
+.later h3 { font: 800 21px/1.2 var(--serif); letter-spacing: -.03em; }
+.later h3 + p { margin-top: 4px; font-size: 17px; line-height: 1.45; text-wrap: pretty; }
+.swaps { display: grid; gap: 10px; margin-top: 10px; }
+.swaps li { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 16px; line-height: 1.35; }
+.swaps li > span { color: var(--soft); }
+.swaps .plain { display: block; }
+.swap { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 14px; border: 2px solid var(--ink); border-radius: var(--r); background: none; font-weight: 700; font-size: 16px; line-height: 1.2; text-align: left; }
+.swap svg { flex: none; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.swap s { font-weight: 500; text-decoration-thickness: 1px; }
+.swap[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+#mBetterBox:has(> div[hidden]) { margin-top: 10px; }
+#mShow { margin-left: -2px; padding: 0; }
+.better { margin-top: 10px; padding: 14px 16px; background: var(--tint); border-radius: var(--r); font: 500 18px/1.5 var(--serif); letter-spacing: -.01em; overflow-wrap: anywhere; }
+.hold { white-space: nowrap; }
+.better .gap, .starters .gap { width: 2.7em; border-bottom-width: 2px; }
+#mUse { width: 100%; margin-top: 10px; }
+#mark .foot { position: sticky; bottom: 0; grid-template-columns: 1fr 1fr; gap: 10px; margin: 18px -20px 0; padding: 12px 20px calc(12px + var(--safe-b)); border-top: 1px solid var(--line); background: var(--bg); }
+#mark .foot .btn { padding: 0 10px; }
+.waiting .foot .btn { grid-column: 1 / -1; }
+
+/* ---------- the finished paragraph ---------- */
+.verdict.self { background: var(--tint); color: var(--ink); --shade: var(--line); --field: var(--tint); }
+.parts .text { color: var(--ink); font: 500 17px/1.48 var(--serif); letter-spacing: -.01em; overflow-wrap: anywhere; }
+.parts .got .n { font: 600 15px/1.2 var(--sans); letter-spacing: 0; }
+.parts .edit { justify-self: start; min-height: 40px; margin: 2px -6px -6px; }
+.model .parts li, #chParts li { display: block; }
+#paper .actions { margin-top: 18px; }
+#pBox { width: 100%; margin-top: 12px; padding: 12px; border: 2px solid var(--ink); border-radius: var(--r); background: var(--bg); font-size: 16px; line-height: 1.5; }
+.model { margin-top: 18px; border-block: 1px solid var(--line); }
+.model > summary { display: flex; align-items: center; justify-content: space-between; min-height: 54px; font-weight: 700; font-size: 17px; cursor: pointer; list-style: none; }
+.model > summary::-webkit-details-marker { display: none; }
+.model .recap li:last-child, #chParts li:last-child { border-bottom: 0; }
+#chParts .text { font-size: 16px; }
+
+/* ---------- wider screens ---------- */
+/* a tablet: colour fills the width, and everything written keeps to one column of 640px */
+@media (min-width: 600px) and (max-width: 899px) and (min-height: 481px) {
+  .bar { padding-inline: max(20px, 50% - 304px); }
+  .bar .mark { right: max(2%, 50% - 320px); }
+  .desk > .head, .desk > .work { width: min(100%, 640px); margin-inline: auto; }
+  details.page > summary, details.page > div, .ruling { padding-inline: max(20px, 50% - 320px); }
+  section.page { padding-inline: max(20px, 50% - 300px); }        /* measured inside the desk, which has 20px on both sides */
+  .stage .lock { left: max(20px, 50% - 320px); }
+  #mark .foot { margin-inline: 0; padding-inline: 0; }
+}
+
+/* two columns */
+@media (min-width: 900px), (min-width: 560px) and (max-height: 480px) {
+  .desk { display: grid; grid-template-columns: 1fr 1.12fr; grid-template-rows: auto 1fr; padding: 0; min-height: 100vh; min-height: 100dvh; }
+  .desk > .page { grid-column: 1; grid-row: 1 / 3; margin: 0; position: sticky; top: 0; height: 100vh; height: 100dvh; overflow: auto; }
+  .desk > .head, .desk > .work { grid-column: 2; }
+  details.page > summary { display: none; }
+  #own { grid-template-columns: 1fr; }
+  #own > * { grid-column: 1; width: min(100%, 760px); margin-inline: auto; }
+  #mark { display: grid; grid-template-columns: 1fr 1.12fr; min-height: 100vh; min-height: 100dvh; }
+  .stage { position: sticky; top: 0; height: 100vh; height: 100dvh; }
+  .stage .mark { width: min(92cqw, var(--ph, 700px) * .8); height: min(92cqw, var(--ph, 700px) * .8); right: -16cqw; bottom: auto; top: 12%; }
+  #mark .ruling { display: flex; flex-direction: column; }
+  #mark .foot { margin-top: auto; }
+  .later { padding-bottom: 20px; }
+}
+@media (min-width: 900px) and (min-height: 481px) {
+  .bar { padding: 0 44px 0 48px; }
+  .bar .mark { right: -2%; }
+  .shelf { max-width: 440px; }
+  .desk > .head { padding: 26px clamp(32px, 4.5vw, 76px) 0; }
+  .desk > .work { padding: 20px clamp(32px, 4.5vw, 76px) 48px; }
+  .desk > .head > *, .desk > .work > * { max-width: 760px; }
+  .deskTop { max-width: 780px !important; font-size: 16px; }
+  .desk h2 { font-size: clamp(48px, 4.6vw, 72px); margin-top: 10px; }
+  .question { font-size: clamp(34px, 3.2vw, 48px) !important; }
+  .job { margin-top: 12px; font-size: 19px; }
+  .desk > section.page, .desk > details.page > div { padding: 44px clamp(32px, 4.5vw, 72px) 48px; }
+  .page h3 { font-size: clamp(38px, 3.8vw, 58px); }
+  .page .by { font-size: 17px; } .page .intro { font-size: 18px; }
+  .lines { margin-top: 22px; font-size: 22px; } .lines.verse { font-size: clamp(17px, 1.62vw, 24px); }
+  .know { font-size: 17px; margin-top: 24px; padding-top: 18px; } .how { font-size: 17px; }
+  .sofar dd { font-size: 19px; } .sofar dt { font-size: 15px; } .hint { font-size: 17px; }
+  #draft { min-height: 150px; padding: 16px 18px; font-size: 23px; }
+  .work > .actions { max-width: 440px; }
+  #work > .btn, #ownForm > .btn { width: auto; min-width: 240px; min-height: 60px; font-size: 19px; }
+  #work > #wDelete { min-width: 0; margin-top: 30px; padding-inline: 0; font-size: 17px; }
+  .aid .tabs { gap: 30px; margin-top: 8px; } .aid .tabs button { font-size: 18px; min-height: 50px; }
+  .starters button > span { font-size: 20px; } .starters small { font-size: 15px; }
+  .aid .words { display: grid; grid-template-columns: 1fr 1fr; column-gap: 32px; } .aid .words li { border-top: 0; border-bottom: 1px solid var(--line); }
+  .stage .lock { left: 44px; bottom: 44px; font-size: clamp(64px, 15.5cqw, 150px); }
+  .stage .corner { right: 18px; top: 18px; }
+  .ruling { padding: 44px clamp(32px, 4.5vw, 76px) 0; }
+  .ruling > * { max-width: 720px; }
+  .ruling .quote { font-size: clamp(28px, 2.6vw, 38px); } .ruling.self .quote { font-size: 26px; }
+  .mine { font-size: 21px; margin-top: 18px; }
+  .ruling > .checks { margin-top: 22px; } .ruling > .checks b { font-size: 18px; } .ruling > .checks p, .says > span { font-size: 17px; }
+  .later h3 { font-size: 24px; } .later h3 + p { font-size: 18px; } .better { font-size: 20px; }
+  #mUse { width: auto; }
+  #mark .foot { margin-inline: 0; padding: 18px 0 28px; } #mark .foot .btn { min-height: 60px; font-size: 19px; }
+  .parts .text { font-size: 19px !important; }
+}
+/* a phone on its side */
+@media (min-width: 560px) and (max-height: 480px) {
+  .bar { padding: 0 14px 0 18px; }
+  .desk > .head { padding: 0 calc(16px + var(--safe-r)) 0 20px; }
+  .desk > .work { padding: 10px calc(16px + var(--safe-r)) 20px 20px; }
+  .desk > section.page, .desk > details.page > div { padding: 14px 18px 18px calc(18px + var(--safe-l)); }
+  .desk h2 { font-size: 30px; } .page h3 { font-size: 24px; } .lines { font-size: 17px; margin-top: 10px; } .lines.verse { font-size: 15.5px; }
+  .job { margin-top: 4px; font-size: 15px; }
+  #draft { min-height: 92px; font-size: 18px; }
+  .stage .lock { left: calc(18px + var(--safe-l)); font-size: 12.5cqw; }
+  .ruling { padding: 14px calc(18px + var(--safe-r)) 0 20px; }
+  #mark .foot { padding: 8px 20px; } #mark .foot .btn { min-height: 44px; font-size: 16px; }
+}
