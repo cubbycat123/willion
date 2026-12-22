@@ -132,6 +132,7 @@ Each of these is a line in a text file. The number is the sentence's `id`. Rebui
 | Why a word lost points | `tools/fit_grades.txt`, with a letter (the top of the file lists them) | `1 48 f: departed exited` |
 | What a word means | `tools/meanings.txt` | `crept: moved slowly and quietly, so nobody would notice` |
 | What it means in one sentence only | the same file, with the sentence's number | `16 made: “made his way” means moved forward` |
+| What it means as one part of speech | the same file, with `past`, `adj`, `adv` or `noun` | `adj calm: quiet and relaxed` |
 | Whether a word is accepted | the end of `tools/sense_by_hand.txt` | `1 yes: orbited` or `1 no: orbited` |
 
 The first nine Perfect words of a sentence are the ones players are shown as examples, so put the most useful ones there.
@@ -173,6 +174,6 @@ Which words are accepted at all comes from five more files. Where they disagree,
 | `sense_learned.txt` | Rarer words, judged by a classifier trained on the rulings above |
 | `sense_scores.tsv` | Everything else: how strongly a small language model, Qwen3-8B, agreed that the finished sentence works |
 
-`tools/build_meanings.py` makes `data/meanings.js` from `meanings.txt`, short meanings for about 2,260 words in simple English.
+`tools/build_meanings.py` makes `data/meanings.js` from `meanings.txt`, short meanings for about 2,200 words in simple English.
 
 Claude sorted and graded the words and wrote the meanings while building the game. Sources and licenses are in [CREDITS.md](CREDITS.md).

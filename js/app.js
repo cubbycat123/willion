@@ -423,7 +423,8 @@
     // On a small screen, leave out what matters least so that the card never needs scrolling
     const row = (i) => TABS.map((c) => $("list-" + c).children[i]).filter(Boolean);
     const spare = [row(2), [$("rMine")], [$("rSentence")], row(1), [$("rCommon").parentNode]];
-    const crowded = () => (side ? inner.scrollHeight > inner.clientHeight + 1 : card.offsetHeight > Math.max(H * 0.66, H - 215));
+    const low = (n) => n.getBoundingClientRect().bottom, over = () => Math.max(...[...inner.children].map(low)) + inner.scrollTop - low(inner);
+    const crowded = () => (side ? over() > 0.1 : card.offsetHeight > Math.max(H * 0.66, H - 215));
     spare.flat().forEach((n) => n.classList.remove("spare"));
     for (const group of spare) if (crowded()) group.forEach((n) => n.classList.add("spare"));
     const V = side ? H : H - card.offsetHeight, under = side ? 0 : 34;

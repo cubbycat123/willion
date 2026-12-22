@@ -95,6 +95,8 @@ test("each sentence has words to learn from, in two lists, each with a meaning",
   }
   for (const words of Object.values(w.WS_MEANINGS)) for (const [x, m] of Object.entries(words)) assert.ok(m.length > 2 && m.length < 90 && !/[{}<>_.]$|undefined/.test(m), `${x}: ${m}`);
   assert.notEqual(w.WS.meaning(13, "empty"), w.WS.meaning(3, "empty"), "a word is explained in the sense the sentence gives it");
+  for (const [id, x, says] of [[11, "calm", /way of being/], [13, "calm", /relaxed/], [13, "sad", /^unhappy/], [8, "polished", /shiny/], [20, "polished", /ate all/], [2, "advanced", /moved/], [19, "tired", /rest/], [3, "tired", /boring/]])
+    assert.match(w.WS.meaning(id, x), says, `${x} in ${id}`);
 });
 
 test("a sentence without a word list still works", () => {

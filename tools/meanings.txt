@@ -1,7 +1,8 @@
 # Short meanings in simple English, written for learners.
 #   word: meaning            used in every sentence where the word is accepted
 #   1,6 word: meaning        used only in sentences 1 and 6
-# Words that are not here get their meaning from WordNet (see build_meanings.py).
+#   adj word: meaning        used in every sentence that needs an adjective (also past, adv and noun)
+# The most exact line wins. A word that is not here is shown without a meaning.
 
 # verbs, already in the past tense
 climbed: went up or over something, using hands and feet
@@ -78,7 +79,6 @@ toddled: walked with short, unsteady steps, like a small child
 waddled: walked with short steps, moving from side to side, like a duck
 sprinted: ran as fast as possible for a short distance
 6 tore: ran very fast
-tore: pulled something apart
 drew: made a picture or lines with a pen
 scribbled: drew or wrote quickly and messily
 doodled: drew small pictures without thinking much
@@ -164,7 +164,8 @@ absconded: left secretly after doing something wrong; people say “absconded wi
 perambulated: walked around; a very old, formal word
 
 # adjectives
-lame: weak and hard to believe
+lame: weak and not very good; an informal word
+3 lame: weak and hard to believe
 3 weak: not good enough to believe
 flimsy: weak and easy to see through
 ridiculous: so silly that people laugh at it
@@ -525,7 +526,6 @@ weakened: became less strong
 whisked: took something away very quickly
 wormed: twisted slowly through, like a worm
 wound: moved in long curves; say it like “sound”
-polished: made something shine
 launched: started moving with great force
 
 # more adjectives
@@ -668,7 +668,8 @@ nonsensical: with no meaning; silly
 obscure: not well known; hard to find
 obvious: very easy to see or understand
 15 offensive: very unpleasant
-old: used many times before
+old: not new; from a long time ago
+3 old: used many times before
 outrageous: so bad that it makes people angry
 overlooked: not noticed by other people
 overpowering: too strong
@@ -851,7 +852,7 @@ nonchalantly: in a relaxed way, as if it did not matter
 numbly: without feeling anything
 once: one time; in the past
 perfectly: in the best possible way
-personally: by himself, not through another person
+personally: doing it yourself, not through another person
 playfully: in a fun way
 promptly: without waiting
 proudly: feeling very pleased with yourself
@@ -1010,7 +1011,7 @@ chomped: ate with loud bites
 cleared: opened a path by moving things away
 colored: made pictures with a pen
 coloured: made pictures with a pen
-complained: said that he was not happy
+complained: said that something was wrong
 compressed: became flatter under pressure
 consumed: ate or drank everything; a formal word
 12 crashed: fell with a loud noise
@@ -1103,7 +1104,6 @@ sighed: let out a long, slow breath
 skulked: moved quietly, not wanting to be seen
 slammed: hit something hard
 slapped: hit with an open hand
-sliced: cut into thin pieces
 16 sliced: moved through easily, like a knife
 smashed: broke loudly into pieces
 smiled: made a happy face
@@ -1116,7 +1116,7 @@ squeezed: pushed through a small space
 stared: looked for a long time
 stayed: did not leave
 steered: chose which way to go
-stood: stayed on his feet
+stood: was on the feet, not sitting
 12 stood: stayed up and did not fall
 stretched: made the body long
 12 stretched: became longer under pressure
@@ -1139,7 +1139,7 @@ toured: walked around to see everything
 tripped: hit something with a foot and nearly fell
 turned: changed direction
 twisted: turned in different directions
-vacuumed: cleaned the floor with a machine
+vacuumed: sucked something up, like a machine that cleans floors
 ventured: went carefully into a new or dangerous place
 waded: walked with difficulty, as if through water
 waltzed: walked in easily, as if dancing
@@ -1312,7 +1312,7 @@ pricey: expensive; an informal word
 private: not for everyone to know
 professional: like someone who does it as a job
 proud: pleased with yourself
-rare: not happening often
+rare: not often seen or found
 recent: from a short time ago
 recondite: known by very few people; a rare word
 red: the color of blood
@@ -1390,7 +1390,7 @@ yellow: the color of a lemon
 young: not old
 
 # adverbs
-abruptly: suddenly, in a way that is not polite
+abruptly: suddenly, with no warning
 accidentally: by mistake; not on purpose
 adroitly: with skill; a formal word
 agilely: with quick, easy movements; a rare word
@@ -1476,7 +1476,7 @@ really: very much; in fact
 recently: a short time ago
 respectfully: in a polite way
 rightly: for a good reason
-sarcastically: saying the opposite of what he meant
+sarcastically: saying the opposite of what you mean
 seriously: in a serious way; very badly
 shamefully: in a way that you should feel bad about
 significantly: in an important way; a lot
@@ -1542,7 +1542,6 @@ death: the end of life
 delay: when something happens later than planned
 demands: strong requests
 depression: a long, deep sadness
-depth: being deep
 desire: a strong wish
 destruction: when everything is broken
 difficulty: a problem; not being easy
@@ -2255,3 +2254,275 @@ unwisely: in a way that is not smart
 mutely: without speaking
 insidiously: slowly and secretly, causing harm
 bravely: without showing fear
+
+# The same word used another way. The meanings above were written with one sentence in mind, and these are for the others.
+# as an adjective
+adj calm: quiet and relaxed
+adj fun: enjoyable; making you happy
+adj fast: moving or happening quickly
+adj faded: less bright or strong than before
+adj foreboding: making you feel that something bad will happen
+adj forced: not real or natural
+adj polished: smooth and shiny; very well made
+adj twisted: strange, in an unpleasant way
+adj cracked: with thin lines where it is broken
+adj crying: with tears in the eyes
+adj screaming: very loud and high
+adj yelling: very loud, like shouting
+adj kindly: kind and gentle
+adj discontent: not happy with things
+adj cursed: under bad magic
+adj colored: having a color, not only black and white
+adj coloured: having a color, not only black and white
+adj pointed: with a sharp end
+adj tilted: with one side higher than the other
+adj curved: round, not straight
+adj stretched: pulled until it is long
+adj smashed: broken into pieces
+adj vanished: gone, impossible to find
+adj screamed: said in a very loud, high voice
+adj sighed: said with a long, slow breath
+adj grunted: said with a short, low sound, like a pig
+adj grumbled: said in a low, unhappy voice
+adj edged: with a border around it
+adj staggered: extremely surprised
+adj streaked: with long, thin lines of color
+adj padded: filled with something soft
+adj collapsed: fallen down
+adj crumbled: broken into small pieces
+adj settled: calm and comfortable
+adj compressed: pressed into a small space
+adj crushed: pressed until it is broken
+adj fractured: with cracks in it
+adj powered: using a motor or electricity
+adj shattered: broken into many small pieces
+adj splintered: broken into thin, sharp pieces
+adj charmed: pleased, because someone is nice
+adj stripped: with the outside part taken off
+adj eroded: slowly worn away by water or wind
+adj weakened: less strong than before
+adj tensed: tight and worried
+adj rattled: nervous, because something went wrong
+adj dread: making people very afraid; a formal word
+adj rubbish: very bad; an informal British word
+adj garbage: very bad; an informal word
+adj trash: very bad; an informal word
+adj nonsense: with no meaning; silly
+# as a verb
+past advanced: moved forward
+past panicked: suddenly became very afraid
+past stressed: became worried and tense
+past resigned: left a job by choice
+past rotted: slowly went bad and weak, like old wood
+past decayed: slowly became weak and rotten
+past detached: came off something bigger
+past weathered: got through a hard time
+past bored: made people feel tired and not interested
+past confused: made people not understand
+past devastated: destroyed completely
+# as an adverb
+adv deadpan: without smiling, as if it is not a joke
+adv bloody: a rude word for “very” (British)
+adv loud: with a lot of noise
+adv bad: a lot; in good English, say “badly”
+# as a noun
+noun quiet: when there is little or no noise
+noun dark: when there is no light
+noun cold: a low temperature
+noun cool: a nice, slightly cold feeling
+noun evil: something very bad and cruel
+noun suffering: pain and sadness
+noun humdrum: ordinary life, the same every day
+5 warmth: a pleasant warm feeling
+5 clarity: clear thinking
+11 depth: serious, careful thinking
+# an excuse
+3 dark: about sad or bad things
+3 rocky: not steady or strong
+3 rotten: very bad; an informal word
+3 solid: strong and easy to believe
+3 strong: easy to believe; hard to argue with
+3 toxic: very harmful
+3 warped: strange and not normal
+# a yacht
+8 bare: with nothing on it
+8 flat: low and level
+8 flimsy: thin and easy to break
+8 foul: very unpleasant
+8 hollow: empty inside
+8 loud: so bright that everybody looks
+8 miserable: so bad that it makes you unhappy
+8 ponderous: slow and heavy; a formal word
+8 thin: not thick or wide
+8 tough: strong and hard
+# a detail
+9 costly: causing a big loss
+9 dark: about sad or bad things
+9 exposed: open, with nothing covering it
+9 grim: dark, sad and unpleasant
+9 meaty: full of interesting information
+9 serious: important, and maybe bad
+9 solid: strong; that you can trust
+9 stark: very clear, in a hard way
+# a look on someone's face
+13 bitter: angry and sad, because something was not fair
+13 bright: happy and full of life
+13 critical: looking for mistakes
+13 crushed: very sad and disappointed
+13 curious: wanting to know more
+13 dark: angry, or a little evil
+13 dead: with no life or feeling
+13 distant: as if your mind is somewhere else
+13 dry: serious, but maybe joking
+13 dubious: not sure that something is true
+13 foul: very unpleasant
+13 gray: pale and sad
+13 green: looking sick
+13 grey: pale and sad
+13 hollow: with no real feeling
+13 icy: very unfriendly
+13 obscure: hard to understand
+13 remote: as if your mind is far away
+13 sad: unhappy
+13 shaky: shaking a little, because of fear
+13 shattered: extremely shocked and sad
+13 soft: kind and gentle
+13 stony: showing no feeling, hard like stone
+13 stoney: showing no feeling, hard like stone
+13 stormy: very angry
+13 suspicious: feeling that something is wrong
+13 tired: needing to rest or sleep
+13 tough: strong and hard
+13 twisted: bent out of its normal shape
+# a smell
+15 bloody: like blood
+15 bright: fresh and strong
+15 concentrated: very strong
+15 dark: heavy and strange
+15 deep: strong and heavy
+15 good: pleasant
+15 grassy: like fresh grass
+15 green: like fresh plants
+15 grim: dark, sad and unpleasant
+15 heavy: strong, and slow to go away
+15 loud: very strong
+15 miserable: so bad that it makes you unhappy
+15 misty: light and a little wet
+15 mossy: like wet moss, a soft green plant
+15 sandy: like sand
+15 sick: making you feel ill
+15 soft: gentle, not strong
+15 thin: weak
+15 volcanic: like smoke from a volcano
+15 vulgar: very unpleasant
+# a laugh
+19 bitter: angry and sad, because something was not fair
+19 craggy: rough, like old rocks
+19 dark: angry, or a little evil
+19 desolate: very sad and lonely
+19 dirty: a little rude
+19 dry: short, with little real joy
+19 easy: relaxed and natural
+19 empty: with no real feeling
+19 foggy: not clear
+19 foul: very unpleasant
+19 free: relaxed, with nothing held back
+19 full: deep and strong
+19 good: pleasant
+19 heavy: deep and loud
+19 high: like the top notes on a piano
+19 hollow: with no real feeling
+19 inhospitable: not friendly or welcoming
+19 sad: unhappy
+19 shaky: shaking a little, because of fear
+19 smokey: low and a little rough
+19 smoky: low and a little rough
+19 stormy: very angry
+19 thin: weak
+19 tired: needing to rest or sleep
+19 tough: strong and hard
+19 unstable: changing suddenly, as if out of control
+# a lecture
+21 barren: with nothing interesting in it
+21 dark: about sad or bad things
+21 dead: with no life or feeling
+21 deep: serious, with a lot to think about
+21 desolate: very sad and lonely
+21 distant: as if the speaker's mind is somewhere else
+21 empty: with no real ideas in it
+21 grim: dark, sad and unpleasant
+21 heavy: serious and hard to follow
+21 icy: very unfriendly
+21 miserable: so bad that it makes you unhappy
+21 musty: old-fashioned and boring
+21 narrow: about only one small subject
+21 obscure: hard to understand
+21 unreadable: very hard or boring to read
+21 windy: using too many words
+# a cliff
+23 dead: with nothing living there
+23 grim: dark, sad and unpleasant
+23 hollow: empty inside
+23 lifeless: with nothing living there
+23 miserable: so bad that it makes you unhappy
+23 ponderous: slow and heavy; a formal word
+23 short: not high
+23 straight: going directly up, without a curve
+23 thin: not thick or wide
+23 twisted: bent out of its normal shape
+# the raccoon, the toddler, the cat, the bridge
+1 broke: “broke out” means escaped
+1 pushed: used force to get out
+1 tore: ran very fast
+6 ripped: moved very fast; an informal word
+10 settled: sat down and got comfortable
+10 slipped: moved smoothly and quietly
+12 busted: broke; an informal word
+12 heaved: moved up and down, slowly and heavily
+12 jumped: moved up suddenly
+12 popped: broke with a short, loud sound
+12 ripped: came apart suddenly
+12 rolled: moved from side to side
+12 tore: came apart, like paper
+# the mayor, who did it to “his way”
+16 bowed: bent the head and body to be polite
+16 broke: used force to get through
+16 busted: used force to get through; an informal word
+16 drove: pushed forward with force
+16 flew: moved very fast
+16 ripped: used wild force to get through
+16 slipped: moved smoothly and quietly
+16 smashed: used great force to get through
+16 snapped: spoke in a quick, angry way
+16 tore: used wild force to get through
+# the dog, who did it to the steak
+20 blew: moved something with a strong breath
+20 bolted: ate very fast, almost without chewing
+20 catapulted: threw something with great force
+20 cleared: took something away, so that nothing was left
+20 drew: pulled something slowly
+20 dropped: let something fall
+20 eased: moved something slowly and carefully
+20 edged: pushed something slowly, a little at a time
+20 flipped: turned something over quickly
+20 got: took; a very general word
+20 hustled: took something away in a hurry
+20 jerked: pulled something suddenly
+20 launched: sent something flying
+20 maneuvered: moved something with skill
+20 moved: took something from one place to another
+20 popped: pulled something off quickly
+20 rolled: pushed something so that it turned over and over
+20 rushed: took something away in a hurry
+20 scooted: pushed something quickly
+20 shuffled: pushed something slowly
+20 shuttled: carried something back and forth
+20 slid: pulled something smoothly over a surface
+20 snapped: took something with a quick bite
+20 sneaked: took something quietly, hoping nobody would see
+20 snuck: took something quietly, hoping nobody would see
+20 swooped: took something quickly, like a bird
+20 tipped: made something fall by pushing one side
+20 toppled: pushed something so that it fell
+20 tore: pulled something off with force
+20 twisted: turned something to pull it off

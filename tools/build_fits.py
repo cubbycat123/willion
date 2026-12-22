@@ -219,6 +219,11 @@ def main():
             if category and reason and category != "perfect": why.setdefault(reason, []).append(w)
         for c in ("strong", "basic", "niche", "unfit"):          # best first. Perfect words keep the order of categories.txt
             groups[c].sort(key=lambda w: -fit.get(key(w), (w, 0))[1])
+        for g in groups.values():                                # of two spellings, the American one first
+            at = {key(w): n for n, w in enumerate(g)}
+            for k, n in at.items():
+                twin = at.get(plain(k), n)
+                if twin > n: g[n], g[twin] = g[twin], g[n]
         for simpler, w in stronger[i]:
             assert w in groups["perfect"], f"better_words.txt: {w} is not a Perfect word in sentence {i}"
             if simpler in groups["perfect"] or not any(simpler in g for g in groups.values()): print(f"better_words.txt: {simpler} needs no stronger word in sentence {i}")
