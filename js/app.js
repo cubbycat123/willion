@@ -6,7 +6,8 @@
   const root = document.documentElement;
   const SENTENCE = Object.fromEntries(window.WS_SENTENCES.map((s) => [s.id, s]));
   const BLANK = "______", LEAD = 550;     // ms before the clock starts, so the sentence can land first
-  const AUTHOR = [["Out of", "Time"], ["Dr.", "Seuss"], ["Jeff", "Kinney"], ["J.K.", "Rowling"], ["Edgar Allan", "Poe"], ["William", "Shakespeare"]];
+  const twoLines = (name) => [name.slice(0, name.lastIndexOf(" ")), name.slice(name.lastIndexOf(" ") + 1)];
+  const LEVEL = ["Out of Time"].concat(WS.TIERS.map((t) => t.name)).map(twoLines);
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const touch = matchMedia("(pointer: coarse)");
   const framed = self !== top;            // embedded in another page, as on claude.ai
@@ -49,6 +50,12 @@
     if (!r.ok) gap.innerHTML = "&nbsp;";
     node.append(a, gap, b);
   }
+  // A dictionary line: the word, then what it means
+  function gloss(node, id, word) {
+    node.textContent = "";
+    node.append(el("b", "", word), " " + WS.meaning(id, word));
+    return node;
+  }
   // Largest font size at which `node` still fits the width of its parent.
   function fitWidth(node, room) {
     node.style.fontSize = "";
@@ -58,7 +65,7 @@
     if (need > room) node.style.fontSize = Math.floor((parseFloat(getComputedStyle(node).fontSize) * room) / need * 10) / 10 + "px";
   }
   function bookHtml(t, extra) {
-    return `<div class="book t${t}">${extra || ""}${svg("t" + t, "mark")}<p class="lock"><span>${AUTHOR[t][0]}</span><b>${AUTHOR[t][1]}</b></p></div>`;
+    return `<div class="book t${t}">${extra || ""}${svg("t" + t, "mark")}<p class="lock"><span>${LEVEL[t][0]}</span><b>${LEVEL[t][1]}</b></p></div>`;
   }
 
   /* ---------- how much screen the keyboard leaves us ---------- */
@@ -82,8 +89,8 @@
   if (window.visualViewport) { visualViewport.addEventListener("resize", onResize); visualViewport.addEventListener("scroll", onResize); }
 
   /* ---------- title ---------- */
-  // One word per tier. The scores are the ones the judge really gives (checked in tests).
-  const DEMO = [["moved", 6], ["danced", 32], ["shuffled", 54], ["twirled", 81], ["galumphed", 99]];
+  // One word per level: the plain, exact word wins, and the long, rare one doesn't.
+  const DEMO = [["melted", 14], ["perambulated", 41], ["went", 64], ["moved", 80], ["danced", 98]];
   let demoTimer = 0;
   function demo(i) {
     clearTimeout(demoTimer);
@@ -96,7 +103,7 @@
       p.className = "poster t" + (k + 1);
       $("posterStack").style.setProperty("--n", k);
     };
-    if (calm.matches) { put(2); $("demoWord").textContent = DEMO[2][0]; return; }
+    if (calm.matches) { put(4); $("demoWord").textContent = DEMO[4][0]; return; }
     const word = DEMO[i][0], out = $("demoWord");
     let n = 0;
     const type = () => {
@@ -152,7 +159,7 @@
     game = open;
     if (game.end && Date.now() >= game.end) {
       round = { s: SENTENCE[game.ids[game.rounds.length]], ctx: freshCtx(), over: false };
-      return finish({ ok: false, word: "", score: 0, tier: 0, reaction: "You left mid-round, and the clock kept going." });
+      return finish({ ok: false, word: "", score: 0, tier: 0, reaction: "You left during the round, and the clock kept running." });
     }
     play(game.end);
   }
@@ -182,12 +189,13 @@
     $("pips").textContent = "";
     game.ids.forEach((_, i) => $("pips").append(el("i", i < game.rounds.length ? "t" + game.rounds[i].tier : i === game.rounds.length ? "now" : "")));
     $("pos").textContent = WS.POS[s.pos].label;
+    $("posHelp").textContent = WS.POS[s.pos].help;
     $("sentence").innerHTML = '<span id="sA"></span><span class="blank"><b id="sWord"></b></span><span id="sB"></span>';
     $("wordLabel").textContent = "Your word. " + halves(s).join("blank");
     input.value = "";
     input.readOnly = false;
     $("clockNote").textContent = "";
-    tell(no === 1 && !D.read().games ? "The rarer the word, the higher the score." : "");
+    tell(s.ask);
     mirror();
     show("round");
     $("round").classList.remove("waiting");
@@ -310,12 +318,12 @@
   function outOfTime(typed, r) {
     const word = typed.toLowerCase();
     if (r && r.suggest && (r.reason === "typo" || r.suggest.startsWith(word))) return finish(J.rule(r.suggest, round.s, round.ctx, word));
-    const line = typed ? `Time’s up, and “${word}” didn’t pass the judge.` : J.blank(round.s.id + "-" + game.day + "-" + game.rounds.length, round.ctx.used);
+    const line = typed ? `Time’s up. “${J.cap(word)}” doesn’t fit here, but “${WS.best(round.s, 1)[0]}” does.` : J.blank(round.s, round.ctx.used);
     finish({ ok: false, word, score: 0, tier: 0, reaction: line });
   }
 
-  /* The LLM judge, if there is one, hears refusals and long shots. The clock waits for it. */
-  const worthAsking = (r) => WS.appeal.on && (r.ok ? r.stretch : ["unknown", "typo", "sense", "pos", "tense", "name"].includes(r.reason));
+  /* The LLM judge, if there is one, hears every refusal. The clock waits for it. */
+  const worthAsking = (r) => WS.appeal.on && !r.ok && ["unknown", "typo", "sense", "pos", "tense", "name"].includes(r.reason);
   async function appeal(typed, r, late) {
     const mine = round;
     round.paused = Date.now();
@@ -330,20 +338,16 @@
     persist();
     $("round").classList.remove("waiting");
     input.readOnly = false;
-    if (a ? a.valid : r.ok) {
-      if (!r.ok) r = J.overrule(r.word, mine.s, a.reaction, a.zipf, mine.ctx, r.typed);
-      else if (a && a.reaction && !r.typed) r.reaction = J.nice(a.reaction);      // a corrected word keeps the line that says so
-      return finish(r);
-    }
+    if (a && a.valid) return finish(J.overrule(r.word, mine.s, a, mine.ctx, r.typed));
     if (late) return outOfTime(typed, r);
-    refuse(r.ok ? { key: r.key, keep: false } : r, a && a.reaction ? J.nice(a.reaction) : r.message);
+    refuse(r, a && a.reaction ? J.nice(a.reaction) : r.message);
   }
 
   function finish(r) {
     round.over = true;
     cancelAnimationFrame(raf);
     round.ctx.sync();
-    const rec = { id: round.s.id, ok: !!r.ok, word: r.word, score: r.score, tier: r.tier, line: r.reaction };
+    const rec = { id: round.s.id, ok: !!r.ok, word: r.word, score: r.score, tier: r.tier, line: r.reaction, note: r.note || "" };
     game.rounds.push(rec);
     game.end = 0;
     if (game.rounds.length >= game.ids.length) complete(); else persist();
@@ -369,17 +373,15 @@
     $("tagWord").textContent = rec.word;
     $("rLine").textContent = rec.line;
     finished($("rSentence"), rec);
+    $("rNote").textContent = rec.note;
+    $("rNote").hidden = !rec.note;
     const top = WS.crowdOf(s)[0];
-    $("rCommon").innerHTML = "";
-    $("rCommon").append(`${top.word} — ${top.pct}%`);
-    const track = el("span", "crowdbar"), fill = el("i");
-    fill.style.width = top.pct + "%"; track.append(fill); $("rCommon").append(track);
-    $("rPicks").textContent = "";
-    s.picks.forEach((w) => {
-      const line = el("span", "", w);
-      if (rec.ok && J.keyOf(w) === J.keyOf(rec.word)) line.insertAdjacentHTML("beforeend", `<svg class="got" role="img" aria-label="you found it"><use href="#t5"/></svg>`);
-      $("rPicks").append(line);
-    });
+    $("rCommon").textContent = `${top.word} — ${top.pct}%`;
+    // What there is to learn: the player's word, and the words that fit best
+    gloss($("rMine"), s.id, rec.word).hidden = !rec.ok || !WS.meaning(s.id, rec.word);
+    $("rBestTitle").textContent = rec.tier === 5 ? "More words that fit" : "Words that fit best";
+    $("rBest").textContent = "";
+    WS.best(s, 3, rec.ok ? rec.word : "").forEach((w) => $("rBest").append(gloss(el("p"), s.id, w)));
     $("next").textContent = game.rounds.length < game.ids.length ? "Next Round" : "See Results";
     $("leave").hidden = game.rounds.length >= game.ids.length;
     $("leave").textContent = game.mode === "daily" ? "Finish Later" : "End Practice";
@@ -387,10 +389,10 @@
 
     climb = { rec, game, landed: false, t0: performance.now(), length: rec.score ? 850 + 25 * rec.score : 500, tier: 0, pts: -1, beep: 0 };
     layoutReveal();
-    // With an LLM judge on hand, a made-to-measure line can arrive while the books go by.
-    if (rec.ok && ruling && WS.appeal.on && !ruling.stretch && !ruling.appealed && !ruling.typed) {
-      const mine = climb;
-      WS.appeal.ask(J.keyOf(rec.word), s).then((a) => {
+    const mine = climb;
+    // With an LLM judge on hand, a made-to-measure line can arrive while the levels go by.
+    if (rec.ok && ruling && WS.appeal.on && !ruling.appealed) {
+      WS.appeal.ask(J.keyOf(rec.word), s, rec.score).then((a) => {
         if (!a || !a.valid || !a.reaction || climb !== mine || mine.landed) return;
         rec.line = J.nice(a.reaction);
         $("rLine").textContent = rec.line;
@@ -401,25 +403,30 @@
     raf = requestAnimationFrame(step);
   }
 
-  /* The books are taller than the screen, so the camera has a real distance to travel.
-     Each time a gap between two books passes the middle of the score, the score crosses into the next tier. */
+  /* The levels are taller than the screen, so the camera has a real distance to travel.
+     Each time a gap between two levels passes the middle of the score, the score crosses into the next one. */
   function layoutReveal() {
-    const scene = $("scene"), H = scene.clientHeight, side = wide.matches;
-    const V = side ? H : H - $("card").offsetHeight, under = side ? 0 : 34;
-    const B = Math.round(Math.max(V + under, H * (side ? 1 : 0.7))), G = Math.round(H + under - V * 0.1);
+    const scene = $("scene"), H = scene.clientHeight, side = wide.matches, card = $("card"), inner = card.querySelector(".inner"), t = climb.rec.tier;
+    // On a small screen, leave out what matters least so that the card never needs scrolling
+    const spare = Array.from($("rBest").children).slice(1).reverse().concat($("rMine"), $("rCommon").parentNode);
+    const crowded = () => (side ? inner.scrollHeight > inner.clientHeight + 1 : card.offsetHeight > Math.max(H * 0.62, H - 330));
+    spare.forEach((n) => n.classList.remove("spare"));
+    for (const n of spare) if (crowded()) n.classList.add("spare");
+    const V = side ? H : H - card.offsetHeight, under = side ? 0 : 34;
+    const B = Math.round(Math.max(V + under, H * (side ? 1 : 0.7))), G = Math.round(H + under - (t ? V * 0.1 : 0));
     scene.style.setProperty("--view", V + "px");
     scene.style.setProperty("--under", under + "px");
     scene.style.setProperty("--book", B + "px");
     scene.style.setProperty("--ground", G + "px");
-    // The table's own label sits just above the card, like the authors' names do.
+    // The first label sits just above the card, like the names of the levels do.
     $("stack").firstChild.style.setProperty("--under", H - V + "px");
-    const t = climb.rec.tier, middle = V * 0.5;
+    const middle = V * 0.5;
     const end = t ? G + (t - 1) * B - (H - V - under) : 0;
     const marks = [[0, 0]];
     for (let k = 1; k < t; k++) marks.push([G + k * B - (H - middle), WS.TIERS[k - 1].max + 0.5]);
     if (t > 0) marks.push([end, climb.rec.score]);
     Object.assign(climb, { V, end, marks });
-    // Set each author's name, the word and the score as large as the space allows.
+    // Set each level's name, the word and the score as large as the space allows.
     const rail = $("rail").offsetWidth, room = scene.clientWidth - rail;
     document.querySelectorAll("#stack .lock").forEach((n) => {
       const size = parseFloat(getComputedStyle(n).fontSize);
@@ -473,7 +480,7 @@
     place(climb.end, rec.score);
     $("stack").children[t].classList.add("home");
     $("card").classList.add("up");
-    $("rSay").textContent = rec.ok ? `${rec.word}: ${rec.score} out of 100. ${WS.TIERS[t - 1].name} tier.` : "No points this round.";
+    $("rSay").textContent = rec.ok ? `${rec.word}: ${rec.score} out of 100. ${WS.TIERS[t - 1].name}.` : "No points this round.";
     WS.sound.land(t);
     if (t > 0) WS.sound.stamp();
     if (t === 5) {
@@ -506,11 +513,11 @@
   }
 
   const VERDICT = {
-    1: "Plain words, honestly used. Tomorrow, bring something with more syllables.",
-    2: "Relatable, readable and passed around at recess.",
-    3: "Rich, vivid work. Somebody is reading you under the covers.",
-    4: "Dark, dramatic and a little alarming at parties.",
-    5: "The English language would like to thank you in person."
+    1: "A good start. Read the words below, then play again.",
+    2: "You are learning. Read the words below, and try one tomorrow.",
+    3: "People would understand you. Now look for more exact words.",
+    4: "This is natural English. A few words could be a little closer.",
+    5: "The right words in the right places. A fluent speaker would say the same."
   };
   let shown = null;
   function summary(g, fresh) {
@@ -522,7 +529,7 @@
     $("sMark").setAttribute("href", "#t" + rank.n);
     $("sKind").textContent = daily ? `Daily no. ${g.day}` : "Endless practice";
     $("sRank").innerHTML = "";
-    $("sRank").append(el("span", "", AUTHOR[rank.n][0] + " "), el("b", "", AUTHOR[rank.n][1]));
+    $("sRank").append(el("span", "", twoLines(rank.rank)[0] + " "), el("b", "", twoLines(rank.rank)[1]));
     $("sQuip").textContent = VERDICT[rank.n];
     $("recap").textContent = "";
     g.rounds.forEach((r) => {
@@ -530,7 +537,11 @@
       t.setAttribute("role", "img");
       t.setAttribute("aria-label", r.tier ? WS.TIERS[r.tier - 1].name : "No answer");
       finished(p, r);
-      li.append(t, p, el("span", "n", r.score));
+      // One word to remember from each sentence: the player's own if it fits perfectly, otherwise the best one
+      const mine = r.ok && r.tier === 5, word = mine ? r.word : WS.best(SENTENCE[r.id], 1)[0], means = WS.meaning(r.id, word);
+      const learn = el("p", "learn", mine ? "" : "Best word: ");
+      learn.append(el("b", "", word), means ? ` (${means})` : "");
+      li.append(t, p, el("span", "n", r.score), learn);
       $("recap").append(li);
     });
     notes();
@@ -565,14 +576,14 @@
     run(t0);
   }
 
-  /* ---------- sharing: tiers and score only, never the words ---------- */
+  /* ---------- sharing: levels and score only, never the words ---------- */
   function shareText(g) {
     const onClaude = !!window.claude || /claude/.test(location.hostname);
     const link = C.playUrl || (onClaude && C.artifactUrl) || (/^https?:$/.test(location.protocol) ? location.origin + location.pathname : "");
     return [
       `${C.name} ${g.mode === "daily" ? "#" + g.day : "practice"}  ${totalOf(g.rounds)}/${g.rounds.length * 100}`,
       g.rounds.map((r) => (r.tier ? WS.TIERS[r.tier - 1].emoji : "⬜")).join(" "),
-      `Author rank: ${rankOf(g.rounds).name}`,
+      `English level: ${rankOf(g.rounds).rank}`,
       link
     ].filter(Boolean).join("\n");
   }
@@ -616,7 +627,7 @@
     });
   }
   $("scale").innerHTML = WS.TIERS.map((t) => `<tr><td>${t.min}–${t.max}</td><td><span class="tile t${t.n}">${svg("t" + t.n)}</span><b>${t.name}</b><small>${t.note}</small></td></tr>`).join("");
-  if (WS.appeal.on) $("judgeNote").textContent = "Words the built-in judge refuses are checked by an AI judge.";
+  if (WS.appeal.on) $("judgeNote").textContent = "When the built-in judge refuses a word, an AI judge checks it.";
 
   function stopAll() {
     cancelAnimationFrame(raf);

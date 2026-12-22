@@ -4,7 +4,7 @@ import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-export function load(files = ["js/config.js", "js/sentences.js", "data/lexicon.js", "data/fits.js", "js/judge.js", "js/store.js"], globals = {}) {
+export function load(files = ["js/config.js", "js/sentences.js", "data/lexicon.js", "data/fits.js", "data/meanings.js", "js/judge.js", "js/store.js"], globals = {}) {
   const w = { console, ...globals };
   w.window = w;
   const ctx = vm.createContext(w);

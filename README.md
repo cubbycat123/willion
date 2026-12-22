@@ -1,6 +1,8 @@
 # Wordsmith
 
-A daily word game. You get a sentence with one word missing and 20 seconds to fill the blank with the rarest word that fits. Five rounds a day, plus endless practice.
+A daily word game that helps you learn English. You get a sentence with one word missing and 20 seconds to fill the blank. The word that makes the most sense scores highest, so a simple word can score 100 and a rare one earns nothing extra. Five rounds a day, plus endless practice.
+
+After each round you see why your word worked or didn't, what it means, and the words that fit best.
 
 ## Play it
 
@@ -14,7 +16,7 @@ python3 -m http.server 8000
 
 ## Put it online
 
-Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole game is about 650 KB compressed.
+Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole game is about 690 KB compressed.
 
 ## Settings
 
@@ -34,14 +36,24 @@ Everything is in `js/config.js`.
 
 1. **Is it a word?** The dictionary holds about 118,000 words with their parts of speech. Misspelled words are corrected (see below). British and American spellings count the same.
 2. **Is it the right part of speech?** An adverb in a verb slot is refused, and so is a verb in the wrong tense.
-3. **Does it make sense here?** Each sentence has its own list of words that fit it (`data/fits.js`). Long shots are allowed, with a raised eyebrow.
-4. **How rare is it?** The score comes from how often the word appears in English.
+3. **Does it make sense here?** Each sentence has its own list of words that fit it (`data/fits.js`).
+4. **How well does it fit?** Every word on the list has a score from 0 to 100. The best words are the ones a fluent speaker would use.
 
-Two rules sit on top of the score. The crowd's favourite answer never scores above 20, and each sentence's two example words never score below 90. The crowd percentages are made up; they live in `js/sentences.js`.
+| Score | Level | What it means |
+| --- | --- | --- |
+| 0 to 20 | Barely Fits | The grammar works, but the meaning is strange |
+| 21 to 45 | Sounds Odd | People would understand it, but nobody would say it |
+| 46 to 70 | Makes Sense | Correct, but too general, too formal or not quite right |
+| 71 to 89 | Sounds Natural | A fluent speaker could say it |
+| 90 to 100 | Perfect Fit | Just what a fluent speaker would say |
+
+The judge also explains mistakes that learners often make: "runned" and "ran", "bored" and "boring", "angry" and "angrily", "fast" and "quickly".
+
+The crowd percentages are made up. They live in `js/sentences.js`.
 
 ## Misspelled words
 
-Type a word that isn't in the dictionary, press Enter, and the judge plays the word you meant: "absconnded" counts as "absconded", and the reveal says so.
+Type a word that isn't in the dictionary, press Enter, and the judge plays the word you meant: "scrambeld" counts as "scrambled", and the reveal shows the correct spelling.
 
 The judge suggests a word instead of playing it in three cases. Pressing Enter again takes the suggestion.
 
@@ -53,7 +65,7 @@ Gibberish and swear words are refused, never corrected. The two limits that deci
 
 ## Add an AI judge (optional)
 
-The included server plays the same game and asks Claude for a second opinion on words the built-in judge refuses or isn't sure about. The clock waits while it thinks. If no answer comes within 6 seconds, the built-in ruling stands.
+The included server plays the same game and asks Claude for a second opinion on words the built-in judge refuses. It also writes the comment on each answer. The clock waits while it thinks. If no answer comes within 6 seconds, the built-in ruling stands.
 
 ```bash
 npm install
@@ -85,38 +97,38 @@ Claude only ever sees one of the game's own sentences and a single typed word.
 and answers with this (only `valid` is required):
 
 ```json
-{ "valid": true, "reaction": "One line from the judge.", "zipf": 2.2 }
+{ "valid": true, "score": 74, "reaction": "One line from the judge, in simple English." }
 ```
 
-`zipf` is used for words missing from the dictionary: 5 is an everyday word, 3 is uncommon, 1.5 is very rare.
+If the game has already scored the word, the request also has `"given"` with that score. Then only the reaction is used.
 
 ## Add a sentence
 
-Copy a block in `js/sentences.js` and give it a new `id`. It works straight away, accepting any word with the right part of speech.
+Copy a block in `js/sentences.js` and give it a new `id`. It works straight away, accepting any word with the right part of speech, but every word gets a middling score until you grade some.
 
-To make it pickier, add words that fit under the same id in `tools/sense_seeds.json` and run:
+1. Grade the words you can think of in `tools/fit_grades.txt`, best ones first. Four or more should score 90 or higher, because the game shows those as "Words that fit best".
+2. Write what those words mean in `tools/meanings.txt`.
+3. Rebuild:
 
 ```bash
-python3 tools/build_fits.py
+python3 tools/build_fits.py && python3 tools/build_meanings.py
 ```
 
 Once a sentence has a list, words that aren't on it are refused, so be generous. The included sentences have between 500 and 5,700 each.
 
 New sentences change which ones fall on which day.
 
-## Overrule the judge
+## Change a score, a meaning or a ruling
 
-If a fair word is refused, or a silly one gets through, add a line at the end of `tools/sense_by_hand.txt` with the sentence's number, a verdict and the word:
+Each of these is a line in a text file. Rebuild afterwards with the command above.
 
-```
-1 yes: orbited
-```
-
-The verdict is `yes`, `maybe` (accepted as a stretch) or `no`. Then rebuild the lists and reload the game:
-
-```bash
-python3 tools/build_fits.py
-```
+| To change | Edit | Example |
+| --- | --- | --- |
+| How well a word fits | `tools/fit_grades.txt` | `1 98: crawled scrambled jumped` |
+| Why it lost points | the same line, with a letter (the top of the file lists them) | `2 56 f: ambulated perambulated` |
+| What a word means | `tools/meanings.txt` | `crept: moved slowly and quietly, so nobody would notice` |
+| What it means in one sentence only | the same file, with the sentence's number | `16 made: “made his way” means moved forward` |
+| Whether a word is accepted | the end of `tools/sense_by_hand.txt` | `1 yes: orbited` or `1 no: orbited` |
 
 A word the judge has never heard of isn't in the dictionary yet. Add it to `tools/extra_words.json` and rebuild the dictionary first (see below).
 
@@ -126,7 +138,7 @@ A word the judge has never heard of isn't in the dictionary yet. Add it to `tool
 npm install && npm test
 ```
 
-They cover the judge, the daily deal, saved progress and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
+They cover the judge, the scores and meanings, the daily deal, saved progress and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
 
 ## Rebuild the word data
 
@@ -134,14 +146,23 @@ You only need this to change the dictionary itself. Build the dictionary first a
 
 `tools/build_lexicon.py` makes `data/lexicon.js`. It needs `pip install wordfreq lemminflect` and a folder with WordNet 3.1, the CMU Pronouncing Dictionary and the npm packages `wordlist-english`, `naughty-words` and `cuss`. The top of the file shows the layout. Swear words are left out; only their hashes ship, so the judge doesn't take them for typos.
 
-`tools/build_fits.py` makes `data/fits.js` from five files next to it. Where they disagree, the higher one wins:
+`tools/build_fits.py` makes `data/fits.js`. The scores come from two files next to it:
 
 | File | What is in it |
 | --- | --- |
-| `sense_by_hand.txt` | Rulings Claude made word by word while building the game. This is the one to edit |
+| `fit_grades.txt` | About 10,600 grades that Claude gave while building the game. This is the one to edit |
+| `fit_learned.txt` | Everything else, worked out from the graded words closest in meaning. Never above 79, so only a graded word can be a perfect fit |
+
+Which words are accepted at all comes from five more. Where they disagree, the higher one wins:
+
+| File | What is in it |
+| --- | --- |
+| `sense_by_hand.txt` | Rulings Claude made word by word. This is the one to edit |
 | `sense_seeds.json` | The first words picked for each sentence |
 | `sense_adverbs.json` | Adverbs sorted into kinds, and which sentences each kind suits |
 | `sense_learned.txt` | Rarer words, judged by a classifier trained on the rulings above |
 | `sense_scores.tsv` | Everything else: how strongly a small language model, Qwen3-8B, agreed that the finished sentence works |
 
-Sources and licences are in [CREDITS.md](CREDITS.md).
+`tools/build_meanings.py` makes `data/meanings.js` from `meanings.txt`, about 1,600 short meanings that Claude wrote in simple English.
+
+Sources and licenses are in [CREDITS.md](CREDITS.md).

@@ -2,7 +2,7 @@
   "name": "wordsmith",
   "version": "1.0.0",
   "private": true,
-  "description": "A daily fill-in-the-blank word game that rewards rare words",
+  "description": "A daily fill-in-the-blank word game that helps you learn English",
   "type": "module",
   "engines": {
     "node": ">=20"

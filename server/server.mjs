@@ -51,7 +51,7 @@ function send(res, code, body) {
   res.end(json ? JSON.stringify(body) : body);
 }
 
-/* ---------- POST /api/judge  { id, word }  ->  { valid, reaction, zipf } ---------- */
+/* ---------- POST /api/judge  { id, word, given? }  ->  { valid, score, reaction } ---------- */
 const rulings = new Map(), visits = new Map();
 function tooMany(req) {
   const who = (process.env.TRUST_PROXY && String(req.headers["x-forwarded-for"] || "").split(",")[0].trim()) || req.socket.remoteAddress;
@@ -71,11 +71,12 @@ async function rule(req, res) {
   const word = ask && typeof ask.word === "string" ? ask.word.toLowerCase().trim() : "";
   // Only our own sentences and a single plain word ever reach the model.
   if (!s || !/^[a-z][a-z'-]{0,29}$/.test(word)) return send(res, 400, { error: "need a sentence id and one word" });
-  const key = `${s.id} ${word}`;
+  const given = Number.isInteger(ask.given) && ask.given >= 0 && ask.given <= 100 ? ask.given : undefined;
+  const key = `${s.id} ${word} ${given ?? ""}`;
   if (!rulings.has(key)) {
     if (tooMany(req)) return send(res, 429, { error: "slow down" });
     if (rulings.size > 5000) rulings.delete(rulings.keys().next().value);
-    rulings.set(key, judge(s.text, s.pos, word).catch((e) => { console.error(`judge: ${e.name}: ${e.message}`); return null; }));
+    rulings.set(key, judge(s.text, s.pos, word, given).catch((e) => { console.error(`judge: ${e.name}: ${e.message}`); return null; }));
   }
   const ruling = await rulings.get(key);
   if (!ruling) { rulings.delete(key); return send(res, 503, { error: "the judge is out" }); }

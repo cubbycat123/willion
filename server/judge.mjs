@@ -11,23 +11,28 @@ const SUBSTITUTE = MODEL.includes("haiku") ? {} : { betas: ["server-side-fallbac
 
 const Ruling = z.object({
   valid: z.boolean().describe("true if the word counts"),
-  reaction: z.string().describe("the judge's one-line reaction"),
-  commonness: z.enum(["everyday", "familiar", "uncommon", "rare", "very rare"]).describe("how often this word turns up in modern English")
+  score: z.number().describe("how well the word fits the sentence, a whole number from 0 to 100"),
+  reaction: z.string().describe("the judge's one-line reaction, in simple English")
 });
 
-// Only used for words missing from the game's own frequency list (log10 uses per billion words)
-const ZIPF = { everyday: 5, familiar: 4, uncommon: 3, rare: 2.2, "very rare": 1.4 };
 const SLOT = { past: "past-tense verb", adj: "adjective", adv: "adverb", noun: "noun" };
 
-const RULES = `You are the judge in Wordsmith, a fill-in-the-blank word game. A player has 20 seconds to put one word into the blank of a sentence. Rarer words score more. You decide whether the word counts, and you say one short thing about it.
+const RULES = `You are the judge in Wordsmith, a fill-in-the-blank word game for people learning English. A player has 20 seconds to put one word into the blank of a sentence. The better the word fits, the more it scores. Long, formal or rare words earn nothing extra. You decide whether the word counts, how well it fits, and you say one short thing about it.
 
 The word counts when all three are true:
-1. It is a real English word. Slang, dialect, archaic words, coinages in wide use and either side of the Atlantic are all fine. Proper nouns, gibberish and misspellings are not.
+1. It is a real English word. Slang, dialect and either side of the Atlantic are all fine. Proper nouns, gibberish and misspellings are not.
 2. In this sentence it does the job of the required part of speech, in the right form. A past-tense verb has to be in the past tense.
-3. The finished sentence is grammatical and a reader could picture it. Vivid, comic and far-fetched is welcome. Nonsense is not.
+3. The finished sentence is grammatical and a reader could picture it.
 If a reasonable player could defend the word, let it count.
 
-The reaction is one sentence, at most 80 characters, dry and witty, and about the word or the scene. Never insult the player. When you refuse a word, the joke has to make the reason clear, as in "Need a past-tense verb here, not an adverb!" Keep it suitable for all ages. No emoji.`;
+The score says how well it fits:
+90 to 100: just what a fluent speaker would say here, however simple the word is
+71 to 89: natural, a fluent speaker could say it
+46 to 70: it makes sense, but it is too general, too formal or not quite right
+21 to 45: people would understand it, but it sounds odd
+0 to 20: the grammar works, but the meaning is strange. Also for words that don't count
+
+The reaction is one sentence, or two very short ones, at most 90 characters together. The player's English is at level A2 to B1, so use short, everyday words. Be kind, and a little funny if it stays clear. For a high score, say why the word is right. For a low score or a word that doesn't count, give the reason and name a better word, as in "“Quickly” is an adverb. We need a past-tense verb, like “climbed”." Never make fun of the player. Keep it suitable for all ages. No emoji.`;
 
 let client;
 const api = () => (client ||= new Anthropic({ maxRetries: 1, timeout: 9000 }));
@@ -46,17 +51,19 @@ export async function ready() {
   }
 }
 
-/* Resolves to { valid, reaction, zipf }, or null when there is no usable answer. */
-export async function judge(sentence, pos, word) {
+/* Resolves to { valid, score, reaction }, or null when there is no usable answer.
+   `given` is the score of a word the game has accepted already. Then only the reaction is needed. */
+export async function judge(sentence, pos, word, given) {
+  const known = given === undefined ? "" : `\nThe game has accepted this word and given it ${given} points. Keep that score, and write a reaction that suits it.`;
   const res = await api().beta.messages.parse({
     model: MODEL,
     max_tokens: 2000,
     ...SUBSTITUTE,
     output_config: { effort: "low", format: betaZodOutputFormat(Ruling) },
     system: RULES,
-    messages: [{ role: "user", content: `Sentence: ${sentence}\nRequired: ${SLOT[pos]}\nThe player's word: ${word}` }]
+    messages: [{ role: "user", content: `Sentence: ${sentence}\nRequired: ${SLOT[pos]}\nThe player's word: ${word}${known}` }]
   });
   if (res.stop_reason !== "end_turn" || !res.parsed_output) return null;
-  const { valid, reaction, commonness } = res.parsed_output;
-  return { valid, reaction: reaction.trim().slice(0, 140), zipf: ZIPF[commonness] };
+  const { valid, score, reaction } = res.parsed_output;
+  return { valid, score: Math.max(0, Math.min(100, Math.round(score))), reaction: reaction.trim().slice(0, 140) };
 }

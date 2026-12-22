@@ -1,6 +1,6 @@
 """One key for every spelling of a word: colour and color, realised and realized, travelled and traveled.
 Used by build_lexicon.py (both spellings score alike) and build_fits.py (a sentence that takes one takes the other)."""
-import re
+import json, os, re
 
 RULES = [(re.compile(a), b) for a, b in [
     (r"([aeiou][^aeiou]+i?)our", r"\1or"),                                        # colour, glamourous
@@ -21,3 +21,16 @@ def plain(word):
     for pattern, new in RULES:
         word = pattern.sub(new, word)
     return word
+
+
+def dictionary():
+    """Every word in data/lexicon.js as (word, is it a name, frequency on the Zipf scale)."""
+    text = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../data/lexicon.js"), encoding="utf-8").read()
+    lexicon, last, i = json.loads(text[text.index("{"):text.rindex("}") + 1]), "", 0
+    blob, a_name = lexicon["blob"], lexicon["tagChars"][lexicon["combos"].index(2048)]
+    while i < len(blob):                   # each entry: new letters, how many to keep from the last word, part of speech, frequency
+        j = i
+        while blob[j] > "`": j += 1
+        last = last[:ord(blob[j]) - 65] + blob[i:j]
+        yield last, blob[j + 1] == a_name, 0.9 + lexicon["zipfChars"].index(blob[j + 2]) / 10
+        i = j + 3

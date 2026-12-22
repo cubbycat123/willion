@@ -1,0 +1,1661 @@
+# Short meanings in simple English, written for learners.
+#   word: meaning            used in every sentence where the word is accepted
+#   1,6 word: meaning        used only in sentences 1 and 6
+# Words that are not here get their meaning from WordNet (see build_meanings.py).
+
+# verbs, already in the past tense
+climbed: went up or over something, using hands and feet
+crawled: moved slowly on hands and knees
+scrambled: climbed or moved quickly, using hands and feet
+jumped: pushed off the ground and into the air
+crept: moved slowly and quietly, so nobody would notice
+clambered: climbed with some difficulty, using hands and feet
+1 popped: came out suddenly
+popped: moved somewhere quickly
+hopped: made a small, quick jump
+leaped: made a big jump
+leapt: made a big jump
+scurried: ran with quick, short steps, like a mouse
+darted: moved suddenly and very fast
+scampered: ran with small, light, playful steps
+sneaked: went quietly, hoping nobody would see
+snuck: went quietly, hoping nobody would see
+1 slipped: got out quietly and quickly
+2 slipped: moved quietly and smoothly
+slipped: slid by accident and nearly fell
+tumbled: fell and rolled over
+ran: moved fast on foot
+1 burst: came out suddenly and with force
+bolted: ran away suddenly, like a frightened animal
+wriggled: twisted the body from side to side to move
+sprang: jumped up suddenly
+dashed: ran quickly for a short distance
+1,6,10 shot: moved suddenly and extremely fast
+1 squeezed: got through a very small space
+16 squeezed: got through a small space between people
+skittered: moved quickly and lightly, in little rushes
+scuttled: ran with quick, short steps, like a crab
+squirmed: twisted and turned to get free
+peeked: looked quickly from a hidden place
+peered: looked carefully, trying to see
+ate: put food in the mouth and swallowed it
+raced: went as fast as possible
+escaped: got away from a place
+emerged: came out into view
+struggled: tried hard to move or get free
+bounced: moved up and down, like a ball
+glided: moved smoothly, without any effort
+floated: moved slowly through the air, without touching the floor
+drifted: moved slowly, as if carried by the air
+walked: moved on foot at a normal speed
+wandered: walked around slowly, with no clear plan
+2,10 moved: went from one place to another
+moved: changed position
+2 flew: traveled through the air
+6 flew: moved very fast
+flew: moved through the air
+passed: went by
+2 swept: moved smoothly and proudly
+20 swept: pushed everything off in one long movement
+tiptoed: walked very quietly on the toes
+roamed: walked around freely, with no plan
+paced: walked up and down with regular steps
+strolled: walked slowly, in a relaxed way
+vanished: became impossible to see
+disappeared: became impossible to see
+2,10 stole: moved quietly and secretly
+stole: took something without asking
+flitted: moved lightly and quickly from place to place
+slid: moved smoothly over a surface
+sailed: moved forward smoothly and easily
+prowled: moved quietly, like an animal looking for food
+stalked: walked in a slow, proud or angry way
+shuffled: walked slowly without lifting the feet
+faded: slowly became impossible to see
+wafted: moved gently through the air
+hovered: stayed in the air in one place
+toddled: walked with short, unsteady steps, like a small child
+waddled: walked with short steps, moving from side to side, like a duck
+sprinted: ran as fast as possible for a short distance
+6 tore: ran very fast
+tore: pulled something apart
+drew: made a picture or lines with a pen
+scribbled: drew or wrote quickly and messily
+doodled: drew small pictures without thinking much
+charged: ran forward fast and with force
+zoomed: moved very fast, with a sound like an engine
+rushed: went somewhere in a hurry
+barreled: moved very fast and could not stop easily
+barrelled: moved very fast and could not stop easily
+hurried: moved quickly because there was little time
+sped: moved very fast
+scooted: moved quickly
+careened: moved fast and out of control
+wobbled: moved from side to side, not steady
+tottered: walked as if about to fall
+stumbled: almost fell while walking
+skipped: moved with little jumps, one foot after the other
+trotted: moved a little faster than walking
+16 marched: walked with strong, regular steps
+marched: walked with strong, regular steps
+hurtled: moved very fast in a dangerous way
+stormed: walked fast in an angry way
+pounced: jumped suddenly to catch something
+bounded: ran with long, high jumps
+vaulted: jumped over or onto something in one movement
+landed: came down onto a surface
+got: moved to a place; a very general word
+went: moved from one place to another; a very general word
+came: moved toward here; a very general word
+collapsed: fell down suddenly
+creaked: made a long, high sound, like an old door
+12 groaned: made a long, low sound, as if in pain
+buckled: bent and began to break under a heavy load
+12 shook: moved quickly from side to side
+sagged: bent down in the middle
+trembled: shook a little, with small, quick movements
+swayed: moved slowly from side to side
+bent: changed from straight to curved
+cracked: broke a little, so that thin lines appeared
+broke: came apart into pieces
+crumbled: broke into very small pieces
+shuddered: shook strongly for a moment
+strained: was under too much pressure
+snapped: broke suddenly with a loud, sharp sound
+rattled: made quick, short knocking sounds
+bowed: bent down in the middle
+12 sank: went slowly down
+12 gave: bent or broke under too much weight
+16 pushed: used his body to move people out of the way
+pushed: used force to move something away
+16 made: “made his way” means moved forward
+16 forced: used strength to get through
+shoved: pushed hard and roughly
+elbowed: pushed people aside with his elbows
+16 fought: moved forward with a lot of effort
+weaved: moved between people, turning left and right
+wove: moved between people, turning left and right
+shouldered: pushed through using his shoulders
+16 worked: moved forward slowly and with effort
+muscled: used his strength to get through
+threaded: moved carefully between things that are close together
+edged: moved slowly, a little at a time
+plowed: pushed forward with force, like a farm machine
+bulldozed: pushed through with great force, like a heavy machine
+barged: pushed forward in a rude way
+jostled: pushed against people in a crowd
+navigated: found the way through a difficult place
+inched: moved very slowly, a little at a time
+snatched: took something suddenly and quickly
+grabbed: took hold of something quickly and roughly
+swiped: took something quickly, with one movement; stole
+yanked: pulled hard and suddenly
+pulled: moved something toward itself
+dragged: pulled something heavy along
+devoured: ate all of something quickly and hungrily
+knocked: hit something and made it fall
+nabbed: took or caught something suddenly
+gobbled: ate very fast and noisily
+20 inhaled: ate so fast that it was like breathing it in
+scarfed: ate very quickly
+seized: took hold of something suddenly and firmly
+took: moved something away with the hand or mouth
+absconded: left secretly after doing something wrong; people say “absconded with” something
+perambulated: walked around; a very old, formal word
+
+# adjectives
+lame: weak and hard to believe
+3 weak: not good enough to believe
+flimsy: weak and easy to see through
+ridiculous: so silly that people laugh at it
+3 poor: not good enough
+15 terrible: very, very bad
+terrible: very bad
+pathetic: so weak that it makes people sad or angry
+feeble: very weak
+bad: not good
+lousy: very bad; an informal word
+silly: not serious or sensible
+stupid: not clever; not sensible
+awful: very bad
+absurd: completely silly or unreasonable
+ludicrous: so silly that it is funny
+vague: not clear, with no details
+unconvincing: not easy to believe
+half-hearted: done without real effort
+fake: not real
+dubious: probably not true or honest
+specious: seems true at first but is really wrong; a formal word
+huge: very, very big
+large: big
+big: not small
+enormous: very, very big
+massive: very big and heavy
+luxurious: very comfortable and expensive
+expensive: costing a lot of money
+gigantic: extremely big
+extravagant: costing far more than is necessary
+oversized: bigger than it should be
+fancy: expensive and full of decoration
+lavish: rich, expensive and more than enough
+grand: big and impressive
+opulent: showing great wealth
+giant: extremely big
+flashy: bright and expensive, made to get attention
+ostentatious: made to show everyone how rich you are
+gargantuan: extremely big
+small: not big
+tiny: very, very small
+subtle: not easy to notice
+crucial: extremely important
+minor: small and not very important
+key: very important
+important: having a big effect; mattering a lot
+hidden: not easy to see
+little: small
+critical: extremely important
+vital: extremely important; necessary
+strange: unusual and surprising
+curious: strange and interesting
+odd: a little strange
+single: only one
+peculiar: strange in an unusual way
+minuscule: extremely small
+minute: extremely small; say “my-NYOOT”
+telling: showing what is really true
+revealing: showing something that was secret
+inconspicuous: not easy to notice
+13 blank: showing no thoughts or feelings
+confused: not understanding what is happening
+puzzled: not understanding, and thinking hard about why
+13 lost: not understanding what to do
+baffled: not able to understand something at all
+bewildered: very confused, with no idea what to do
+13 empty: showing no thoughts or feelings
+13 vacant: looking as if nobody is thinking inside
+neutral: showing no opinion or feeling
+bored: tired because nothing is interesting
+perplexed: confused by something difficult
+clueless: having no idea what to do
+emotionless: showing no feelings
+dumbfounded: so surprised that you cannot speak
+inscrutable: impossible to understand from the face
+foul: smelling or tasting very bad
+rotten: old and going bad, like old fruit
+disgusting: so bad that you feel sick
+horrible: very bad and unpleasant
+nasty: very unpleasant
+putrid: smelling very bad because it is rotting
+gross: disgusting; an informal word
+15 strong: easy to smell; powerful
+rancid: old and bad, like old butter or oil
+15 sour: sharp, like old milk or lemon
+revolting: so unpleasant that you feel sick
+stinky: smelling bad; an informal word
+loud: making a lot of noise
+booming: deep, strong and loud
+hearty: loud, warm and full of good feeling
+shrill: high, sharp and not nice to hear
+sudden: happening quickly, when nobody expects it
+high-pitched: with a high sound, like a small bell
+cheerful: happy and friendly
+boisterous: noisy and full of energy
+raucous: loud and rough
+infectious: making other people want to do it too
+19 piercing: high, sharp and very loud
+joyful: very happy
+19 bright: happy and clear
+thunderous: as loud as thunder
+obnoxious: very rude or unpleasant
+evil: very bad; wanting to hurt people
+annoying: making you a little angry
+19 sweet: gentle and pleasant
+19 soft: quiet and gentle
+boring: not interesting at all
+dull: not interesting; without life or color
+tedious: long, slow and boring
+21 long: taking a lot of time
+monotonous: always the same, so it becomes boring
+21 dry: serious and boring, with nothing funny
+long-winded: using too many words
+uninteresting: not interesting
+repetitive: saying the same thing again and again
+mind-numbing: so boring that you cannot think
+21 slow: not fast; taking a long time
+21 monotone: spoken on one note, with no change in the voice
+monotone: with no change in the voice
+soporific: making you want to sleep; a formal word
+steep: going up or down very sharply
+23 rocky: covered with rocks
+23 high: a long way from the bottom to the top
+23 tall: a long way from the bottom to the top
+23 rugged: rough and not even, with many rocks
+windswept: with strong winds and little protection
+jagged: with many sharp points
+23 sheer: going straight up or down, like a wall
+craggy: high, with rough, sharp rocks
+23 towering: very tall
+windy: with a lot of wind
+23 lonely: far from other people
+23 dramatic: exciting and impressive to look at
+crumbling: slowly breaking into small pieces
+dangerous: able to hurt you
+precipitous: very steep and dangerous; a formal word
+dumb: not clever; an informal word
+3 long: with far too many words
+long: not short
+
+# adverbs
+wearily: in a very tired way
+angrily: in an angry way
+sadly: in a sad way
+reluctantly: without wanting to
+furiously: in a very angry way
+7 furiously: with great speed and force
+dejectedly: in a sad way, without hope
+miserably: in a very unhappy way
+bitterly: in an angry and disappointed way
+grumpily: in a bad mood
+tiredly: in a tired way
+quickly: fast; in a short time
+carelessly: without thinking or taking care
+disappointedly: in a sad way, because it did not go well
+begrudgingly: without wanting to, and a little angry about it
+frustratedly: in an annoyed way, because nothing is working
+slowly: not fast; taking a long time
+immediately: at once, with no waiting
+petulantly: in a bad mood, like a child who did not get something
+despondently: in a very sad way, without hope
+uncontrollably: in a way that cannot be stopped
+7 badly: a lot; very strongly
+violently: with great force
+7 visibly: so that people could see it
+7 noticeably: enough for people to notice
+slightly: a little
+7 terribly: very much, in a bad way
+again: one more time
+wildly: without control
+constantly: all the time
+nonstop: without stopping
+7 already: sooner than expected
+rapidly: very fast
+fast: quickly
+convulsively: with sudden, strong movements of the body
+imperceptibly: so little that nobody can notice it
+suddenly: quickly, when nobody expects it
+effortlessly: easily, without trying hard
+magically: as if by magic
+skillfully: in a way that shows skill and practice
+somehow: in a way that nobody can explain
+easily: without difficulty
+smoothly: without any problems or stops
+expertly: with a lot of skill
+mysteriously: in a way that nobody can explain
+instantly: at once, with no waiting
+cleverly: in a smart way
+deftly: with quick, skilled hands
+silently: without making any sound
+gracefully: in a smooth and beautiful way
+casually: in a relaxed way, as if it did not matter
+swiftly: quickly and smoothly
+quietly: with very little noise
+secretly: so that nobody knows
+discreetly: carefully, so that other people do not notice
+carefully: with attention, trying not to make a mistake
+stealthily: quietly and secretly, so nobody sees or hears
+sneakily: secretly, in a slightly dishonest way
+subtly: in a small way that is hard to notice
+calmly: without worry or hurry
+covertly: in secret, like a spy
+surreptitiously: secretly and quickly, so nobody notices
+sincerely: in an honest way, meaning every word
+profusely: again and again; very much
+nervously: in a worried way
+repeatedly: again and again
+awkwardly: in an uncomfortable, embarrassed way
+sheepishly: in an embarrassed way, after doing something silly
+frantically: very fast, in a worried way
+hastily: in a hurry
+politely: with good manners
+abjectly: in a very ashamed way; a formal word
+soundlessly: without making any sound
+glumly: in a sad, quiet way
+grudgingly: without really wanting to
+irritably: in an annoyed way
+resignedly: in a sad way, because nothing can change it
+unhappily: in a sad way
+
+# nouns
+panic: sudden, strong fear that stops you thinking clearly
+fear: the feeling you have when something is dangerous
+terror: very strong fear
+excitement: a happy feeling when something good is going to happen
+dread: fear of something bad that is going to happen
+anticipation: the feeling of waiting for something exciting
+horror: a strong feeling of shock and fear
+confusion: when people do not understand what is happening
+shock: a strong feeling after something sudden and bad
+hysteria: so much fear or excitement that people lose control
+adrenaline: the energy your body makes when you are afraid or excited
+anxiety: a feeling of worry
+relief: the good feeling when something bad is over
+darkness: when there is no light
+trepidation: fear about something that is going to happen
+5,24 pandemonium: when everyone is noisy, wild and confused
+pandemonium: when everyone is noisy, wild and confused
+calm: a quiet, peaceful way of being
+calmness: a quiet, peaceful way of being
+ease: no difficulty; a relaxed way of doing something
+gentleness: a soft and kind way of doing something
+compassion: kindness to someone who is sad or in trouble
+kindness: being friendly and helpful
+tact: skill in saying difficult things without hurting people
+grace: a polite and pleasant way of behaving
+composure: staying calm and in control
+honesty: telling the truth
+sensitivity: understanding how other people feel
+tenderness: gentle kindness and love
+empathy: understanding how another person feels
+confidence: being sure of yourself
+cheerfulness: being happy and friendly
+enthusiasm: strong, happy interest in something
+warmth: friendly kindness
+joy: great happiness
+nonchalance: being so relaxed that you do not seem to care
+equanimity: staying calm when things are difficult; a formal word
+chaos: when nothing is in order and everything goes wrong
+misery: great unhappiness
+mayhem: a wild situation where nobody has control
+madness: a crazy, wild situation
+bedlam: a very noisy, wild situation
+hell: a very, very unpleasant situation
+disarray: when nothing is in its place
+turmoil: a lot of trouble and worry
+carnage: a scene where a lot is destroyed or people are hurt
+havoc: a lot of damage and trouble
+17 mush: something soft and wet that has lost its shape
+outrage: strong anger about something unfair
+anger: the feeling you have when something is unfair or wrong
+fury: very strong anger
+uproar: a lot of angry noise from many people
+rage: anger that is hard to control
+controversy: public argument about something
+backlash: a strong, angry reaction by many people
+protests: when people show that they do not agree
+booing: shouting “boo” to show you do not like something
+boos: shouts of “boo” from people who are not happy
+riots: when a crowd becomes violent in public
+
+# more verbs
+1 backed: moved out with the back first
+argued: talked in an angry way with someone who does not agree
+16 battled: moved forward with a lot of effort
+busted: broke out; an informal word
+16 carved: made a path with effort
+carried: held something and took it somewhere
+2 continued: kept moving; did not stop
+crumpled: folded and fell, like paper
+16 cut: went straight through
+demolished: destroyed; ate all of something very quickly
+12 dipped: moved down a little
+dived: jumped down, head first
+dove: jumped down, head first
+dropped: fell straight down
+failed: stopped working; was not strong enough
+fell: went down suddenly
+fled: ran away from danger
+flexed: bent a little without breaking
+fluttered: moved with light, quick movements, like a butterfly
+folded: bent so that one part covered another
+16 found: “found his way” means he slowly reached the other side
+galloped: ran very fast, like a horse
+gazed: looked for a long time
+gulped: swallowed quickly, in big pieces
+12 held: did not break
+1 hung: stayed half out, with the body pointing down
+hustled: pushed forward fast and a little roughly
+joked: said funny things
+lunged: moved forward suddenly
+maneuvered: moved skillfully around things
+manoeuvred: moved skillfully around things
+meandered: walked slowly, without going straight
+moaned: made a long, low, sad sound
+negotiated: got through something difficult
+nudged: pushed gently
+padded: walked with soft, quiet steps
+paraded: walked proudly so that people would look
+pattered: ran with light, quick steps, like rain on a window
+16 picked: walked slowly, choosing each step with care
+ploughed: pushed forward with force, like a farm machine
+plucked: took something quickly with a small pull
+pointed: showed where something is with a finger
+20 polished: “polished off” means ate all of something quickly
+pranced: walked with high, proud steps
+16 pressed: kept pushing forward
+quivered: shook with small, fast movements
+ripped: pulled something off quickly and roughly
+rolled: moved by turning over and over
+rose: went up
+scooped: picked something up with one curved movement
+12 shifted: moved a little to one side
+skedaddled: ran away quickly; a funny, informal word
+slinked: moved quietly and smoothly, like a cat
+slithered: moved like a snake
+slunk: moved quietly, hoping nobody would look
+snaked: moved in curves, like a snake
+splintered: broke into thin, sharp pieces
+split: broke into two parts
+squeaked: made a short, high sound, like a mouse
+staggered: walked as if about to fall
+stepped: moved one foot and then the other
+stomped: walked with heavy, loud steps
+streaked: ran so fast that it was hard to see
+2 streamed: moved in a long, smooth line
+strutted: walked in a very proud way
+swallowed: made food go down without chewing it
+swooped: came down quickly through the air, like a bird
+16 thrust: pushed hard and suddenly
+toppled: lost balance and fell over
+trailed: moved slowly behind
+traveled: went from one place to another
+travelled: went from one place to another
+vibrated: shook with very small, fast movements
+weakened: became less strong
+whisked: took something away very quickly
+wormed: twisted slowly through, like a worm
+wound: moved in long curves; say it like “sound”
+polished: made something shine
+launched: started moving with great force
+
+# more adjectives
+additional: extra; one more
+advanced: very modern
+apprehensive: a little afraid of what will happen
+bare: with nothing on it, not even plants
+barren: so dry or rocky that nothing grows
+befuddled: confused and not thinking clearly
+believable: easy to believe
+bland: with no strong taste or interest
+bleak: cold, empty and sad
+bogus: not real; an informal word
+cackling: like the laugh of a witch
+23 chalky: made of soft, white rock
+cheap: low in quality
+15 cheesy: like old cheese
+15 chemical: like something from a laboratory
+classic: very typical
+8 clean: with no dirt
+clever: smart; showing quick thinking
+colossal: extremely big
+complicated: having many parts, so it is hard to understand
+concerned: worried
+confusing: hard to understand
+19 contagious: making other people start laughing too
+convenient: easy and useful, sometimes too easy to be true
+convoluted: too long and difficult to follow
+crappy: very bad; an informal, slightly rude word
+crazy: not sensible at all
+creative: full of new ideas
+creepy: making you feel afraid
+cruel: happy to hurt other people
+damning: showing clearly that someone is guilty
+damp: a little wet
+dark: with little or no light
+15 decaying: slowly going bad
+dazed: not able to think clearly, as after a hit on the head
+deadpan: serious, even when something is funny
+decadent: with too much comfort and pleasure
+decent: good enough
+deep: low, like a big drum
+defeated: looking as if you have already lost
+21 dense: full of difficult ideas
+desolate: empty, with no people
+different: not the same
+disgusted: feeling sick because something is so bad
+distant: far away
+distinctive: easy to recognize because it is different
+drawn-out: lasting longer than it should
+dreadful: very bad
+dreary: sad and boring
+elegant: beautiful in a simple, stylish way
+exhausting: making you very tired
+exposed: with nothing to protect it from the wind
+15 faint: hard to smell because it is weak
+faint: weak and hard to notice
+false: not true
+familiar: known to you from before
+far-fetched: very hard to believe
+fascinating: extremely interesting
+fetid: smelling very bad; a formal word
+final: last
+9 fine: very small and exact
+15 fishy: like fish
+fishy: making you think something is not honest
+flat: with no change; without life
+flummoxed: completely confused; an informal word
+focused: thinking hard about one thing
+foggy: covered in low cloud
+15 funky: strong and strange; an informal word
+15 funny: strange; not normal
+futuristic: looking as if it comes from the future
+garish: too bright and not nice to look at
+gaudy: too bright and full of decoration
+generic: with nothing special about it
+ghastly: very unpleasant
+glamorous: beautiful and exciting, like a movie star
+glaring: very easy to see
+glazed: with eyes that look tired and empty
+gleaming: shining because it is very clean
+glitzy: shiny and expensive, made to get attention
+good: of high quality; right for the job
+granite: made of very hard rock
+grassy: covered with grass
+half-baked: not planned well
+happy: feeling pleased and glad
+hard-to-see: not easy to see
+harsh: rough and unpleasant
+hasty: made too quickly
+helpless: not able to do anything about a problem
+hollow: with no real meaning
+hopeless: with no hope
+horrid: very unpleasant
+horrified: very shocked and afraid
+hysterical: wild and impossible to control
+immense: extremely big
+impassive: showing no feelings
+implausible: hard to believe
+imposing: big and impressive
+impressive: so good or big that people admire it
+incriminating: showing that someone did a crime
+indifferent: not interested; not caring
+insignificant: too small to matter
+interesting: making you want to know more
+interminable: seeming to have no end; a formal word
+isolated: far away from everything
+laughable: so bad that it is funny
+lazy: not wanting to work
+legitimate: fair and true
+lengthy: long
+lifeless: with no energy or interest
+19 light: gentle and quick
+limestone: made of a soft, pale rock
+lovely: beautiful or very pleasant
+made-up: invented; not true
+major: very important
+maniacal: wild and crazy
+metallic: like metal
+microscopic: so small that you need a microscope to see it
+missing: not there when it should be
+misty: covered in thin, low cloud
+mocking: laughing at someone in an unkind way
+modern: new; made with new ideas
+moldy: covered with soft green or white growth, like old bread
+monstrous: very big and ugly
+mouldy: covered with soft green or white growth, like old bread
+musical: pleasant to hear, like music
+musty: old and damp, like a wet basement
+mysterious: strange and hard to explain
+mystified: completely unable to understand
+narrow: not wide
+nauseating: making you want to vomit
+nearby: not far away
+nervous: worried and a little afraid
+new: not old; not known before
+noisy: making a lot of noise
+nonsensical: with no meaning; silly
+15 noxious: strong and bad for your health
+obscure: not well known; hard to find
+obvious: very easy to see or understand
+15 offensive: very unpleasant
+old: used many times before
+outrageous: so bad that it makes people angry
+overlooked: not noticed by other people
+overpowering: too strong
+overwhelming: too strong
+palatial: like a palace
+panicked: suddenly very afraid
+particular: this one and not another
+phony: not real; an informal word
+plausible: probably true
+posh: expensive and high-class
+powerful: very strong
+predictable: easy to guess before it happens
+preposterous: completely silly and impossible to believe
+pretentious: trying too hard to look important
+pristine: perfectly clean, like new
+pungent: with a very strong, sharp smell
+puzzling: hard to understand or explain
+questionable: probably not true or right
+quick: fast; taking little time
+quiet: making little noise
+random: with no reason or plan
+15 rank: strong and very unpleasant
+real: true; not invented
+reasonable: fair and sensible
+remote: far from towns and people
+repulsive: extremely unpleasant
+8 rich: showing a lot of money
+19 rich: deep and pleasant to hear
+19 ringing: loud and clear, like a bell
+rotting: going bad, like old food
+sad: making you feel unhappy
+serious: not joking
+shady: probably not honest; an informal word
+shaky: weak and likely to fail
+15 sharp: strong and a little painful to smell
+shiny: bright because light hits it
+shocked: very surprised, in a bad way
+short: not long
+showy: too bright or big, made to get attention
+sickening: making you feel sick
+significant: important
+simple: easy to understand; plain
+sinister: making you think something bad will happen
+sketchy: not complete, or not honest; an informal word
+sleek: smooth, shiny and stylish
+slight: very small
+solemn: very serious
+3 sorry: very poor; bad
+special: different from what is normal
+specific: exact; this one only
+spectacular: very exciting to look at
+15 stale: old and not fresh
+standard: normal; the same as always
+stoic: not showing pain or feelings
+stony: covered with stones
+straight: serious; not laughing
+strident: loud, hard and unpleasant
+stunned: so surprised that you cannot move
+stunning: extremely beautiful
+surprised: feeling that you did not expect something
+suspicious: making you think something is wrong
+swanky: expensive and fashionable; an informal word
+15 sweet: like sugar or flowers
+tall: high from bottom to top
+technical: full of special words and details
+terrified: extremely afraid
+thin: weak; without enough detail
+tired: used so many times that it is boring
+tiresome: making you bored and annoyed
+tiring: making you tired
+toxic: full of poison
+treacherous: dangerous in a way that you may not see
+trivial: too small to matter
+typical: normal for this person or thing
+unbelievable: very hard to believe
+unbothered: not worried at all
+uncontrollable: impossible to stop
+unengaging: not interesting enough to hold attention
+unexpected: surprising, because nobody thought it would happen
+unimpressed: not thinking that something is good
+uninspiring: giving no new ideas or energy
+unmistakable: impossible to confuse with anything else
+unpleasant: not nice
+unreadable: impossible to understand from the face
+unusual: not common; different
+usual: the same as most times
+valid: true and acceptable
+vile: extremely unpleasant
+19 warm: friendly and kind
+wealthy: very rich
+weathered: changed by years of sun, wind and rain
+weird: very strange
+white: the color of snow or chalk
+wicked: bad, in a clever or playful way
+19 wild: with no control
+3 wild: crazy; hard to believe
+wonderful: extremely good
+
+# more adverbs
+absently: while thinking about something else
+actually: in fact; really
+aggressively: with anger and force
+almost: nearly, but not completely
+amazingly: in a very surprising way
+anxiously: in a worried way
+apparently: it seems so; people say so
+automatically: without thinking about it
+awfully: very badly
+briefly: for a short time
+cautiously: slowly and with care, because of danger
+completely: totally; in every way
+confidently: in a way that shows you are sure
+continually: again and again, without stopping
+continuously: all the time, without a stop
+contritely: in a way that shows you are sorry
+craftily: in a smart, secret way
+crazily: without control
+crossly: in an annoyed way
+cunningly: in a smart, secret way
+deeply: very much; with strong feeling
+desperately: with great need, almost without hope
+despairingly: without any hope
+disgustedly: as if it was horrible to look at
+dismissively: as if it was not important
+dramatically: in a big, exciting way, as in a theater
+earnestly: in a serious and honest way
+elegantly: in a beautiful, stylish way
+endlessly: without ever stopping
+entirely: completely
+erratically: with no regular pattern
+even: used to show that something is surprising
+eventually: after a long time
+faintly: in a weak way that is hard to notice
+feverishly: very fast, as if excited or sick
+finally: after everything else; at last
+first: before anything else
+flawlessly: without any mistakes
+forcefully: with a lot of strength
+fully: completely
+furtively: secretly, hoping nobody will notice
+gently: softly and with care
+genuinely: really; in an honest way
+gloomily: in a sad way, without hope
+gradually: slowly, step by step
+guiltily: in a way that shows you know you did wrong
+7 hard: with a lot of force
+hardly: almost not
+7 heavily: a lot; strongly
+hopelessly: without any hope
+horribly: very badly
+humbly: in a modest way, not proud
+hurriedly: in a hurry
+impatiently: in a way that shows you do not want to wait
+impressively: in a way that people admire
+incessantly: without stopping; a formal word
+inconspicuously: without anybody noticing
+inexplicably: in a way that nobody can explain
+intensely: very strongly
+involuntarily: without wanting to; your body does it by itself
+just: simply; a moment ago
+later: after some time
+lazily: slowly, without much effort
+lethargically: slowly, with no energy
+7 lightly: only a little
+listlessly: with no energy or interest
+4 literally: really; exactly as the words say
+madly: without control
+mechanically: like a machine, without thinking
+meekly: in a quiet, gentle way, without arguing
+miraculously: as if by a miracle
+mischievously: in a playful, slightly naughty way
+moodily: in an unhappy, silent way
+morosely: in a very unhappy, silent way
+mournfully: in a very sad way, as if someone had died
+nearly: almost
+never: not at any time
+nimbly: with quick, light movements
+noiselessly: without making any sound
+nonchalantly: in a relaxed way, as if it did not matter
+numbly: without feeling anything
+once: one time; in the past
+perfectly: in the best possible way
+personally: by himself, not through another person
+playfully: in a fun way
+promptly: without waiting
+proudly: feeling very pleased with yourself
+publicly: in front of other people
+regretfully: feeling sorry that it had to happen
+relentlessly: without ever stopping
+remorsefully: feeling very sorry
+roughly: not gently
+ruefully: with a sad smile, feeling sorry
+safely: without danger
+seamlessly: so smoothly that you cannot see how
+severely: very strongly, in a bad way
+shyly: in a way that shows you are afraid to speak
+simply: in an easy way; just
+sleepily: as if you need to sleep
+slyly: in a smart, secret way
+softly: quietly and gently
+soon: after a short time
+sorrowfully: in a very sad way
+spasmodically: with sudden movements that stop and start
+speedily: quickly
+successfully: with the result that you wanted
+sulkily: in a silent, angry way, like a child
+sullenly: in a silent, bad-tempered way
+surprisingly: in a way that nobody expected
+tearfully: while crying
+testily: in an annoyed way
+theatrically: in a big way, like an actor
+then: after that; next
+timidly: in a shy, frightened way
+too: also
+ultimately: in the end
+unceremoniously: quickly and without being polite
+unobtrusively: without getting any attention
+unsteadily: moving from side to side, not steady
+unstoppably: so that nothing can stop it
+vigorously: with a lot of energy
+
+# more nouns
+alarm: sudden fear that something bad is happening
+anarchy: when there are no rules and nobody is in control
+aplomb: calm confidence in a difficult situation
+apprehension: worry about what is going to happen
+arguments: angry talks between people who do not agree
+awe: great respect mixed with a little fear
+bewilderment: great confusion
+blackness: complete darkness
+bluntness: saying what you think, even if it hurts
+bravery: being ready to face danger
+callousness: not caring that other people are hurt
+candor: being honest and open
+candour: being honest and open
+care: attention, so that nothing goes wrong
+casualness: a relaxed way, as if nothing is important
+cheer: a happy feeling
+clarity: being easy to understand
+coldness: showing no friendly feelings
+commotion: sudden noise and confusion
+complaints: words that say you are not happy about something
+conflict: a serious fight or argument
+control: the power to keep your feelings quiet
+courage: the strength to do something difficult or frightening
+criticism: saying what is bad about something
+cruelty: hurting others and not caring
+debate: a discussion between people who do not agree
+delicacy: great care not to upset someone
+delight: great pleasure
+despair: the feeling that there is no hope
+detachment: not showing personal feelings
+dignity: a calm and serious way that people respect
+directness: saying clearly what you mean
+disappointment: sadness because something was not as good as you hoped
+disapproval: thinking that something is wrong
+disbelief: not being able to believe something
+disgust: a strong feeling that something is horrible
+dismay: a feeling of worry and disappointment
+disputes: serious arguments
+drama: exciting or emotional events
+ecstasy: extreme happiness
+efficiency: doing something well, with no wasted time
+emotion: a strong feeling
+energy: the power to move and do things
+euphoria: extreme happiness and excitement
+exhilaration: great excitement and happiness
+fighting: people hitting each other
+fights: when people hit each other or argue
+finesse: skill and care in a difficult situation
+firmness: being strong and not changing your mind
+foreboding: a feeling that something bad will happen
+frankness: saying honestly what you think
+fright: a sudden feeling of fear
+frustration: feeling annoyed because you cannot change something
+furor: great public anger or excitement
+furore: great public anger or excitement
+glee: great happiness, sometimes at someone's bad luck
+happiness: the feeling of being happy
+harshness: being unkind and hard
+heckling: shouting at someone while they work or speak
+hostility: very unfriendly feelings
+humor: the ability to be funny
+humour: the ability to be funny
+indifference: not caring at all
+indignation: anger about something unfair
+insanity: complete craziness
+jeering: laughing and shouting at someone in an unkind way
+jeers: unkind shouts and laughs
+levity: joking when something is serious; a formal word
+mud: soft, wet earth
+nervousness: a feeling of worry
+optimism: believing that good things will happen
+patience: staying calm while you wait
+poise: calm control of yourself
+positivity: a hopeful, happy way of thinking
+professionalism: the good behavior people expect at work
+protest: when people show that they do not agree
+respect: being polite because someone is important to you
+restraint: not showing or doing everything you feel
+rioting: when a crowd fights and breaks things
+ruin: when something is completely destroyed
+screaming: loud, high shouting
+serenity: deep calm and peace
+shouting: speaking very loudly, often in anger
+silence: when there is no sound
+skill: being able to do something well
+softness: a gentle way
+speed: how fast something happens
+strength: being strong
+surprise: the feeling when something happens that you did not expect
+sympathy: feeling sorry for someone
+tension: a nervous feeling before something bad happens
+unease: a worried feeling that something is wrong
+unrest: when many people are angry and may fight
+violence: hitting and hurting people
+worry: thinking about bad things that could happen
+yelling: loud shouting
+
+# words that make sense but fit less well: verbs
+abandoned: left forever
+ambled: walked slowly, enjoying it
+ambulated: walked; a very formal word
+appeared: came into view
+approached: came closer
+bailed: left quickly; an informal word
+beat: hit again and again
+16 blasted: moved forward with great force
+blew: moved with the wind
+bribed: gave people money to do something wrong
+bullied: used threats to get something
+captured: caught and kept
+catapulted: flew suddenly, as if thrown
+caught: took hold of something that was moving
+caved: “caved in” means fell inward
+cavorted: jumped and danced around happily
+charmed: made people like him
+chomped: ate with loud bites
+cleared: opened a path by moving things away
+colored: made pictures with a pen
+coloured: made pictures with a pen
+complained: said that he was not happy
+compressed: became flatter under pressure
+consumed: ate or drank everything; a formal word
+12 crashed: fell with a loud noise
+crashed: hit something hard with a loud noise
+cried: made tears because of sadness or pain
+crushed: pressed so hard that it broke
+cursed: said bad words
+curved: became round, not straight
+danced: moved to music
+descended: went down
+destroyed: broke completely
+disintegrated: broke into many tiny pieces
+distorted: changed into a strange shape
+drank: took in water or another liquid
+drove: controlled a car
+16 dug: made a path as if with a shovel
+eased: moved slowly and carefully
+echoed: made a sound that came back
+endured: kept standing in a hard situation
+eroded: was slowly worn away by water or wind
+erupted: came out suddenly, like fire from a volcano
+exploded: burst with a loud noise
+filched: stole something small
+flailed: moved arms and legs wildly
+flipped: turned over quickly
+followed: went behind someone
+forced: used strength to do it
+fractured: cracked or broke
+froze: suddenly stopped moving
+gallivanted: went around having fun
+giggled: laughed quietly, like a child
+grumbled: complained in a low voice
+hacked: cut with rough, heavy hits
+hauled: pulled something heavy
+headed: went in one direction
+heaved: lifted or pushed with great effort
+hissed: made a long “sss” sound
+hooked: caught with a hook
+hunted: looked for something to catch
+imploded: suddenly fell inward
+jogged: ran slowly
+kicked: hit with a foot
+laughed: made a happy sound
+leaned: bent to one side
+levitated: rose into the air by magic
+licked: touched with the tongue
+lied: said something that was not true
+lifted: moved something up
+limped: walked with difficulty because one leg hurt
+lived: was alive; had a home there
+looked: turned the eyes to see something
+lowered: moved something down
+lurched: moved suddenly to one side
+munched: ate slowly and with noise
+nicked: stole; an informal British word
+nodded: moved the head up and down
+painted: made a picture with paint
+pawed: touched with a paw
+peed: let out body water; an informal word
+peregrinated: traveled around on foot; a very rare word
+pilfered: stole small things
+12 plunged: fell suddenly and a long way
+plunged: jumped or fell suddenly
+powered: moved forward with great strength
+proceeded: went forward; a formal word
+progressed: moved forward little by little
+promenaded: walked slowly so that people could look
+protested: said strongly that something was wrong
+20 pinched: stole; an informal British word
+punched: hit with a closed hand
+removed: took something away; a formal word
+rescued: saved from danger
+retreated: moved back, away from something
+returned: came back
+retrieved: got something back
+rocked: moved gently from side to side
+rocketed: went up very fast
+rode: traveled on a bike or a horse
+rumbled: made a long, low sound, like thunder
+sauntered: walked slowly and with confidence
+scratched: made marks with something sharp
+screamed: gave a loud, high cry
+screeched: made a loud, high, unpleasant sound
+settled: moved down a little and then stayed still
+shattered: broke into many small pieces
+shivered: shook because of cold or fear
+shot: moved suddenly and very fast
+shouted: said something very loudly
+sighed: let out a long, slow breath
+skulked: moved quietly, not wanting to be seen
+slammed: hit something hard
+slapped: hit with an open hand
+sliced: cut into thin pieces
+16 sliced: moved through easily, like a knife
+smashed: broke loudly into pieces
+smiled: made a happy face
+soared: flew high in the air
+somersaulted: rolled over in the air
+spilled: fell out, like water from a glass
+sprung: jumped suddenly; “sprang” is more common
+spun: turned around and around quickly
+squeezed: pushed through a small space
+stared: looked for a long time
+stayed: did not leave
+steered: chose which way to go
+stood: stayed on his feet
+12 stood: stayed up and did not fall
+stretched: made the body long
+12 stretched: became longer under pressure
+stripped: took off the outside part
+succumbed: could not fight any longer; a formal word
+suffered: felt pain
+sucked: pulled in with the mouth
+12 sunk: went down slowly; “sank” is more common
+survived: did not break; stayed alive
+swaggered: walked in a proud, too confident way
+12 swayed: moved slowly from side to side
+swept: moved fast and smoothly
+swung: moved from side to side while hanging
+talked: said things to people
+threw: sent something through the air by hand
+12 tilted: moved so that one side was higher
+tilted: moved so that one side was higher
+tipped: fell to one side
+toured: walked around to see everything
+tripped: hit something with a foot and nearly fell
+turned: changed direction
+twisted: turned in different directions
+vacuumed: cleaned the floor with a machine
+ventured: went carefully into a new or dangerous place
+waded: walked with difficulty, as if through water
+waltzed: walked in easily, as if dancing
+warped: bent out of shape
+watched: looked at something for some time
+waved: moved a hand to say hello
+whipped: moved very quickly
+wiggled: moved with small, quick turns
+wiped: cleaned with a cloth
+wolfed: ate very fast, like a hungry animal
+wrote: put words on paper
+yelled: shouted loudly
+yielded: slowly gave up under pressure
+
+# adjectives
+abstruse: very hard to understand; a rare word
+academic: about schools and studying
+amazing: very surprising, in a good way
+ancient: very, very old
+angry: feeling or showing anger
+anxious: worried and nervous
+apocryphal: probably not true; a rare word
+appropriate: right for the situation
+awesome: extremely good; an informal word
+basic: simple; with nothing extra
+beautiful: very nice to look at or hear
+bitter: with a sharp taste, like strong coffee
+bizarre: extremely strange
+black: the color of night
+bloody: covered with blood
+bright: full of light
+brown: the color of earth or chocolate
+bulky: big and hard to move
+burnt: damaged by fire
+central: most important; in the middle
+certain: particular; or completely sure
+cheesy: cheap and in bad taste
+clear: easy to see or understand
+clunky: heavy and not elegant
+coastal: next to the sea
+cold: with a low temperature; not friendly
+comfortable: making you feel relaxed
+common: happening often
+complete: whole; total
+complex: with many parts, so hard to understand
+comprehensive: including everything
+concealed: hidden
+concentrated: thinking hard about one thing
+conspicuous: very easy to notice
+cool: a little cold; or fashionable
+costly: expensive
+cute: pretty in a sweet way
+damn: a rude word for “very”
+dead: no longer alive
+deathly: like death
+detailed: with a lot of information
+determined: sure that you will do it
+difficult: not easy
+dirty: not clean
+disbelieving: not able to believe something
+dishonest: not telling the truth
+disingenuous: not really honest; a formal word
+disinterested: not on anyone's side; also “not interested”
+dry: with no water; not exciting
+early: before the usual time
+15 earthy: like soil after rain
+eastern: in or from the east
+easy: not difficult
+emotional: showing strong feelings
+empty: with nothing inside
+3 empty: with no real meaning
+enigmatic: hard to understand; mysterious
+esoteric: understood by only a few people; a formal word
+excellent: extremely good
+excessive: too much
+exclusive: only for rich or special people
+exhausted: extremely tired
+expressionless: showing no feeling
+extended: made longer
+extreme: very great
+facile: too simple; not thought about enough; a formal word
+fallacious: based on a wrong idea; a formal word
+famous: known by many people
+fantastic: extremely good
+fat: big and round
+fatuous: silly; a formal word
+fierce: strong and frightening
+financial: about money
+foolish: silly; not wise
+foreign: from another country
+formal: serious and official
+free: costing no money
+fresh: new and clean
+friendly: kind and pleasant
+frightened: feeling fear
+frozen: turned to ice; not moving at all
+full: with no space left
+furious: extremely angry
+gentle: soft and kind
+giggly: laughing a lot, like a child
+golden: the color of gold
+gorgeous: very beautiful
+great: very good; very big
+green: the color of grass
+hard: not soft; not easy
+heavy: weighing a lot
+hefty: big and heavy
+high: a long way from the ground
+hot: with a high temperature
+hypnotic: making you feel sleepy, as if by magic
+icy: covered with ice
+19 icy: cold and unfriendly
+imperceptible: so small that nobody can notice it; a formal word
+impossible: not able to happen
+inane: very silly; a formal word
+industrial: like a factory
+infinitesimal: extremely small; a formal word
+insipid: with no taste or interest; a formal word
+intense: very strong
+interested: wanting to know more
+intriguing: strange and interesting
+kind: friendly and helpful
+late: after the right time
+legal: allowed by law
+likely: probably true
+limited: small in amount
+lofty: very high; a formal word
+looming: high and a little frightening
+low: not high; deep in sound
+mad: angry; or crazy
+magic: made by magic
+magnificent: extremely beautiful and big
+majestic: big, beautiful and impressive
+malodorous: smelling bad; a very formal word
+meaty: like meat
+medical: about doctors and illness
+mellifluous: sweet and smooth to hear; a rare word
+melodious: nice to hear, like music
+mendacious: not true; a very formal word
+mild: not strong
+misleading: making people believe something wrong
+monumental: extremely big
+mossy: covered with soft green plants
+natural: made by nature; normal
+nice: pleasant
+nonplussed: so surprised that you do not know what to do
+normal: usual; not strange
+northern: in or from the north
+obscene: shocking in a bad way
+odorous: having a smell; a formal word
+ordinary: normal; not special
+original: new; not copied
+ornate: with a lot of decoration
+overdone: too much
+overpriced: costing more than it should
+patient: able to wait calmly
+pedantic: caring too much about small rules
+perfect: with nothing wrong
+perfunctory: done quickly, without interest; a formal word
+perilous: very dangerous; a formal word
+personal: private; about your own life
+pertinent: important for this subject; a formal word
+picturesque: pretty, like a picture
+pitiful: so weak or bad that you feel sorry
+ponderous: slow and boring; a formal word
+possible: able to happen
+pretty: nice to look at
+previous: from before
+pricey: expensive; an informal word
+private: not for everyone to know
+professional: like someone who does it as a job
+proud: pleased with yourself
+rare: not happening often
+recent: from a short time ago
+recondite: known by very few people; a rare word
+red: the color of blood
+regular: usual; normal
+related: connected to something
+relaxed: calm; not worried
+relaxing: helping you rest
+relevant: important for this subject
+ritzy: expensive and fashionable; an informal word
+rocky: made of rock
+royal: like a king or queen
+rude: not polite
+salient: most important; a formal word
+sandy: covered with sand
+sarcastic: saying the opposite of what you mean, to be funny or unkind
+scared: feeling afraid
+scenic: with beautiful views
+scientific: about science
+seaside: next to the sea
+second: number two
+secret: known by only a few people
+shallow: not deep; not serious
+sick: ill; or in bad taste
+silent: with no sound
+silver: the color of a silver coin
+similar: almost the same
+slow: not fast
+smelly: having a bad smell
+smoky: like smoke
+snorting: with noise from the nose
+snowy: covered with snow
+soft: quiet; not hard
+solid: hard and strong
+sonorous: deep and strong in sound; a formal word
+soothing: making you feel calm
+southern: in or from the south
+15 spicy: hot, like chili
+spurious: false; a formal word
+stinking: smelling very bad
+stormy: with strong wind and rain
+strong: having a lot of power
+stultifying: so boring that you stop thinking; a formal word
+sumptuous: very expensive and beautiful; a formal word
+super: very good; an informal word
+tacky: cheap and ugly; an informal word
+tenuous: very weak; a formal word
+titanic: extremely big and strong
+tough: hard; not easy
+towering: very high
+traditional: done in the same way for many years
+true: right; not false
+ugly: not nice to look at
+uneventful: with nothing interesting happening
+unfair: not right or equal
+uninterested: not wanting to know more
+unique: the only one of its kind
+unnecessary: not needed
+unnoticed: not seen by anyone
+unstable: likely to fall or change
+untenable: impossible to defend; a formal word
+useless: of no use
+vacuous: showing no thought; a formal word
+vapid: with no interest or ideas; a formal word
+vast: extremely big
+verbose: using too many words; a formal word
+vulgar: showing money in a tasteless way
+19 vulgar: rude and not polite
+weak: not strong
+western: in or from the west
+wide: big from one side to the other
+wordy: using too many words
+worried: thinking about something bad
+wrong: not right
+yellow: the color of a lemon
+young: not old
+
+# adverbs
+abruptly: suddenly, in a way that is not polite
+accidentally: by mistake; not on purpose
+adroitly: with skill; a formal word
+agilely: with quick, easy movements; a rare word
+already: before now
+also: too
+always: every time
+apathetically: without caring at all; a formal word
+artfully: in a clever way
+ashamedly: feeling bad about what you did
+astonishingly: in a very surprising way
+barely: almost not
+briskly: quickly and with energy
+ceaselessly: without stopping; a formal word
+certainly: without any doubt
+clandestinely: secretly; a formal word
+clearly: in a way that is easy to see
+clumsily: without care, dropping or hitting things
+considerably: a lot; a formal word
+dangerously: in a way that could hurt someone
+definitely: without any doubt
+dexterously: with skillful hands; a formal word
+directly: straight; with nobody in between
+disconsolately: very sadly; a formal word
+dolefully: very sadly; a formal word
+drastically: in a big and sudden way
+earlier: before that time
+effectively: in a way that works
+embarrassedly: with a red face, feeling silly
+everywhere: in all places
+excitedly: in a happy, excited way
+extremely: very, very
+faster: with more speed
+fearfully: in a frightened way
+fluidly: in a smooth way
+formally: in a serious and polite way
+frenetically: very fast and without control; a formal word
+frenziedly: in a wild way; a rare word
+frequently: often
+greatly: very much
+half-heartedly: without really trying
+happily: in a happy way
+harder: with more force
+harshly: in a hard, unkind way
+honestly: truthfully; really
+immensely: very much
+incredibly: in a way that is hard to believe
+ingeniously: in a very clever way
+initially: at first
+insincerely: without really meaning it
+invisibly: so that nobody can see
+irascibly: in an angry way; a rare word
+kindly: in a kind way
+lately: in the last few weeks
+loudly: with a lot of noise
+lugubriously: very sadly; a rare word
+massively: very much
+merely: only
+moderately: not very little and not very much
+naturally: in a normal way; of course
+neatly: in a tidy, careful way
+normally: usually
+notably: especially
+obsequiously: trying too hard to please someone; a formal word
+obviously: as anyone can see
+occasionally: sometimes, but not often
+oddly: in a strange way
+officially: by the rules
+often: many times
+only: and nothing more
+openly: without hiding it
+painfully: in a way that hurts
+peevishly: in a bad-tempered way; a formal word
+penitently: feeling sorry; a very formal word
+physically: with the body
+precisely: exactly
+previously: before that time
+properly: in the right way
+querulously: in a complaining way; a formal word
+randomly: with no plan
+rarely: almost never
+readily: quickly and without a problem
+really: very much; in fact
+recently: a short time ago
+respectfully: in a polite way
+rightly: for a good reason
+sarcastically: saying the opposite of what he meant
+seriously: in a serious way; very badly
+shamefully: in a way that you should feel bad about
+significantly: in an important way; a lot
+simultaneously: at the same time
+solemnly: in a very serious way
+sometimes: at some times, but not always
+somewhat: a little
+splenetically: in an angry way; a very rare word
+still: up to that time; without moving
+strongly: with a lot of force
+subsequently: after that; a formal word
+technically: by the exact rules
+therefore: for that reason
+thus: in this way; a formal word
+totally: completely
+tremendously: very much
+truly: really; honestly
+twice: two times
+unexpectedly: when nobody thought it would happen
+unfortunately: sadly; by bad luck
+unusually: in a way that is not normal
+usually: most of the time
+weakly: with little strength
+weirdly: in a very strange way
+wholeheartedly: with all your heart
+woefully: very badly; very sadly
+wrongly: in a way that is not right
+
+# nouns
+abuse: cruel words or actions
+action: things that people do
+activity: things that are happening
+alacrity: quick and happy action; a formal word
+amazement: great surprise
+argument: an angry talk between people who do not agree
+astonishment: very great surprise
+attacks: actions that hurt someone
+authority: the power to tell people what to do
+awareness: knowing about something
+awkwardness: a feeling of not being comfortable
+balance: staying calm and fair
+beauty: being beautiful
+bliss: perfect happiness
+boredom: the feeling when nothing is interesting
+brawl: a noisy fight between many people
+buzz: excited talk
+catastrophe: a terrible event
+collapse: when something falls down completely
+comedy: something funny
+comfort: a relaxed, pleasant feeling
+comments: things that people say
+commitment: a strong promise to do something
+concentration: thinking hard about one thing
+concern: worry
+concerns: worries
+consideration: thinking about how other people feel
+consternation: sudden worry and surprise; a formal word
+crap: something very bad; a rude word
+crisis: a time of great danger or trouble
+crying: tears because of sadness
+danger: the chance that something bad will happen
+death: the end of life
+delay: when something happens later than planned
+demands: strong requests
+depression: a long, deep sadness
+depth: being deep
+desire: a strong wish
+destruction: when everything is broken
+difficulty: a problem; not being easy
+dirt: earth or mud
+disagreement: when people do not agree
+disaster: a very bad event
+discussion: talking about something
+discussions: talks about something
+disorder: when nothing is in its place
+dispute: a serious argument
+dissent: strong disagreement; a formal word
+disturbance: noise or trouble in a public place
+division: when people are split into groups
+doubt: not being sure
+electricity: the power that makes lights work
+embarrassment: feeling silly in front of others
+emotions: strong feelings
+entertainment: things that people enjoy watching
+failure: when something does not work
+faith: strong belief
+farce: a situation so silly that it is almost funny
+feeling: something you feel
+fiasco: a complete failure
+fight: when people hit each other or argue
+flood: a lot of water where it should be dry
+freedom: being able to do what you want
+frenzy: wild, excited behavior
+fun: something enjoyable
+garbage: things that you throw away
+gloom: sadness and darkness
+grief: deep sadness after a loss
+guilt: feeling bad because you did something wrong
+hate: a very strong feeling of not liking
+hatred: a very strong feeling of not liking
+heat: being hot
+honor: doing what is right
+honour: doing what is right
+hope: wanting and expecting something good
+humanity: being kind to other people
+imperturbability: staying calm whatever happens; a very rare word
+incidents: bad things that happen
+insouciance: a relaxed way of not caring; a very formal word
+intelligence: being smart
+intensity: great strength of feeling
+interest: wanting to know more
+joke: something funny
+jokes: funny stories
+laughter: the sound of people laughing
+loss: not having something any more
+love: a very strong feeling of liking
+5,17 magic: special power that nobody can explain
+magnanimity: being kind to someone you could hurt; a very formal word
+mercy: not hurting someone when you could
+mess: a dirty or untidy state
+mystery: something that nobody can explain
+nightmare: a very bad dream
+noise: loud or unpleasant sound
+nonsense: words or ideas with no meaning
+opposition: strong disagreement
+pain: the feeling when something hurts
+passion: a very strong feeling
+peace: calm and quiet
+phlegm: staying calm; a very old word
+pleasure: a happy feeling
+poison: something that can kill you if you eat it
+polish: a smooth, skillful way
+power: great strength
+pride: feeling pleased with what you did
+problems: things that go wrong
+puddles: small pools of rain on the ground
+reaction: what someone does because of something
+reactions: what people do because of something
+regret: feeling sorry about something
+resolution: a strong decision
+revenge: hurting someone because they hurt you
+riot: when a crowd fights and breaks things
+rubbish: things that you throw away
+ruins: the broken parts of a building
+sadness: the feeling of being unhappy
+sangfroid: staying calm in danger; a very formal word
+satisfaction: the good feeling when you get what you want
+scandal: something shocking that everyone talks about
+screams: loud, high cries
+seriousness: being serious
+shambles: a complete mess
+shame: feeling bad because you did something wrong
+shouts: loud cries
+sincerity: really meaning what you say
+slop: wet, dirty food or mud
+sogginess: being too wet
+sorrow: great sadness
+soup: a hot liquid that you eat with a spoon
+spirit: energy and courage
+squalor: being very dirty and poor; a formal word
+stability: staying the same; not changing
+stress: worry caused by problems
+success: when something goes well
+suffering: feeling pain or sadness
+swiftness: being fast; a formal word
+talent: being naturally good at something
+tears: drops of water from your eyes
+theater: acting, as if on a stage
+theatre: acting, as if on a stage
+threats: words that say you will hurt someone
+timing: choosing the right moment
+torture: very great pain
+tragedy: a very sad event
+trash: things that you throw away
+trauma: a deep shock that stays with you
+trouble: problems
+uncertainty: not being sure
+unity: being together as one
+war: fighting between countries
+waste: something that is not used well
+water: what falls from the sky as rain
+wetness: being wet
+wisdom: knowing what is right, from experience

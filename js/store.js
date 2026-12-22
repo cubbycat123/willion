@@ -3,14 +3,17 @@
 (function () {
   "use strict";
   const WS = (window.WS = window.WS || {});
-  const KEY = "wordsmith.v1";
+  const KEY = "wordsmith.v2", OLD = "wordsmith.v1";      // v1 scored rare words, so its results don't compare
   const FRESH = { streak: 0, bestStreak: 0, lastDay: 0, best: 0, bestPractice: 0, games: 0, sound: true, days: {}, game: null, deck: [] };
   let data = null;
 
   function read() {
     if (data) return data;
     let saved = null;
-    try { saved = JSON.parse(localStorage.getItem(KEY)); } catch (e) { /* private mode, blocked storage or damaged data */ }
+    try {
+      saved = JSON.parse(localStorage.getItem(KEY));
+      if (!saved && (JSON.parse(localStorage.getItem(OLD)) || {}).sound === false) saved = { sound: false };
+    } catch (e) { /* private mode, blocked storage or damaged data */ }
     data = Object.assign({}, FRESH, saved && typeof saved === "object" ? saved : {});
     if (!data.days || typeof data.days !== "object") data.days = {};
     if (!Array.isArray(data.deck)) data.deck = [];
