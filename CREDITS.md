@@ -1,0 +1,28 @@
+# Credits
+
+## In the game
+
+| Source | Used for | Licence |
+| --- | --- | --- |
+| [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer | How often each word appears | Data CC BY-SA 4.0 |
+| [WordNet 3.1](https://wordnet.princeton.edu/), Princeton University | Parts of speech | WordNet licence |
+| [SCOWL](http://wordlist.aspell.net/) by Kevin Atkinson, via [wordlist-english](https://github.com/jacksonrayhamilton/wordlist-english) | Which words are English | SCOWL licence |
+| [LemmInflect](https://github.com/bjascob/LemmInflect) by Brad Jascob, built on the NIH SPECIALIST Lexicon | Tenses, plurals and comparatives | MIT |
+| [CMU Pronouncing Dictionary](http://www.speech.cs.cmu.edu/cgi-bin/cmudict) | "a" or "an" | BSD style |
+| [LDNOOBW](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words) and [cuss](https://github.com/words/cuss) | Keeping slurs and the crudest words out | CC BY 4.0, MIT |
+| [Besley](https://github.com/indestructible-type/Besley) by Owen Earl | Headlines and scores | SIL Open Font License |
+| [Libre Franklin](https://github.com/impallari/Libre-Franklin) by Impallari Type | Everything else | SIL Open Font License |
+
+wordfreq draws on Wikipedia, OpenSubtitles, ParaCrawl, the Leeds Internet Corpus, [Google Books Ngrams](http://books.google.com/ngrams) and the freely available SUBTLEX word lists by Marc Brysbaert and colleagues.
+
+## Used to build the word lists
+
+| Source | Used for | Licence |
+| --- | --- | --- |
+| [ConceptNet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch) | Finding words similar to the hand-picked ones | CC BY-SA 4.0 |
+| [Qwen3-8B](https://huggingface.co/Qwen/Qwen3-8B) | Checking whether a word makes sense in a sentence | Apache 2.0 |
+| [en_core_web_lg 3.8](https://spacy.io/models/en#en_core_web_lg) by Explosion | Word vectors for the classifier that sorted the rarer words | MIT |
+
+Because they build on wordfreq and Numberbatch, `data/lexicon.js` and `data/fits.js` are under CC BY-SA 4.0. The full notices are in `data/NOTICES.txt` and the `fonts/` folder.
+
+The game is not connected with Krillion, or with any of the authors its tiers are named after.
