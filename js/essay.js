@@ -253,7 +253,7 @@
       if (sorting !== mine) return;
       sorting = null;
       go.textContent = "Start Writing";
-      if (!got) return no("The coach didn’t answer. Try again, or empty the last box and start with your thesis.");
+      if (!got) return no(K.on ? "The coach didn’t answer. Try again, or empty the last box and start with your thesis." : "The coach isn’t available here, so it can’t sort your paragraph. Empty the last box and write one part at a time.");
       p.parts.forEach((x) => (x.text = got[x.kind]));
     }
     piece = p;
