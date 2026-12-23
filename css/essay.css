@@ -199,7 +199,7 @@ details.page > div { padding: 6px 20px 22px; }
   .later { padding-bottom: 20px; }
 }
 @media (min-width: 900px) and (min-height: 481px) {
-  .bit span { display: block; margin-top: 6px; font-size: 19px; line-height: 1.3; }
+  .bit span { display: block; margin-top: 6px; font-size: clamp(14px, 3cqw, 19px); line-height: 1.3; }
   .shelf { max-width: 440px; }
   .desk > .head { padding: 26px clamp(32px, 4.5vw, 76px) 0; }
   .desk > .work { padding: 20px clamp(32px, 4.5vw, 76px) 48px; }
