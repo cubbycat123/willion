@@ -1,0 +1,797 @@
+# Word families: a player who types "irony" where an adverb belongs is offered "ironically". One family on each line, the noun first.
+# Endings that never change the word (bold: boldly, boldness) and the forms of verbs work without a line here.
+
+abandonment abandon abandoned
+absence absent absently
+absurdity absurd absurdly
+accent accentuate
+accountability account accountable accountant accountancy
+accumulation accumulate
+accusation accuse
+acknowledgment acknowledge
+action act actionable
+activity active actively activeness
+admission admit admittance
+advancement advance advanced
+advantage advantageous
+advocacy advocate
+affection affectionate affectionately
+affirmation affirmative affirm affirmatively
+aggravation aggravate
+agitation agitate agitated agitatedly
+agony agonizing agonising agonizingly
+agreement agree agreeable
+alienation alienate alienated alien
+allegory allegorical
+alliance ally
+alliteration alliterate
+allusion allude allusive
+altruism altruistic altruistically
+ambiguity ambiguous ambiguously
+ambition ambitious ambitiously
+ambivalence ambivalent ambivalently
+amplification amplify
+analogy analogous analogize
+analysis analyze analyse analytical analytically analyst analytic
+anger angry angrily
+announcement announce
+annoyance annoy annoyed annoying
+answer answerable
+antagonism antagonistic antagonise antagonize
+anxiety anxious anxiously
+apathy apathetic apathetically
+apology apologise apologize apologetic
+appearance appear apparently apparent apparition
+appreciate appreciative
+apprehension apprehensive apprehensively apprehend
+approach approachable
+archetype archetypal
+argument argue argumentative arguably arguable argumentation
+arousal arouse
+arrangement arrange
+arrogance arrogant arrogantly
+art artistic artistically arty
+articulation articulate
+assertion assert assertive assertively assertiveness
+assistance assistant assist assistive
+association associate associative
+assurance assure
+attention attentive attentively
+attestation attest
+attraction attractive attract attractiveness attractively
+audacity audacious
+authenticity authentic authentically
+authority authoritative authoritatively authoritarian
+automaton automatically automatic
+avarice avaricious avariciously
+beauty beautiful beautifully
+behavior behavioral behavioural behaviourally behaviorally
+belief believe believable
+benefit beneficial beneficially
+benevolence benevolent benevolently
+betrayal betray
+bewilderment bewilder
+bitterness bitter bitterly
+bluntness blunt bluntly
+boast boastful boastfully boasting
+boldness bold boldly embolden
+boredom bored boring
+boss bossy
+bravery brave bravely
+brazen brazenly
+break breakage breakable
+breathlessness breathless breathlessly
+brilliance brilliant brilliantly
+buoy buoyant buoyancy
+cadence cadenced
+calamity calamitous
+calculation calculate calculating calculated
+callousness callous callously
+calm calmness calmly
+candor candid candidly
+capability capable capably
+care caring careful carefully
+catalyst catalyze
+causation cause causal causality causative causally
+caution cautious cautiously cautionary
+celebration celebrate celebratory
+characterization characterize characterise characterisation characteristic
+charity charitable charitably
+cheek cheeky
+cheer cheery
+chirp chirpy
+choice choose chosen
+claim claimant
+clarification clarify
+clearance clear clearly clearness
+cleverness clever cleverly
+coldness cold coldly
+collapse collapsible
+collection collect collectible
+combat combatant combative
+combination combine combinatorial
+comedy comic comical comically
+comfort comforting comfortable comfortably
+command commanding commandingly commandment
+commemoration commemorate commemorative commemorating
+comment commentary
+commerce commercial
+commitment commit committal
+communication communicate communicative
+comparison compare comparative comparatively
+compassion compassionate compassionately
+competence competent competency competently
+compilation compile
+complacency complacent
+complaint complain complainant
+complexity complex complexly complexness
+compliance comply
+composition compose
+composure composed
+compulsion compulsive compel compulsively
+concealment conceal
+concentration concentrate
+conception concept conceptual conceive conceptually conceptualize conceptualise conceptualization conceptualisation
+concession concede
+conclusion conclude conclusive conclusively
+condemnation condemn
+condescension condescend condescending condescendingly
+confession confess
+confidence confident confidently confidential confidentiality confidant confide confidentially
+confirmation confirm
+conflict conflicted conflicting
+confrontation confront confrontational
+confusion confuse confused confusing confusingly
+connection connect connectivity connective connexion
+connotation connote
+conscience conscientious
+consequence consequently consequential consequent
+consideration consider
+consolation console
+constancy constant constantly
+construction construct
+contemplation contemplate contemplative
+contempt contemptuous contemptuously
+contention contend contentious
+contentment content contented contentedly containment contain contently
+context contextual
+continuation continue continuance
+continuity continuous continuously continuum
+contradiction contradict contradictory
+contrast contrasting
+convenience convenient conveniently
+conveyance convey
+conviction convict
+corroboration corroborate
+corrosion corrosive corrode
+courage courageous courageously encouraged
+craft crafty
+craziness crazy craze crazily
+creativity create creative creatively creation creature creativeness
+creepiness creepy creep creepily
+criminality crime criminal criminally criminalise
+criticism criticize criticise critical critically critique critic crisis criticalness
+cruelty cruel cruelly
+crystal crystallization
+culmination culminate
+cultivation cultivate
+curiosity curious curiously
+cynic cynical cynically
+danger dangerous dangerously
+dare daring daringly
+death die dead deadly
+deception deceive deceptive deceptively
+decision decide decisive decisively decisiveness
+declaration declare declarative
+dedication dedicate
+defence defend defensive defendant defensively defensible
+deference defer deferential deferentially deferral
+defiance defy defiant defiantly
+definition define
+dehumanization dehumanize dehumanizing dehumanized
+deliberation deliberate deliberately
+delicacy delicate delicately
+delivery deliver deliverance deliverable
+delusion delusional delude deluded
+demolition demolish
+demonstration demonstrate demonstrative
+denial deny
+denunciation denounce
+dependability dependable
+dependence dependent depend dependency dependant dependently
+depiction depict
+depression depress depressant
+derision deride
+description describe descriptive
+desire desirous
+desolation desolate desolately
+despair desperate desperately desperation despairing despairingly
+despondency despondent
+destruction destroy destructive destroyed destructively destructiveness
+detachment detach
+determination determined determinedly determine determinant
+devastation devastate devastating devastated
+development develop developmental developmentally
+difference different differently differ differential differentiate differentiation differentially
+dignity dignified
+diligence diligent diligently
+diminution diminish
+disappointment disappoint
+discipline disciplinary
+disclosure disclose
+discontinuity discontinuous
+discovery discover
+discussion discuss
+disdain disdainful disdainfully
+disillusionment disillusion
+dismissal dismiss dismissive dismissively
+disparity disparate
+disposal dispose disposition
+disruption disrupt disruptive
+dissection dissect
+dissolution dissolve
+distance distant distantly
+disturbance disturb disturbing disturbingly disturbed
+dominance dominant dominate domination dominion dominantly
+dormancy dormant
+doubt doubtful doubtfully
+dramatization drama dramatic dramatically dramatisation dramatise dramatize
+drive drift
+duality dual dually
+durability durable
+dust dusty
+earnings earn
+economics economic economy
+education educate educated educational
+eeriness eerie eerily
+effect effective effectively effectiveness
+elegance elegant elegantly
+elevation elevate
+elimination eliminate
+eloquence eloquent eloquently
+elusive elude
+embarrassment embarrass
+emblem emblematic
+embodiment embody
+emotion emotional emotionally emotive emote
+empathy empathetic empathize empathise
+emphasis emphasize emphasise emphatic emphatically
+emptiness empty emptily
+encapsulation encapsulate
+encouragement encourage
+endurance endure enduring
+energy energetic energetically energize
+engagement engage
+enhancement enhance
+enigma enigmatic
+enlistment enlist
+enthusiasm enthusiastic enthusiastically
+ephemera ephemeral
+epitome epitomise epitomize
+equality equal equally equate
+equivalence equivalent equivalently
+erosion erode
+escalation escalate
+establishment establish
+eternity eternal eternally
+ethics ethical ethically
+evidence evident evidently evidentiary
+evocation evoke evocative evocatively
+exaggeration exaggerate exaggerated
+examination examine
+excellence excellent excel excellency excellently
+exception except exceptional exceptionally
+excitement excite excited exciting excitedly
+exemplar exemplary
+exhaustion exhausted exhausting exhaust
+exhibition exhibit
+existence exist existent existential existentialism
+expertise expert expertly
+explanation explain explanatory
+exploitation exploit exploitative
+exploration explore exploratory
+explosion explode
+exposure expose
+expression express expressive expressively expressly expressiveness
+extension extensive extent extend extensively extensible extensiveness extendible
+extremity extremely extreme
+fact factual factually
+failure fail failed
+falseness false falsely falsify falsification
+fame famous famously
+family familial
+fanatic fanatical
+fantasy fantastic fantastically fantastical fantasize
+farce farcical
+fear afraid scared fearful frightened fearfully fright frighten
+fearlessness fearless fearlessly
+feel feeling feelings
+ferocity ferocious ferociously
+fertilization fertilize
+fidget fidgety
+finality final finally
+fluency fluent fluently
+focus focal
+force forceful forcefully forcibly forcible
+foreshadowing foreshadow
+fragility fragile
+fragment fragmentation fragmentary
+frankness frank frankly
+freedom free freely
+frenzy frenzied frantic frantically frenetic
+frequency frequently frequent
+friend friendly friendship
+frost frosty
+frugality frugal
+frustration frustrate
+fulfillment fulfill
+fulfilment fulfil
+fullness full fully
+funniness fun funny funnily
+fury furious furiously infuriated
+futility futile futilely
+generosity generous generously
+gentleness gentle gently
+gloom gloomy gloomily
+graciousness grace gracious graciously
+gravity grave gravely
+greed greedy greedily
+grief grieve grieving grievous
+grit gritty
+growth grow growing
+guidance guide
+guilt guilty guiltily guiltiness
+guts gutsy
+happiness happy happily
+haste hastily hasty
+hatred hate hateful hatefully
+haughtiness haughty haughtily
+heart hearty heartily
+heartbreak heartbreaking heartbroken
+hero heroic heroically
+hesitation hesitate hesitant hesitantly hesitancy
+hilarity hilarious hilariously
+history historical historic
+hollowness hollow
+honesty honest honestly
+honor honorable honorary honorably
+hope hopeful hopefully
+hopelessness hopeless hopelessly
+hostility hostile hostilities
+humaneness humane humanely
+humanity human humanitarian humanly humanness
+humiliation humiliate
+humility humble humbly humbleness
+humor humorous humorously humour
+hunger hungry hungrily
+hyperactivity hyperactive
+hyperbole hyperbolic
+hypocrisy hypocritical
+hysteria hysterical hysterically
+idealism idealistic idealize idealise ideal idea ideally
+identity identify identical identification identifiable identically
+idiot idiotic
+ignition ignite
+ignorance ignore ignorant ignorantly
+illusion illusory
+illustration illustrate illustrative
+imagery image
+imagination imagine imaginative imaginatively
+imitation imitate
+immaturity immature
+immensity immense immensely
+immorality immoral
+immortality immortal
+impairment impair
+impatience impatient impatiently
+imperiousness imperious imperiously
+implication imply implicit implicitly implied implicate
+importance important importantly
+impossibility impossible impossibly
+incitement incite
+incongruity incongruous
+inconsistency inconsistent inconsistently
+independence independent independently
+indication indicate indicative
+indictment indict
+indifference indifferent indifferently
+indignation indignant indignantly
+individuality individual
+inevitability inevitable inevitably
+inferiority inferior
+infinity infinite infinitely
+influence influential
+infusion infuse
+ingenuity ingenious ingeniously
+inheritance inherit
+inhumanity inhuman
+innocence innocent innocently
+insanity insane insanely
+insecurity insecure
+insensitivity insensitive
+insignificance insignificant
+insincerity insincere
+insinuation insinuate
+insistence insist insistent insistently
+insolence insolent
+inspiration inspire inspiring inspired inspirational
+instability unstable destabilize destabilise destabilisation destabilization
+intelligence intelligent intelligently
+intensity intense intensely intensify intensively intensification
+intention intend intentional intentionally
+interpretation interpret interpretive interpretative
+intimidation intimidate
+intolerance intolerant
+introduction introduce introductory
+invention invent inventive inventiveness
+investigation investigate investigative investigatory
+invincibility invincible
+invisibility invisible invisibly
+invitation invite invitational
+invocation invoke
+irony ironic ironically ironical
+irrationality irrational irrationally
+irrelevance irrelevant
+irrigation irrigate
+irritation irritate irritated irritating irritably irritable irritability
+isolation isolate isolated
+jealousy jealous jealously
+jeopardy jeopardize jeopardise
+joy joyful joyfully joyous
+judgment judge judgmental
+jump jumpy
+juxtaposition juxtapose
+kindness kind kindly
+knowledge know knowing knowingly
+lament lamentable
+latency latent
+laugh laughable
+length lengthy
+leniency lenient
+liberation liberate liberating
+life live lively
+loneliness lonely alone lonesome aloneness
+loss lose lost
+love loving lovingly lovely
+lunacy lunatic
+luxury luxurious luxuriously
+madness mad madly maddening
+magic magical magically
+magnification magnify magnitude
+maintenance maintain
+malice malicious maliciously
+mania manic
+maniac maniacal
+manifestation manifest
+manipulation manipulate manipulative
+marvel marvellous marvelous marvelously marvellously
+mastery master masterful masterfully masterly
+materialisation materialise
+materialism materialistic
+materialization materialize
+measure measurement measurable measurably
+mechanism mechanical mechanics mechanically mechanistic
+meditation meditate meditative
+melancholy melancholic
+melody melodic melodious
+memory memorable memorably memorize remember memorise memorisation memorization remembrance
+metaphor metaphorical metaphorically
+method methodical methodically
+might mighty mightily
+miserliness miserly miser
+misery miserable miserably
+misogyny misogynistic
+mixture mix
+mockery mock mocking mockingly
+modesty modest modestly
+moisture moisten
+money monetary monetarily
+monotony monotonous monotonously
+monstrosity monstrous
+monument monumental monumentally
+moodiness mood moody
+morality moral morally moralistic
+morbidity morbid morbidly
+mortality mortal mortally
+motivation motivate motivated motive motivational
+mourning mourn mournful mournfully
+movement move moveable movable
+murder murderous
+musicality music musical musician musically musicianship
+mystery mysterious mysteriously
+narcissism narcissistic
+narration narrative narrate
+nature natural naturally
+necessity necessary necessarily
+negativity negative negatively negate negation negativeness
+neglect neglected negligent negligence negligently
+negotiation negotiate negotiable
+nervousness nervous nervously nerve
+neurosis neurotic
+nihilism nihilistic
+nobility noble nobly
+normality normal normally
+nostalgia nostalgic nostalgically
+notation note
+notification notice noticeable notify noticeably
+nourishment nourish
+numbness numb numbly
+obedience obey obedient obediently
+objectification objectify objectifying
+obligation oblige obligate
+obscurity obscure obscurely
+observation observe observance observable observant
+obsession obsess obsessed obsessive obsessively
+oddity odd oddly oddness
+offence offensive offense offend offensively offensiveness
+opportunity opportune
+opposition opponent oppose
+oppression oppress oppressive oppressed
+optimism optimistic optimistically
+originality original originally
+outrage outrageous outrageously
+ownership own
+pace pacing
+pain painful painfully
+pampering pamper
+panic panicked panicky
+paradox paradoxical paradoxically
+parallel parallelism
+paranoia paranoid
+passion passionate passionately
+passivity passive passively
+pathos pathetic pathetically
+patience patient patiently
+patriotism patriotic
+peace peaceful peacefully
+peculiarity peculiar peculiarly
+perception perceive perceptive perceptual perceptible
+permanence permanent permanently
+perpetuity perpetual perpetually
+perseverance persevere persevering
+persistence persist persistent persistently
+personality personal personify
+personification personify
+persuasion persuade persuasive persuasively
+pessimism pessimistic
+philosophy philosophical philosophically philosophic
+picture pictorial
+pleasure please pleasant pleasantly pleasantness
+pluck plucky
+poetry poet poetic poetically poetical
+poignancy poignant poignantly
+poison poisonous
+politeness polite politely
+pomposity pompous pompously pomp
+popularity popular popularly
+portrayal portray portrait portraiture
+positivity positive positively positiveness positivism
+possession possess possessive possessively
+possibility possible possibly possibleness
+potency potential potentially potent
+power powerful powerfully empower empowerment
+powerlessness powerless
+practicality practice practical practically
+pragmatism pragmatic pragmatically
+predictability predictable predictably
+presentation present presence
+preservation preserve preservative
+presumption presume presumptuous presumptive
+pretense pretend pretentious
+pride proud proudly
+proclamation proclaim
+proof prove
+proposal propose proposition
+prosperity prosper prosperous
+protection protect protective protectively protectiveness
+provocation provoke provocative provocatively
+psychopathy psychopathic
+psychosis psychotic
+punishment punish punitive
+purpose purposeful purposely purposefully
+push pushy
+question questioning questioningly
+quirkiness quirky quirk
+quotation quote
+radiance radiant radiate
+rage enraged raging
+reaction react reactive
+realisation realise
+reality real realistic realistically
+realization realize
+reassurance reassure reassuring reassuringly
+rebellion rebel rebellious rebelliously
+rebuttal rebut
+recognition recognize
+recollection recollect
+reduction reduce reductive
+reference refer
+reflection reflect reflective reflectively
+refusal refuse
+refutation refute
+regret regretful regretfully regrettable
+reinforcement reinforce
+reiteration reiterate
+rejection reject rejected
+relentlessness relentless relentlessly
+reliability reliable reliably
+religion religious religiously religiosity
+reluctance reluctant reluctantly
+reminder remind
+remnant remain
+removal remove
+rendition render
+renewal renew
+renunciation renounce
+repellent repel repulsive
+repetition repeat repetitive repeatedly repeated repetitively
+replacement replace
+representation represent representative representatively
+repression repress repressed
+reputation repute
+resemblance resemble
+resentment resent resentful resentfully
+resignation resign resigned resignedly
+resilience resilient resiliency
+resistance resist resistant
+resolution resolve resolute resolutely resolved
+resonance resonate resonant
+respect respectful respectfully respectable respected
+respectability respectable
+responsibility responsible responsibly
+responsiveness response respond responsive respondent
+revelation reveal revealing revelatory
+reverence revere reverent
+reversal reverse reversible reversely
+rhetoric rhetorical rhetorically
+rhythm rhythmic rhythmically rhythmical
+ridicule ridiculous ridiculously ridiculousness
+rigidity rigid rigidly
+romance romantic romantically
+rudeness rude rudely
+rue rueful ruefully
+ruin ruined ruinous
+sadness sad sadly saddened
+salvation save saved
+sarcasm sarcastic sarcastically
+sass sassy
+satire satirical satirically satirize satirise
+satisfaction satisfy satisfactory satisfactorily
+scare scary scarily
+scenery scene scenic
+scepticism sceptical sceptic sceptically
+scorn scornful scornfully
+scrutiny scrutinize scrutinise
+security secure securely
+selfishness selfish selfishly
+sensitivity sense sensitive sensible sensation sensory sensational sensibility sensitively sensibly sensuous sensitiveness
+sentiment sentimental sentimentality
+sequence sequential sequentially
+severance sever
+severity severe severely
+sexism sexist
+shadow shadowy
+shake shaky
+shame shameful ashamed shamelessly shameless
+shock shocked shocking shockingly
+shrewdness shrewd shrewdly
+shyness shy shyly
+sign signal signify
+significance significant significantly signify
+silence silent silently silenced
+simile similar similarly
+simplicity simple simply simpleness
+sincerity sincerely sincere
+size big huge
+skepticism skeptical skeptic skeptically
+skill skillful skillfully skilled skilful skilfully
+slowness slow slowly
+snap snappy
+sneak sneaky sneakily
+solemnity solemn solemnly
+solicitation solicit
+sorrow sorrowful sorrowfully sorry
+speculation speculative speculate
+speech speak speaker
+speed speedy quick quickly quickness speedily
+spirituality spirit spiritual spiritually
+stability stable stabilize stabilise stably
+stagnation stagnant stagnate
+statement state
+stimulation stimulus stimulate stimulant
+stoicism stoic
+strangeness strange strangely
+strategy strategic strategically
+strength strong strongly strengthen strengthening
+stretch stretchy
+structure structural structurally
+study studious
+stupidity stupid stupidly
+style stylistic stylistically
+submission submit submissive submissively submissiveness
+substitution substitute
+subtlety subtle subtly
+subversion subversive subvert
+success succeed successful successfully
+suffering suffer
+suggestion suggest suggestive suggestively
+suitability suitable suitably
+summary summarize summarise summarily
+superiority superior superiorly
+support supportive
+suppression suppress suppressed suppressive
+surprise surprised surprising surprisingly
+survival survive surviving
+suspense suspenseful
+suspicion suspect suspicious suspiciously
+sustainability sustainable sustain sustenance sustainably
+symbolism symbol symbolic symbolically symbolize symbolise
+sympathy sympathetic sympathetically sympathize sympathise
+syntax syntactic
+tactics tactical tactically
+technique technical technically
+tedium tedious tediously
+tenacity tenacious tenaciously
+tenderness tender tenderly
+tension tense tensely
+terror terrify terrorise terrorize
+testimony testify testimonial
+theme thematic thematically
+theory theoretical theoretically theorize
+thirst thirsty
+thought think thoughtful thoughtfully
+threat threaten threatening threateningly
+timidity timid timidly
+tolerance tolerate tolerant toleration
+tone tonal
+torture torturous
+tradition traditional traditionally
+tragedy tragic tragically
+tranquility tranquil tranquillity
+transience transient
+trauma traumatic traumatize
+treachery treacherous
+treatment treat
+trickery trick tricky
+triumph triumphant triumphantly
+trivia trivial trivially
+trust trusting trustworthy distrust distrustful mistrust
+truth true truly truthful truthfully truthfulness
+uncertainty uncertain uncertainly
+uncontrolled uncontrollably
+understand understandable understandably
+uniformity uniform uniformly
+unpredictability unpredictable unpredictably
+unreliability unreliable
+urgency urgent urgently urge
+utopia utopian
+utterance utter
+vagueness vague vaguely
+validation validate
+value valuable
+vanity vain vainly
+variation vary variable variant variance variability variably
+venom venomous
+verification verify verifiable
+viciousness vice vicious viciously
+victory victorious
+vigilance vigilant vigilantly
+vigor vigorous vigorously
+violence violent violently
+virtue virtuous
+visibility visible visibly
+vitality vital vitally
+vividness vivid vividly
+volatility volatile
+vulnerability vulnerable
+warning warn
+weakness weak weakly weaken
+wealth wealthy
+weariness weary wearily
+whimsy whimsical
+wildness wild wildly
+wistfulness wistful wistfully
+wit witty wittily
+word wording wordy
+zeal zealous zealously
+hubris hubristic

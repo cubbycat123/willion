@@ -1,175 +1,178 @@
 # Rare words, by part of speech: neither the word nor its relatives turn up often, and no list for advanced learners has them.
 # If one of these would fit a sentence, it counts as Too Niche.
 
-past: abseiled absquatulated ambulated apparated army-crawled arrogated arrowed atomised backflipped backpedaled backpedalled bamfed barrel-rolled bee-lined
-past: belly-flopped bewailed blagged blathered body-slammed boinged boinked bonked boogied booped borked breakdanced brecciated browbeat bum-rushed burbled
-past: burglarised bushwhacked cadged cannonballed cannoned careened caromed catfished catwalked cavorted chillaxed chortled chowed clomped clonked combusted
-past: comminuted concertinaed confunded connived dawdled deadpanned debarked debouched declaimed defaecated dematerialised dematerialized deplaned derped
-past: disapparated dougied effaced embiggened equivocated expostulated faceplanted filched finagled flittered flomped flooed flounced flubbed flumped
-past: frontflipped fundraised fwipped gallivanted galumphed gamboled gambolled gazumped gesticulated gigged gimbled glad-handed glitched glowered gnashed
-past: griddied grinched guffawed gyrated gyred harrumphed hasted headbutted heisted highjacked hightailed hoovered horked hot-footed hyperextended
-past: hyperventilated ingurgitated inveigled jackknifed jazzercised jived jounced juddered juked jumpstarted karate-chopped kerplopped kerplunked krumped
-past: lazed lept lolloped magicked manoeuvered mansplained marauded masticated memed metabolised mogged monopolised mooched moonwalked moseyed nae-naed
-past: ninja-rolled ninjaed no-commented nobbled noclipped noped obliviated oofed outfought outfoxed outgrabe outmaneuvered outmanoeuvred overbalanced
-past: oxidised parkoured peaced perambulated peregrinated photobombed plonked plunked pooed poofed power-walked prevaricated pulsated pulverised purloined
-past: putrefied quaffed quavered rage-quit rappeled rappelled reemerged respawned respired retched roiled rollicked romanced sashayed scarfed scarpered
-past: schlepped schlorped schlumped schmoozed scooched scootched scrobbled shinnied sideswiped sidled simped simpered skedaddled skittered skoodled skrrted
-past: skulked skydived slackened slimed slinked smoldered smooshed smouldered snaffled snarfed sniggered snowplowed snuffled speed-walked speedrunned
-past: splatted splinched splooshed splooted splorched spluttered sproinged spurted squiggled squirreled squirrelled squizzled squooshed stiff-armed
-past: straggled strong-armed swashbuckled sweet-talked swooshed tapdanced tardised thieved thrummed thunked tippy-toed tittered toddled traipsed treaded
-past: tromped tutted uncoiled undulated unfastened unpeeled untwisted upheaved vacillated vamoosed vaporised vapourised vapourized vibed volatilised
-past: volatilized vroomed wangled weaselled wheedled whiffled whinged whinnied whizzpopped whomped whooshed whumped wimped winnowed wisped yolo'd yote
-past: yowled zhuzhed
-
-adj: Burtonesque Chaucerian Churchillian Dickensian Faustian Hitchcockian Lovecraftian Lynchian Pavlovian Poe-esque Promethean Rabelaisian Seussian
-adj: Seussical Stygian Tolkienesque Wagnerian abashed absentminded accordant accumulative acidified acidulous acquiescent addlepated adorkable adulatory
-adj: adventitious adventuresome aesthetical aethereal aetiological afeard afeared afflictive agoraphobic airheaded alchemic aleatory allusive amatory
-adj: ambrosial ammoniac ammoniacal anaesthetised anaesthetized analogical anarchical anarchistic anesthetised angelical animistic antagonised anteriour
-adj: anthropocentric anticlinal antidemocratic antinomian antipodal aperiodic aphoristic apophatic apotropaic appetising archetypical archiepiscopal
-adj: architectonic argillaceous arrant arrhythmic artless ascetical asphyxiating assaultive astronomic ataxic atrioventricular aureate autobiographic
-adj: avaricious avuncular babyish bacchanalian backstairs balletic baneful bargain-basement barky bastardly bathetic beamy beatific bedazzling befuddling
-adj: beggarly begrimed bejewelled belabored belaboured benefic benumbed biddable bifid biggish bilious biogeographical biographic birdcovered birdlike
-adj: blameworthy blank-faced blingy blithesome blood-soaked bloodsucking blotto blowy blueish blursed bobbling boffo bolshy boneheaded bootless boresome
-adj: bosomy boujee bouldery bounteous bowlegged brain-numbing brickle brillig brobdingnagian bronzy browbeaten buffoonish bullheaded bumptious byronic
-adj: cackly cacophonous cadaveric cadaverous caerulean cagy canonic cantabile careworn carious casuistic catasterous catlike causeless censorious
-adj: ceremonious chancy changeless characterless charmless chary cheerless cherty cherubic cheugy chimaerical chimerical chintzy chloric chocolaty choleric
-adj: chonky chordal chortling chthonic churchy citrusy clamorous clastic clayey clearcut clearheaded clifftop climatological climbable cliquey
-adj: cloud-covered cloudlike clownish clubby clumpy coastwise cobblestoned cock-and-bull cockamamie cockeyed cocksure coexistent cognisant coldhearted
-adj: colicky collusive colorable colourable coltish comfortless commingling commodious commonsensical companionable compendious complaisant condemnable
-adj: condemnatory confiscatory conflictive conflictual conjectural connotative consolatory constrictive constructional contestable cookie-cutter coolheaded
-adj: copyrightable coquettish cornball corpse-like corpsey corroborative corruptive costless countrified couth crawly cray crenulated crepuscular cretinous
-adj: crinkly croaky cromulent cronchy cross-eyed crumby crunk cumbrous curmudgeonly curvey cyclopean dacitic daemonic dandified darkish darkling darksome
-adj: dead-eyed deafened deathlike debateable debonaire debonnaire decipherable declamatory declivitous deconstructive decorous decrescendo defendable
-adj: defineable definitional delumptious delusive demagogic demoniac demoniacal demotivated demulcent deniable derisory derpy describable desireable
-adj: destructible detectible dextrous diachronic diacritical diametric diaphanous didactical diffusive digressive dilatory dinkey direful discomfited
-adj: discomfiting discomforted discomforting disconcerted discreditable discrepant disgusterous disharmonious dishy disjunct disjunctive dislikable
-adj: disorientating dispensible dispiriting disproportional disputable dissatisfying dissuasive distressful ditsy doctrinaire doddering doleful dolomitic
-adj: dolorous dolourous doltish doolally dopy dovish downhearted downland dozy draconic draggy draughty dreamless drear drivable druggy dumbfounding
-adj: dumfounded dwarfish dweeby dyspeptic dysphoric eagre earth-shattering earthshaking easeful eatable ecologic ectoplasmic edgeless eery effortful
-adj: effulgent egomaniacal egotistic elaborative electropositive elfish emancipatory embiggened empyreal endurable enervated enervating ennobling enthraled
-adj: epigrammatic equanimous erosional esthetical ethnographical etiolated etiological euphonic euphonious exclamatory excremental excretory execrable
-adj: exiguous exoskeletal exoteric expectable expendible explicable exploitive explorative expositional expressionistic externalised externalized
-adj: extralegal extrusive exulting eye-glazing factitious faddish fanged fantabulous fascistic fatalist fathomless feculent fecund feebleminded felicitous
-adj: ferny fervid fetishistic fibrotic flabbergasting flatulent flavorless flavorsome flavourful flavourless flavoursome fleshly flinty flouncy flukey
-adj: fluky fluttery flyspeck foetid fogbound footling foppish forbearing forceable formalistic foulsome frabjous frangible fretful friable frolicsome
-adj: frostbitten frowsy frumious fubar full-bodied fulminant fusty gag-inducing gamy gangrenous gastronomical gawky gelid gentlemanlike germy ghostlike
-adj: gigantesque gimcrack gingery gladsome glary glassy-eyed glistering globetrotting glooming gloppy gloriumptious glowering gluey gnomic goodish
-adj: gooselike gormless graceless grandfatherly grandiloquent grandmotherly grapey grapy graspable graveolent greeny grinchy gristly grotty growly
-adj: guffawing guileful guileless gunky gushy gut-busting gutty hackable hagiographic hagiographical hairlike hangdog hangry hardheaded hardtosee
-adj: hare-brained heartrending heartsick heathercovered heathery heavyset hellacious henpecked hepatotoxic hermeneutical hibernal hidebound hierarchal
-adj: hierarchic hieratic highfalutin highhanded hoity-toity homiletic homophonic horsy hortatory hotheaded hourlong hubristic humanlike hummable humourless
-adj: humungous hunchbacked hyenalike hypercritical hypnagogic hypnotising iatrogenic icebound ignorable illimitable illusionary imbecilic immoderate
-adj: immoveable impalpable impassible impecunious imperturbable impolitic imponderable improvable improvisatory inapposite inapt inarguable incantatory
-adj: incautious incipit incommunicable incontestable incontestible incriminatory inculpatory incurious incurved indecorous indelicate indexical
-adj: indiscernible indissoluble indubitable ineluctable ineradicable inessential inexistent inexpert inexpressible inexpressive inharmonic inharmonious
-adj: inheritable iniquitous initiatory injudicious insalubrious insanitary insensate insouciant instable insuperable insupportable intellectualised
-adj: intellectualized interdental interlinking interpretable intoxicant intractible inutile invertible ipsilateral irrecoverable irremediable irresolute
-adj: irresolvable irretrievable itty-bitty ivy-covered jangly jejune jiggered jocose jocund jowly juddering kabbalistic kafkaesque kicky kittenish klutzy
-adj: knavish knobbly labourious labyrinthian lacerating lachrymose lambent languorous larcenous largish lawyerly leonine levelheaded libellous libidinal
-adj: libidinous ligamentous lightless lilliputian limpid linkable listenable lorn louche loudmouthed loutish lubricious ludic lugubrious maggoty magnific
-adj: maladroit malefic malodorous mangey manipulable manky mannerless mannerly manxome masturbatory matronly mawkish mealy-mouthed meanspirited measureable
-adj: measureless meditational megalomaniacal memetic mentionable mephistophelean mephistophelian mephitic meretricious meridional metafictional metronomic
-adj: miasmal miasmatic miasmic microcosmic microscopical mildewy milquetoast mimsy minatory miniaturised mirthful mirthless miry misbegotten misconceived
-adj: misfortunate mist-covered mistimed modernistic modulatory moldering mollified monkish monomaniacal monophonic monstruous monthlong moonstruck moony
-adj: moralising moreish morphologic motiveless mousey mousy multicolour multiform multitudinous multiuse multivalent munificent murderful mushroomy
-adj: mustachioed mutualistic nanoscopic nearlyinvisible necromantic needlelike neocolonial nepotistic nerveless newsy noctilucent noiseless noisome
-adj: noncancerous nonconductive noncriminal nonexclusive nonfatal nonfunctioning noninfectious nonjudgmental nonmaterial nonmetallic nonplused
-adj: nonproductive nonrandom nonrenewable nonsexual nonsignificant nonthreatening nonuniform nonviable nostril-burning novelistic nubby nugatory numinous
-adj: oafish obdurate objet obsessional obsolescent obstreperous ocher oddish odoriferous odorous odouriferous odourless odourous oecological offhanded
-adj: offish oldish oleaginous olid one-word oneiric oniony onomatopoeic oozy opprobrious orgiastic originative orotund orphic osseous otiose ototoxic outre
-adj: over-engineered overabundant overambitious overanxious overawed overbuilt overcomplicated overdetermined overdriven overeager overenthusiastic
-adj: overindulgent overinflated overlarge overproduced oversexed overweening ovular oxidising oxymoronic pacy paedagogic palindromic pantheistic
-adj: paradisiacal parasitical parlous parodic paroxysmal particularised particularized passible passionless pathbreaking pathless paunchy pearlescent
-adj: pebbly peckish peevish penurious perceivable periphrastic pernickety persnickety perspicacious perturbing pestiferous pestilent pestilential pesty
-adj: petrifying phantasmagoric phantasmagorical phantasmal pharisaic philosophising philosophizing phizz-whizzing phlegmy pianistic pictographic piddling
-adj: piddly pietistic piffling piggish pigheaded piratical piteous pizzicato plaguey plaguy plainspoken plangent plasticky platitudinous plausiblesounding
-adj: pleasureable pleonastic plummy plushy plutocratic pocketable pockmarked poggers poker-faced poky polychromatic polymorphous poncy pongy potholed
-adj: prankish precedential precursory predicable prehistorical premonitory prepossessing preventible priggish primaeval privative problematical profitless
-adj: prolix propagandistic proscriptive prosy pseudoscientific puckish puissant pulchritudinous pulsatile pulseless purgative purgatorial purulent
-adj: pusillanimous putrefying putrescent quavering queenly querulous rackety raffish rakish rammish rancorous rancourous rarified rascally recessionary
-adj: recondite refulgent refutable reiterative remunerative reproachful retrogressive reuseable revengeful reverberant rhapsodic rheumy riant rigourous
-adj: risible ritualised rizzy rockbound romanticised ropey ropy rotsome rubberised rubbishy rumbly rumbustious runnable rutty sadomasochistic sagacious
-adj: saltcrusted salvific samey sanguinary sapid sarky satiny saturnine scabrous scaley scandalised scatological scatterbrained scattershot scatty
-adj: schmaltzy scraggy screechy scrumdiddlyumptious scuzzy sea-battered seallike seamy seemly self-indulgent self-righteous selfimportant semiconscious
-adj: semisolid semisweet semitransparent sempiternal sensationalistic sensorial sententious septate sepulchral seraphic seriocomic sesquipedalian
+adj: abashed absentminded accordant accumulative acidified acidulous acquiescent addlepated adorkable adulatory adventitious adventuresome aesthetical
+adj: aethereal aetiological afeard afeared afflictive agoraphobic airheaded alchemic aleatory allusive amatory ambrosial ammoniac ammoniacal
+adj: anaesthetised anaesthetized analogical anarchical anarchistic anesthetised angelical animistic antagonised anteriour anthropocentric anticlinal
+adj: antidemocratic antinomian antipodal aperiodic aphoristic apophatic apotropaic appetising archetypical archiepiscopal architectonic argillaceous
+adj: arrant arrhythmic artless ascetical asinine asphyxiating assaultive astronomic ataxic atrioventricular aureate autobiographic avaricious avuncular
+adj: bacchanalian backstairs balletic baneful bargain-basement barky bastardly bathetic beamy beatific bedazzling befuddling beggarly begrimed
+adj: bejewelled belabored belaboured benefic beneficent benumbed bereft biddable bifid biggish bilious biogeographical biographic birdcovered birdlike
+adj: blameworthy blank-faced blingy blithesome blood-soaked bloodsucking blotto blowy blueish blursed bobbling boffo bolshy boneheaded bootless
+adj: boresome bosomy boujee bouldery bounteous bowlegged brain-numbing brickle brillig brobdingnagian bronzy browbeaten buffoonish bullheaded bumptious
+adj: Burtonesque byronic cackly cacophonous cadaveric cadaverous caerulean cagy canonic cantabile captious careworn carious casuistic catasterous
+adj: catlike causeless censorious ceremonious chancy changeless characterless charmless chary Chaucerian cheerless cherty cherubic cheugy chimaerical
+adj: chimerical chintzy chloric chocolaty choleric chonky chordal chortling chthonic Churchillian churchy churlish citrusy clamorous clastic clayey
+adj: clearcut clearheaded clifftop climatological climbable cliquey cloud-covered cloudlike clownish clubby clumpy coastwise cobblestoned cock-and-bull
+adj: cockamamie cockeyed cocksure coexistent cognisant coldhearted colicky collusive colorable colourable coltish comfortless commingling commodious
+adj: commonsensical companionable compendious complaisant condemnable condemnatory confiscatory conflictive conflictual conjectural connotative
+adj: consolatory constrictive constructional contestable cookie-cutter coolheaded copyrightable coquettish cornball corpse-like corpsey corroborative
+adj: corruptive costless countrified couth crawly cray crenulated crepuscular cretinous crinkly croaky cromulent cronchy cross-eyed crumby crunk crusty
+adj: cumbrous curmudgeonly curvey cyclopean dacitic daemonic dandified darkish darkling darksome dead-eyed deafened deathlike debateable debonaire
+adj: debonnaire decipherable declamatory declivitous deconstructive decorous decrescendo defendable defineable definitional delirious delumptious
+adj: delusive demagogic demoniac demoniacal demotivated demulcent deniable derisive derisory derpy describable desireable destructible detectible
+adj: dextrous diachronic diacritical diametric diaphanous Dickensian didactical diffusive digressive dilatory dinkey direful discomfited discomfiting
+adj: discomforted discomforting disconcerted disconsolate discreditable discrepant disgusterous disharmonious dishy disingenuous disjunct disjunctive
+adj: dislikable disorientating dispensible dispiriting disproportional disputable disquieted dissatisfying dissuasive distressful ditsy doctrinaire
+adj: doddering doleful dolomitic dolorous dolourous doltish doolally dopy doughty dovish downhearted downland dozy draconic draggy draughty dreamless
+adj: drear drivable droll druggy dumbfounding dumfounded dwarfish dweeby dyspeptic dysphoric eagre earth-shattering earthshaking easeful eatable
+adj: ecologic ectoplasmic edgeless eery effortful effulgent egomaniacal egotistic elaborative electropositive eleemosynary elfish emancipatory
+adj: embiggened empyreal endurable enervated enervating ennobling enthraled epigrammatic equanimous equivocal erosional esthetical ethnographical
+adj: etiolated etiological euphonic euphonious exclamatory excremental excretory execrable exiguous exoskeletal exoteric expectable expendible
+adj: explicable exploitive explorative expositional expressionistic externalised externalized extralegal extrusive exulting eye-glazing factitious
+adj: faddish fanged fantabulous fascistic fatalist fathomless fatuous Faustian feculent fecund feebleminded felicitous ferny fervid fetishistic
+adj: fibrotic flabbergasting flatulent flavorless flavorsome flavourful flavourless flavoursome fleshly flinty flouncy flukey fluky fluttery flyspeck
+adj: foetid fogbound footling foppish forbearing forceable formalistic foulsome frabjous frangible fraught fretful friable frolicsome frostbitten
+adj: frowsy frumious fubar full-bodied fulminant fusty gag-inducing gamy gangrenous gastronomical gawky gelid gentlemanlike germy ghostlike gigantesque
+adj: gimcrack gingery gladsome glary glassy-eyed glistering globetrotting glooming gloppy gloriumptious glowering gluey gnomic goodish gooselike
+adj: gormless graceless grandfatherly grandiloquent grandmotherly grapey grapy graspable graveolent greeny grinchy gristly grotty growly guffawing
+adj: guileful guileless gunky gushy gut-busting gutty hackable hagiographic hagiographical hairlike hangdog hangry hardheaded hardtosee hare-brained
+adj: heartrending heartsick heathercovered heathery heavyset hellacious henpecked hepatotoxic hermeneutical hibernal hidebound hierarchal hierarchic
+adj: hieratic highfalutin highhanded Hitchcockian hoity-toity homiletic homophonic horsy hortatory hourlong hubristic humanlike hummable
+adj: humourless humungous hunchbacked hyenalike hypercritical hypnagogic hypnotising iatrogenic icebound ignorable illimitable illusionary imbecilic
+adj: immoderate immoveable impalpable impassible impecunious imperturbable impolitic imponderable improvable improvisatory inapposite inapt inarguable
+adj: incantatory incautious incipit incisive incommunicable incontestable incontestible incriminatory inculpatory incurious incurved indecorous
+adj: indefatigable indelicate indexical indiscernible indissoluble indubitable ineluctable ineradicable inessential inexistent inexpert inexpressible
+adj: inexpressive inharmonic inharmonious inheritable iniquitous initiatory injudicious insalubrious insanitary insensate insipid insouciant instable
+adj: insuperable insupportable intellectualised intellectualized interdental interlinking interpretable intoxicant intractible inutile invertible
+adj: ipsilateral irrecoverable irremediable irresolute irresolvable irretrievable itty-bitty ivy-covered jangly jejune jiggered jocose jocund jowly
+adj: juddering kabbalistic kafkaesque kicky kittenish klutzy knavish knobbly labourious labyrinthian lacerating lachrymose lambent lamentable
+adj: languorous larcenous largish lawyerly leonine levelheaded libellous libidinal libidinous ligamentous lightless lilliputian limpid linkable
+adj: lionhearted listenable lorn louche loudmouthed loutish Lovecraftian lovelorn lubricious ludic lugubrious Lynchian maggoty magnific maladroit
+adj: malefic malodorous mangey manipulable manky mannerless mannerly manxome masturbatory matronly mawkish mealy-mouthed meanspirited measureable
+adj: measureless meditational megalomaniacal memetic mentionable mephistophelean mephistophelian mephitic meretricious meridional metafictional
+adj: metronomic miasmal miasmatic miasmic microcosmic microscopical mildewy milquetoast mimsy minatory miniaturised mirthful mirthless miry misbegotten
+adj: misconceived misfortunate mist-covered mistimed modernistic modulatory moldering mollified monkish monomaniacal monophonic monstruous monthlong
+adj: moonstruck moony moralising moreish moribund morphologic motiveless mousey mousy multicolour multiform multitudinous multiuse multivalent
+adj: munificent murderful mushroomy mustachioed mutualistic nanoscopic nearlyinvisible necromantic needlelike neocolonial nepotistic nerveless
+adj: neurasthenic newsy noctilucent noiseless noisome noncancerous nonconductive noncriminal nonexclusive nonfatal nonfunctioning noninfectious
+adj: nonjudgmental nonmaterial nonmetallic nonplused nonproductive nonrandom nonrenewable nonsexual nonsignificant nonthreatening nonuniform nonviable
+adj: nostril-burning novelistic nubby nugatory numinous oafish obdurate objet obsessional obsolescent obstreperous ocher oddish odoriferous odorous
+adj: odouriferous odourless odourous oecological offhanded offish oldish oleaginous olid one-word oneiric oniony onomatopoeic oozy opprobrious
+adj: orgiastic originative orotund orphic osseous otiose ototoxic outre over-engineered overabundant overambitious overanxious overawed overbuilt
+adj: overcomplicated overdetermined overdriven overeager overenthusiastic overindulgent overinflated overlarge overproduced oversexed overweening
+adj: ovular oxidising oxymoronic pacy paedagogic palindromic pantheistic paradisiacal parasitical parlous parodic paroxysmal particularised
+adj: particularized passible passionless pathbreaking pathless paunchy Pavlovian pearlescent pebbly peckish peevish penurious perceivable periphrastic
+adj: pernickety persnickety perspicacious pertinacious perturbed perturbing pestiferous pestilent pestilential pesty petrifying petulant phantasmagoric
+adj: phantasmagorical phantasmal pharisaic philanthropic philosophising philosophizing phizz-whizzing phlegmy pianistic pictographic piddling piddly
+adj: pietistic piffling piggish pigheaded piratical piteous pithy pizzicato plaguey plaguy plainspoken plangent plasticky platitudinous
+adj: plausiblesounding pleasureable pleonastic plummy plushy plutocratic pocketable pockmarked Poe-esque poggers poker-faced poky polychromatic
+adj: polymorphous poncy pongy potholed prankish precedential precursory predicable prehistorical premonitory prepossessing preventible priggish
+adj: primaeval privative problematical profitless prolix Promethean propagandistic proscriptive prosy pseudoscientific public-spirited puckish puissant
+adj: pulchritudinous pulsatile pulseless purgative purgatorial purulent pusillanimous putrefying putrescent quavering queenly querulous quixotic
+adj: Rabelaisian rackety raffish rakish rammish rancorous rancourous rarified rascally recessionary recondite refulgent refutable reiterative
+adj: remunerative reproachful retrogressive reuseable revengeful reverberant rhapsodic rheumy riant rigourous risible ritualised rizzy rockbound
+adj: romanticised ropey ropy rotsome rubberised rubbishy rumbly rumbustious runnable rutty sadomasochistic sagacious saltcrusted salvific samey
+adj: sanguinary sapid sarky satiny saturnine scabrous scaley scandalised scatological scatterbrained scattershot scatty schmaltzy scraggy screechy
+adj: scrumdiddlyumptious scuzzy sea-battered seallike seamy seemly self-indulgent self-righteous semiconscious semisolid semisweet
+adj: semitransparent sempiternal sensationalistic sensorial sententious septate sepulchral seraphic seriocomic sesquipedalian Seussian Seussical
 adj: shamanistic shamefaced sharable shellshocked shiftless shirty shivery shopworn shoreward shortish show-offy showstopping shrewish shrimpy sibilant
-adj: side-splitting sidelong sightly siliceous simpatico simpering simpleminded singable singsong sisyphean skunky slack-jawed slangy slapdash slatey slaty
-adj: sleety slimed slipshod slithery slithy slobbery slothful slowish sludgy slumberous slummy smeary smirky smoggy smoochy smudgy snail-paced snakelike
-adj: snaky snarly sneezy sniffy snooze-worthy snoozy snorty snowbound snuffly softhearted soldierly solipsistic somniferous somnolent sophistic sophistical
-adj: sorcerous southmost sozzled spacy spangly sphinxlike spidery spine-chilling spine-tingling spinose spiritless spiritualistic splendiferous splendorous
-adj: splenetic spraysoaked squally squarish squashy squawky squelchy squidgy squiffy stagey stagy stalky stanky starlit statesmanlike stenchy stentorian
-adj: stereotypic stertorous stigmatic stoical stolid stonking stony-faced storm-battered storm-lashed straggly straitlaced stroboscopic stroppy stuck-up
-adj: stupefying subapical subcultural sublethal submicroscopic subminiature subterminal suggestible sulfurous sulphurous sunshiny superabundant
-adj: superannuated supercilious supererogatory supernal superrich supersecret supplicant supportable surmountable sussy swaggy sweetish swingeing swishy
-adj: swole sybaritic syllogistic symbolical syncretic syntactical tallish tarty tautological taxonomical telegenic televisual tendentious tendinous
-adj: tenebrous tenible tentacled tentacular therapeutical thicc thickheaded thinkable thoroughgoing threadlike thrombotic thundery tickly timeworn timorous
-adj: tinkly tinpot tintinnabulating titchy titillated toilsome tomboyish toneless toothsome torpid totalizing touchable toxicant tragical tragicomic
-adj: tranceinducing trancelike tranquilising tranquilizing transmittable transmittible traumatising traversable treacly tremulous tricksy triumphalist
-adj: troublous truculent truthy tulgey tumbledown tumescent tumid tumorous tuneless turnt twangy twilit twinkly two-word uffish unaccessible unadventurous
-adj: unadvertised unaffectionate unaggressive unambitious unamused unanimated unappetising unappetizing unappreciative unarguable unarticulated unattested
-adj: unattributed unauthentic unauthenticated unavailing unavowed unbefitting unbiassed unblushing unbowed uncaused unceremonious unchallengeable
-adj: uncharismatic unchivalrous unchristian unclad unclassifiable unclimbable uncolored uncoloured uncommercial uncommunicative uncomplaining
-adj: uncomplimentary uncomprehending unconditioned unconfined unconformable uncongenial unconsidered unconstructive uncontainable uncorroborated
-adj: uncorrupted uncreative uncrowded unctuous uncustomary undecipherable undefinable undependable underutilised undesireable undetectible undimmed
-adj: undiplomatic undismayed undisputable undistorted undoable undomesticated undramatic undrinkable undutiful unedifying unembarrassed unembellished
-adj: unendurable unenforced unengaging unenjoyable unenlightening unessential unexcited unexploited unfalsifiable unfaltering unfeigned unfeminine
-adj: unflagging unflustered unfocussed unforgotten unformed unfrequented unfruitful unfulfilling unfussy ungenerous ungentlemanly unglamorous unglamourous
-adj: ungoverned ungraceful ungracious ungrammatical ungrounded unhallowed unhampered unhealthful unheroic unhistorical unhuman unimagined unimplemented
-adj: unimposing uninflected uninfluenced uninformative uninventive uninviting uninvolving univocal unkept unlabelled unladylike unlighted unlinked
-adj: unlivable unliveable unlovely unloving unmaintained unmannerly unmapped unmastered unmatchable unmeaning unmeasurable unmeasured unmelted unmemorable
-adj: unmentionable unmerciful unmerited unmistakeable unmodulated unmonitored unmovable unnameable unnavigable unnoted unobjectionable unobservable
-adj: unobservant unobvious unostentatious unparliamentary unpassable unpeopled unperceived unpersuasive unpleasing unpolluted unpractical unpredicted
-adj: unprepossessing unpretty unpreventable unprintable unpronounceable unprovable unproved unpublicised unpublicized unquantifiable unquantified unreached
-adj: unrealised unreasoned unreceptive unreciprocated unreconciled unreconstructed unredeemable unredeemed unreflective unrehearsed unrelieved unremarked
-adj: unrepairable unrepaired unrepeatable unrequested unresolvable unrevealed unrewarding unscalable unseasonable unseasonal unseeable unseeing
-adj: unselfconscious unserious unsexy unshackled unshaken unshared unskillful unsmiling unsocial unsorted unsought unsporting unstimulating unstinting
-adj: unstirred unstudied unstylish unsubstantial unsubtle unsupportable unsuppressed unsurmountable unsurpassable unsurprised unswayed unsystematic
-adj: untarnished untestable unthreatening untraditional untrammeled untrammelled untranslatable untrodden untrusting untutored untypical unuseable
-adj: unutterable unvaried unvarying unventilated unvisited unwarrantable unwearable unwonted unworried usurious vainglorious valvular vampiric vampy
-adj: vaporous vapourous vasty venturesome veracious verdurous veridical verminous vertiginous vertigo-inducing vibey vigourous vinegary violative
-adj: vituperative voguish voluble vomit-inducing vomitous vorpal wackadoo wackadoodle waggish wakeful warmhearted warmish waspish wave-battered wavelike
-adj: weaselly weatherworn weensy well-rehearsed whelming whiffy whippy whispery whizzpopping whorish willowy windbattered windblown windless winey winy
-adj: wisecracking wishywashy witchlike woebegone wolfish womanish womanising wondercrump wonderous workaday wormlike wormy wriggly wrongheaded wuthering
-adj: yappy yassified yawn-inducing yawn-worthy yeasty youngish zestful zingy zombielike zombified zoomorphic
+adj: side-splitting sidelong sightly siliceous simpatico simpering simpleminded singable singsong sisyphean skunky slack-jawed slangy slapdash slatey
+adj: slaty sleety slimed slipshod slithery slithy slobbery slothful slowish sludgy slumberous slummy smeary smirky smoggy smoochy smudgy snail-paced
+adj: snakelike snaky snappish snarly sneezy sniffy snooze-worthy snoozy snorty snowbound snuffly soldierly solicitous solipsistic
+adj: somniferous somnolent sophistic sophistical sorcerous southmost sozzled spacy spangly sphinxlike spidery spine-chilling spine-tingling spinose
+adj: spiritless spiritualistic splendiferous splendorous splenetic spraysoaked spurned squally squarish squashy squawky squelchy squidgy squiffy stagey
+adj: stagy stalky stanky starlit statesmanlike stenchy stentorian stereotypic stertorous stigmatic stoical stolid stonking stony-faced storm-battered
+adj: storm-lashed stout-hearted stouthearted straggly straitlaced stroboscopic stroppy stupefying Stygian subapical subcultural sublethal
+adj: submerged submicroscopic subminiature subterminal subterranean suggestible sulfurous sulphurous sunshiny superabundant superannuated supercilious
+adj: supererogatory supernal superrich supersecret supplicant supportable surly surmountable sussy swaggy sweetish swingeing swishy swole sybaritic
+adj: syllogistic symbolical syncretic syntactical tacit tallish tarty tautological taxonomical telegenic televisual tendentious tendinous tenebrous
+adj: tenible tentacled tentacular testy therapeutical thicc thickheaded thinkable thoroughgoing threadlike thrombotic thundery tickly timeworn timorous
+adj: tinkly tinpot tintinnabulating titchy titillated toilsome Tolkienesque tomboyish toneless toothsome torpid totalizing touchable toxicant tragical
+adj: tragicomic tranceinducing trancelike tranquilising tranquilizing transmittable transmittible traumatising traversable treacly tremulous trenchant
+adj: tricksy triumphalist troublous truculent truthy tulgey tumbledown tumescent tumid tumorous tuneless turnt twangy twilit twinkly two-word uffish
+adj: unaccessible unadventurous unadvertised unaffectionate unaggressive unambitious unamused unanimated unappetising unappetizing unappreciative
+adj: unarguable unarticulated unattested unattributed unauthentic unauthenticated unavailing unavowed unbefitting unbiassed unblushing unbowed uncaused
+adj: unceremonious unchallengeable uncharismatic unchivalrous unchristian uncivil unclad unclassifiable unclimbable uncolored uncoloured uncommercial
+adj: uncommunicative uncomplaining uncomplimentary uncomprehending unconditioned unconfined unconformable uncongenial unconquerable unconsidered
+adj: unconstructive uncontainable uncorroborated uncorrupted uncreative uncrowded unctuous uncustomary undecipherable undefinable undependable
+adj: underutilised undesireable undetectible undimmed undiplomatic undiscussed undismayed undisputable undistorted undoable undomesticated undramatic
+adj: undrinkable undutiful unedifying unembarrassed unembellished unendurable unenforced unengaging unenjoyable unenlightening unessential unexcited
+adj: unexploited unfalsifiable unfaltering unfeasible unfeigned unfeminine unflagging unflustered unfocussed unforgotten unformed unfrequented
+adj: unfruitful unfulfillable unfulfilling unfussy ungenerous ungentlemanly unglamorous unglamourous ungoverned ungraceful ungracious ungrammatical
+adj: ungrounded unhallowed unhampered unhealthful unheroic unhistorical unhuman unhurried unimagined unimplemented unimposing uninflected uninfluenced
+adj: uninformative uninventive uninviting uninvolving univocal unkept unlabelled unladylike unlighted unlinked unlivable unliveable unlovely unloving
+adj: unmaintained unmannerly unmapped unmastered unmatchable unmeaning unmeasurable unmeasured unmelted unmemorable unmentionable unmerciful unmerited
+adj: unmistakeable unmodulated unmonitored unmovable unnameable unnavigable unnoted unobjectionable unobservable unobservant unobvious unostentatious
+adj: unparliamentary unpassable unpeopled unperceived unpersuasive unpleasing unpolluted unpractical unpredicted unprepossessing unpretty unpreventable
+adj: unprintable unpronounceable unprovable unproved unpublicised unpublicized unquantifiable unquantified unreached unrealisable unrealised
+adj: unrealizable unreasoned unreceptive unreciprocated unreconciled unreconstructed unredeemable unredeemed unreflective unrehearsed unrelieved
+adj: unremarked unrepairable unrepaired unrepeatable unrequested unresolvable unrevealed unrewarding unscalable unseasonable unseasonal unseeable
+adj: unseeing unselfconscious unserious unsexy unshackled unshaken unshared unskillful unsmiling unsocial unsorted unsought unsporting unstimulating
+adj: unstinting unstirred unstudied unstylish unsubstantial unsubtle unsupportable unsuppressed unsurmountable unsurpassable unsurprised unswayed
+adj: unsystematic untamed untarnished untenable untestable unthreatening untraditional untrammeled untrammelled untranslatable untrodden untrusting
+adj: untutored untypical unuseable unutterable unuttered unvaried unvarying unventilated unvisited unwarrantable unwearable unwonted unworried usurious
+adj: vacillating vacuous vainglorious valorous valvular vampiric vampy vaporous vapourous vasty venturesome veracious verdurous veridical verminous
+adj: vertiginous vertigo-inducing vexed vibey vigourous vinegary violative vituperative voguish voluble vomit-inducing vomitous vorpal wackadoo
+adj: wackadoodle waggish Wagnerian wakeful warmish waspish wave-battered wavelike weaselly weatherworn weensy well-rehearsed whelming
+adj: whiffy whippy whispery whizzpopping whorish willowy windbattered windblown windless winey winy wisecracking wishywashy witchlike woebegone wolfish
+adj: womanish womanising wondercrump wonderous workaday wormlike wormy wriggly wrongheaded wuthering yappy yassified yawn-inducing yawn-worthy yeasty
+adj: youngish zestful zingy zombielike zombified zoomorphic
 
-adv: arrhythmically artlessly balletically cagily coquettishly cromulently deadass deucedly dolefully drolly dully felicitously forceably frabjously
-adv: fretfully frumiously ghostily ghostlike gracelessly grinchily hangrily hella hugger-mugger immoderately imperturbably improvidently incautiously
-adv: indelicately inexpertly lachrymosely languorously lickety-split lugubriously mirthlessly noiselessly obdurately offhandedly paroxysmally peevishly
-adv: perforce piteously posthaste prolixly punctiliously purposively pusillanimously querulously rakishly reproachfully rizzily sedulously sententiously
-adv: shamefacedly shrilly slapdash snappishly splenetically stolidly straightway stupefyingly sub-rosa sussily thievishly traceless tracelessly tremulously
-adv: truculently tunelessly uffishly unadvisedly uncomplainingly unctuously ungracefully ungraciously unhesitatingly unmercifully unmistakeably
-adv: unstintingly unutterably volubly wittingly zoomily
+adv: accusatorily acerbically adroitly allegorically archly arrhythmically artlessly assiduously autocratically avariciously balletically bombastically
+adv: cagily caustically contritely coquettishly covetously crestfallenly cromulently deadass derisively deucedly devoutly dictatorially disconsolately
+adv: dispiritedly dolefully domineeringly drolly dully facetiously fatalistically felicitously fervidly forceably forthrightly frabjously fretfully
+adv: frostily frumiously furtively ghostily ghostlike ghoulishly gracelessly grandiloquently grievously grinchily hangrily hella huffily hugger-mugger
+adv: immoderately imperturbably impishly imploringly improvidently incautiously indelicately inexpertly lachrymosely languidly languorously
+adv: lethargically lickety-split loftily lugubriously mirthlessly mistrustfully morosely nihilistically noiselessly obdurately offhandedly paroxysmally
+adv: parsimoniously peevishly peremptorily perforce petulantly piteously plaintively posthaste prolixly punctiliously purposively pusillanimously
+adv: querulously rabidly rakishly reproachfully rizzily scathingly sedulously self-pityingly sententiously shamefacedly shrilly slapdash snappishly
+adv: splenetically stolidly straightway stupefyingly sub-rosa superciliously sussily testily thievishly traceless tracelessly tremulously truculently
+adv: tunelessly uffishly unadvisedly uncomplainingly unctuously underhandedly ungracefully ungraciously unhesitatingly unmercifully unmistakeably
+adv: unstintingly unutterably vaingloriously volubly wittingly wrathfully zoomily
 
-noun: abasement abjection absurdism abysses acedia adventurism affability affright aggravations agita amiability amorality anomie antagonisms
-noun: approachability aridity articulacy artificiality artlessness ascendency ataraxia audibility backbiting backlashes bafflement balagan balderdash
-noun: barbarianism bathos befuddlement belittlement bellicosity bellyaching bemusement beneficence benignity bonhomie botheration braggadocio brickbat
-noun: brilliancy brutalisation brutalization bunkum bureaucratisation bureaucratization burgoo calumny cannibalisation cannibalization captivation careerism
-noun: carnality castigation catcall catcalls caterwaul caterwauling celerity cesspit cesspools choler chortling circumspection clangor clangour codswallop
-noun: cogency cognisance coldheartedness collegiality commiseration commotions communality comprehensibility comradery concision concupiscence conformism
-noun: congealing congee contaminations contestation contretemps controllability contumely conventionality conviviality cordiality counterargument covfefe
-noun: crapshow creditability criminalisation cringefest cromulence crudity cupidity debility decrepitude dehumanisation delectation demagogy demonisation
-noun: demoralisation demoralization depravation despondence destabilisation destructions detestation devilment deviltry diffidence dilapidation
-noun: disapprobation disasterpiece disastrophe discombobulation discomfiture discontentment discordance discourtesy disfavour disgruntlement disorganisation
-noun: dispassion disquietude dissensions dissention dissidence dissimulation disunion divisibility docility dolour donnybrook dramaturgy dreck drivability
-noun: drollery dumpsite dumpster-fire dustup ebullience ecocide eeriness effeminacy effrontery egomania emotionalism enjoyments equipoise eschaton
-noun: exactitude excitements execration exigency exogamy expandability expedience expertize expressivity externalising externalizing exultation fervency
-noun: fightings fistfights flamboyance flippancy flummery folderol foolery foreseeability frabjousness frights frigidity frumiousness gangsterism
-noun: generalship geniality gentility ghettoisation ghettoization gimmickry gloop glop gobbledegook gobbledygook gobblefunk grinchiness grousing grumblings
-noun: guck guffaw guffawing guffaws guilelessness gunge hangriness harassments hardihood harlequinade hauteur heathenism hesitance hokum homoeroticism hooey
-noun: horripilation hushing ick illogic imbecility imbroglio immodesty impassivity impenetrability imperturbability impetuosity impiety implacability
-noun: imprecision imprudence inanity incomprehensibility incomprehension inconsideration inconstancy incorruptibility independency indestructibility
-noun: indeterminacy inebriation infrequency inquietude inscrutability insensibility insouciance institutionalisation insularity insurgence intellectuality
-noun: intemperance intractability intrepidity invectives invigoration irascibility irreligion jabberwocky jank jocularity jollification jollity joviality
-noun: jubilance kasha kinkiness lability languor lechery lenience liberality likeability lols lubricity malarky malediction maleficence malignity
-noun: memorability merchantability merrymaking militarisation minestrone mischance misgiving misguidance mudbath mudfest mulligatawny mutterings
-noun: mystification negativism nurturance nuthouse nyctophobia obloquy obscurantism odium oobleck ordure outcries overspill pablum palatability pandaemonium
-noun: paraesthesia paresthesia parochialism paroxysms peevishness perfidy perspicacity perspicuity pertinacity pertinence perturbance phantasmagoria
-noun: philistinism phlegmatism piffle piquancy placidity plenitude pliability poignance politesse politicisation pomposity poppycock potage pother pottage
-noun: precocity prevarication proactivity professionalisation professionalization promptitude protestation prudery pugilism pugnacity pungency pusillanimity
-noun: putrefaction quag quiescence quietism quietude quietus ragout raillery rapacity rapine rascality razzing razzmatazz reasonability reformations
-noun: regality reprobation repugnance requital ressentiment retaliations retrenchments riffraff rizz rowdyism rusticity sagacity sanctimony sang-froid
-noun: scrapheap self-possession servility shrilling skulduggery skullduggery slops snigger solicitude somnolence stagnancy stigmatisation stodge stolidity
-noun: stridency stupefaction suavity sublimity succulence superfluity surprisal surreality swampland sweepings sycophancy titillation tittering topicality
-noun: topsy-turvydom tragicomedy train-wreck triumphalism trivialisation trivialization truculence truthiness turbulences ululation uncleanliness unconcern
-noun: unflappability unoriginality unreason upbraiding urbanity vacillation vacuity valiance venality verbosity vexation vituperation vocalising
-noun: vociferation volubility vulgarities warofwords whimsey whizzpopping witticism zealotry zoomies
+noun: abasement abjection absurdism abysses acedia acrimony adventurism affability affluence affright aggravations agita ambiguousness amiability
+noun: amorality anaphora anomie antagonisms antithesis approachability aridity articulacy artificiality artlessness ascendency ataraxia audibility
+noun: backbiting backlashes bafflement balagan balderdash balm barbarianism bathos bearer befuddlement belittlement bellicosity bellyaching bemusement
+noun: beneficence benignity bloodline bonhomie botheration braggadocio bravado brickbat brilliancy brutalisation brutalization bunkum bureaucratisation
+noun: bureaucratization burgoo calumny cannibalisation cannibalization captivation careerism carnality castigation catcall catcalls caterwaul
+noun: caterwauling celerity cesspit cesspools choler chortling circumspection clangor clangour codswallop cogency cognisance
+noun: collegiality comeuppance commiseration commotions communality comprehensibility comradery conceit concision concupiscence conformism congealing
+noun: congee contaminations contestation contretemps controllability contumely conventionality conviviality cordiality counterargument covetousness
+noun: covfefe crapshow creditability criminalisation cringefest cromulence crudity crystallization cupidity debility decrepitude dehumanisation
+noun: delectation demagogy demonisation demoralisation demoralization depravation despondence destabilisation destructions detestation devilment
+noun: deviltry dichotomy diffidence dilapidation disapprobation disasterpiece disastrophe discombobulation discomfiture discontentment discordance
+noun: discourtesy disfavour disgruntlement disorganisation dispassion disquietude dissensions dissention dissidence dissimulation distillation disunion
+noun: divisibility docility dolour donnybrook double-entendre dramaturgy dreck drivability drollery dumpsite dumpster-fire dustup ebullience ecocide
+noun: eeriness effeminacy effrontery egoism egomania emotionalism enjoyments ennui ephemerality equipoise equivocation eschaton exactitude excitements
+noun: execration exigency exogamy expandability expedience expediency expertize expressivity externalising externalizing exultation fervency fightings
+noun: fistfights flamboyance flippancy flummery folderol foolery foreseeability forthrightness frabjousness frights frigidity frumiousness gangsterism
+noun: generalship geniality gentility ghettoisation ghettoization gimmickry gloop glop gobbledegook gobbledygook gobblefunk grinchiness grousing
+noun: grumblings guardedness guck guffaw guffawing guffaws guilelessness gunge hangriness harassments hardihood harlequinade hauteur heathenism
+noun: hesitance hokum homoeroticism hooey horripilation hushing ick illogic imbecility imbroglio immodesty impassivity impenetrability impermanence
+noun: imperturbability impetuosity impiety implacability imprecision imprudence inanity incarnation incomprehensibility incomprehension
+noun: inconclusiveness inconsideration inconstancy incorruptibility independency indestructibility indeterminacy inebriation inexorability infrequency
+noun: inquietude inscrutability insensibility insouciance institutionalisation insularity insurgence intellectuality intemperance intractability
+noun: intrepidity invectives invigoration irascibility irreligion jabberwocky jank jocularity jollification jollity joviality jubilance kasha kinkiness
+noun: lability languor lechery lenience lethargy liberality likeability lineage lols lubricity malaise malarky malediction maleficence malevolence
+noun: malignity memorability merchantability merrymaking mettle militarisation minestrone mischance misgiving misguidance mobility moxie mudbath
+noun: mudfest mulligatawny multiplicity mutterings mystification negativism nurturance nuthouse nyctophobia obloquy obscurantism odium oobleck
+noun: opportunism ordure outcries overspill pablum palatability pandaemonium paraesthesia paresthesia parochialism paroxysms parsimony pedigree
+noun: peevishness perfidy perplexity perspicacity perspicuity pertinacity pertinence perturbance perturbation phantasmagoria philistinism phlegmatism
+noun: piffle piquancy placidity plenitude pliability poignance polarity politesse politicisation polysemy pomposity poppycock potage pother pottage
+noun: precocity prevarication proactivity professionalisation professionalization promptitude propriety protestation proxy prudery pugilism pugnacity
+noun: pungency pusillanimity putrefaction quag quiescence quietism quietude quietus ragout raillery rapacity rapine rascality razzing razzmatazz
+noun: reasonability reformations regality reprobation repugnance requital respite ressentiment retaliations retrenchments riffraff rizz rowdyism
+noun: rusticity sagacity sanctimony sang-froid scrapheap self-possession servility shrilling signifier skulduggery skullduggery slops snigger
+noun: solicitude somnolence staccato stagnancy stigmatisation stodge stolidity stridency stupefaction suavity sublimity subservience succor succulence
+noun: superfluity surliness surprisal surreality surrogate swampland sweepings sycophancy symbolisation symbolization synonym tenor tightfistedness
+noun: timbre titillation tittering topicality topsy-turvydom tragicomedy train-wreck triumphalism trivialisation trivialization trope truculence
+noun: truthiness turbulences ululation uncleanliness unconcern unflappability unoriginality unreason unstoppability upbraiding urbanity vacillation
+noun: vacuity valiance vehemence venality verbiage verbosity vexation vituperation vocalising vociferation volubility vulgarities warofwords wheeze
+noun: wherewithal whimsey whizzpopping witticism zealotry zoomies
+
+
+verb: abate abjure abrade admonish adumbrate allege anthropomorphize attenuate aver avow berate bespeak betoken castigate censure confute connote
+verb: construe controvert corroborate debilitate decry delineate enervate engender evidence evince excoriate explicate expound foment gainsay galvanize
+verb: husband hypothesize imperil impugn intimate mitigate nullify opine pillory postulate prefigure presage profess protract reprove repudiate skewer
+verb: substantiate succor surmise typify vilify vitiate

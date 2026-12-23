@@ -7,30 +7,31 @@
   const WS = (window.WS = window.WS || {});
 
   /* The categories, lowest first. Too Niche and Doesn't Fit are one level with two names, just below Basic.
-     The notes explain them in How to play, for the sentence "The violin played a ______ tune in the rain." */
+     The notes explain them in How to play, for the sentence "The poem's ______ tone suits its story of lost love." */
   WS.TIERS = [
-    { n: 1, id: "unfit", name: "Doesn’t Fit", points: 60, emoji: "🧩", note: "“Hungry” has the wrong meaning. Tunes don’t eat." },
+    { n: 1, id: "unfit", name: "Doesn’t Fit", points: 60, emoji: "🧩", note: "“Hungry” has the wrong meaning. Poems don’t eat." },
     { n: 2, id: "niche", name: "Too Niche", points: 60, emoji: "❓", note: "“Lugubrious” fits, but very few people use it." },
     { n: 3, id: "basic", name: "Basic", points: 70, emoji: "💬", note: "“Sad” is a simple word. It works, but you can do better." },
     { n: 4, id: "strong", name: "Strong", points: 85, emoji: "💡", note: "“Gloomy” is a good, clear word. It’s almost perfect." },
     { n: 5, id: "perfect", name: "Perfect", points: 100, emoji: "🎯", note: "“Melancholy” is a strong word, and it fits exactly." }
   ];
   const [UNFIT, NICHE, BASIC, STRONG, PERFECT] = [1, 2, 3, 4, 5];
-  /* What a whole game says about a player's English, by average points per round */
+  /* What a whole game or a whole essay says about the writer, by average points */
   WS.RANKS = [
-    { n: 1, name: "New Learner", from: 0 },
-    { n: 2, name: "Fast Learner", from: 50 },
-    { n: 3, name: "Clear Speaker", from: 70 },
-    { n: 4, name: "Fluent Speaker", from: 82 },
+    { n: 1, name: "New Writer", from: 0 },
+    { n: 2, name: "Growing Writer", from: 63 },
+    { n: 3, name: "Clear Writer", from: 70 },
+    { n: 4, name: "Strong Writer", from: 82 },
     { n: 5, name: "True Wordsmith", from: 94 }
   ];
   WS.rankOf = (average) => WS.RANKS.filter((r) => average >= r.from).pop();
 
   WS.POS = {
-    past: { label: "Past-tense verb", a: "a past-tense verb", help: "says what happened" },
+    verb: { label: "Present-tense verb", a: "a present-tense verb", help: "ends in -s" },
+    base: { label: "Verb", a: "a verb", help: "goes after “to”" },
     adj: { label: "Adjective", a: "an adjective", help: "describes something" },
-    adv: { label: "Adverb", a: "an adverb", help: "says how it happened" },
-    noun: { label: "Noun", a: "a noun", help: "a thing or a feeling" }
+    adv: { label: "Adverb", a: "an adverb", help: "says how" },
+    noun: { label: "Noun", a: "a noun", help: "a thing or an idea" }
   };
 
   // Same bit order as tools/build_lexicon.py
@@ -70,15 +71,18 @@
     if (senseCache[s.id]) return senseCache[s.id];
     const raw = (window.WS_FITS || {})[s.id] || {}, list = (t) => (t ? t.split(" ") : []);
     // fit: category number by word. why: what is wrong with it. better: a stronger word that means nearly the same. dress: words with a hyphen
-    const f = { known: !!raw.perfect, fit: new Map(), why: new Map(), better: new Map(), dress: new Map(), has: (k) => f.fit.has(k) };
+    // refused: words that can't go in this blank, and the reason. lines: what the judge says about certain words
+    const f = { known: !!raw.perfect, fit: new Map(), why: new Map(), better: new Map(), dress: new Map(), refused: new Map(), lines: new Map(), has: (k) => f.fit.has(k) };
     for (const t of WS.TIERS)
       f[t.id] = list(raw[t.id]).map((w) => { const k = keyOf(w); f.fit.set(k, t.n); if (k !== w) f.dress.set(k, w); return w; });
     for (const r in raw.why || {}) list(raw.why[r]).forEach((w) => f.why.set(keyOf(w), r));
-    list(raw.better).forEach((p) => f.better.set(...p.split(">")));
+    list(raw.better).forEach((p) => { const [best, all] = p.split("<"); all.split(",").forEach((w) => f.better.set(w, best)); });
+    for (const r of ["next", "who", "person", "small"]) list(raw[r]).forEach((p) => { const [w, small] = p.split(":"); f.refused.set(keyOf(w), [r, small]); });
+    for (const ws in s.lines || {}) if (ws !== "no") ws.split(" ").forEach((w) => f.lines.set(keyOf(w), s.lines[ws]));
     Object.keys(s.crowd || {}).forEach((w) => f.has(keyOf(w)) || f.fit.set(keyOf(w), BASIC));
     return (senseCache[s.id] = f);
   }
-  /* Words to learn from: `n` of a category, without the one that was played (in any spelling: leaped, leapt).
+  /* Words to learn from: `n` of a category, without the one that was played (in any spelling: emphasizes, emphasises).
      Which ones depends on what was played, so that coming back to a sentence teaches new words. They are always among the
      first nine. The Perfect words start with the one that is closest in meaning to what was played. */
   WS.words = function (s, category, n, played) {
@@ -191,9 +195,9 @@
     return best;
   }
   // Common misspellings that some word lists let through
-  const SLIPS = { glamourous: "glamorous", humourous: "humorous", publically: "publicly", occured: "occurred", occuring: "occurring", refered: "referred", refering: "referring", jewelery: "jewelry", wellfare: "welfare", kaos: "chaos",
-    catastrophy: "catastrophe", malodourous: "malodorous", indispensible: "indispensable", miniscule: "minuscule", subtlely: "subtly", passible: "passable", dizzyness: "dizziness", smokey: "smoky" };
-  const respell = (key) => entry(SLIPS, key) || (look(key) ? key : key.replace(/yly$/, "ily").replace(/icly$/, "ically")).replace(/^((?:un)?surpri|exerci|improvi|compromi|supervi|advi|revi|devi|disgui|despi|televi|adverti|enterpri|merchandi|compri|exci)z(?=e|i)/, "$1s");
+  const SLIPS = { glamourous: "glamorous", humourous: "humorous", humourously: "humorously", publically: "publicly", occured: "occurred", occuring: "occurring", refered: "referred", refering: "referring", jewelery: "jewelry", wellfare: "welfare", kaos: "chaos",
+    catastrophy: "catastrophe", malodourous: "malodorous", indispensible: "indispensable", miniscule: "minuscule", subtlely: "subtly", passible: "passable", dizzyness: "dizziness", smokey: "smoky", controled: "controlled" };
+  const respell = (key) => entry(SLIPS, key) || (look(key) ? key : key.replace(/yly$/, "ily").replace(/icly$/, "ically").replace(/([^aeiou])yness$/, "$1iness")).replace(/^((?:un)?surpri|exerci|improvi|compromi|supervi|advi|revi|devi|disgui|despi|televi|adverti|enterpri|merchandi|compri|exci)z(?=e|i)/, "$1s");
 
   // "Loopily" and "unserene" are missing from the dictionary but built the way real words are, so they were probably meant.
   function coined(key) {
@@ -227,22 +231,22 @@
   // Short sentences and everyday words: the players are learning English. {best} is a Perfect word, close in meaning if there is one.
   const SAID = {
     5: ["“{Word}” is exactly the right word here.", "Perfect. A strong word in the right place.", "“{Word}” fits like a key in a lock.", "Perfect. The blank was waiting for “{word}”.",
-      "Yes. “{Word}” says it all in one word.", "Perfect. The judge has nothing to add.", "Exactly. Now the sentence is easy to picture.", "“{Word}” is just right. Remember this one."],
+      "Yes. “{Word}” says it all in one word.", "Perfect. The judge has nothing to add.", "Exactly. A teacher would underline that.", "“{Word}” is just right. Use it in your next essay."],
     4: ["Strong word. “{Best}” is one step closer.", "Good choice. “{Best}” is a little more exact.", "Very close to perfect. “{Best}” fits even better.", "“{Word}” is a strong word. “{Best}” is even stronger here.",
-      "Well chosen. The judge nods, and offers “{best}”.", "Nice word. For full points, try “{best}”.", "That gives a clear picture. “{Best}” gives a sharper one."],
-    3: ["OK, “{word}” works. Can you do better? Try “{best}”.", "“{Word}” is correct, but simple. “{Best}” says more.", "It works. “{Best}” gives a better picture.", "OK, it fits. “{Best}” is the stronger word.",
+      "Well chosen. The judge nods, and offers “{best}”.", "Nice word. For full points, try “{best}”.", "That is clear writing. “{Best}” makes it sharper."],
+    3: ["OK, “{word}” works. Can you do better? Try “{best}”.", "“{Word}” is correct, but simple. “{Best}” says more.", "It works. In an essay, “{best}” sounds better.", "OK, it fits. “{Best}” is the stronger word.",
       "Everyone knows “{word}”. Now learn “{best}”.", "Correct and simple. Next time, try “{best}”.", "“{Word}” does the job. “{Best}” does it better."],
-    p: ["OK, but “{word}” can mean many things. “{Best}” is clearer.", "It works, but “{word}” is very general. “{Best}” tells us more.", "Correct. A more exact word, like “{best}”, gives a better picture."],
+    p: ["OK, but “{word}” can mean many things. “{Best}” is clearer.", "It works, but “{word}” is very general. “{Best}” tells us more.", "Correct. A more exact word, like “{best}”, makes your idea clearer."],
     f: ["“{Word}” fits, but it is very formal. “{Best}” is better here.", "“{Word}” sounds too formal here. “{Best}” is a better choice.", "Big word, small fit. “{Best}” says it better."],
     2: ["A real word, but few people know it. “{Best}” is better here.", "“{Word}” is very rare. “{Best}” is the word to learn.", "Most people would need a dictionary for “{word}”. Try “{best}”.", "You know a lot of words. Most people would say “{best}”."],
     c: ["“{Word}” needs “a” or “an” before it, and this sentence has none.", "Close. “{Word}” needs “a” or “an”. “{Best}” works without it."],
+    a: ["We don't count “{word}”, so it can't have “a” or “an” before it.", "Close. “{Word}” can't stand after “a” or “an”, but “{best}” can."],
     r: ["“{Word}” repeats what the sentence already says.", "The sentence already says that. “{Best}” adds something new."],
-    h: ["“{Word}” doesn't say how it happened. “{Best}” does.", "This blank asks how. “{Best}” answers it, but “{word}” doesn't."],
-    1: ["The grammar is right, but the meaning is strange. Try “{best}”.", "That word belongs in a different sentence. “{Best}” fits here.", "That's hard to picture. “{Best}” is easier to see.", "The judge tried to picture that and had to sit down.",
+    1: ["The grammar is right, but the meaning is strange. Try “{best}”.", "That word belongs in a different sentence. “{Best}” fits here.", "“{Word}” says something else. “{Best}” is what we need here.", "The judge read that twice and had to sit down. Try “{best}”.",
       "A real word, but it doesn't go with this sentence. “{Best}” does."]
   };
   // The reason a word lost points, if there is a line for it
-  const REASON = { 3: "p", 2: "f", 1: "crh" };
+  const REASON = { 3: "p", 2: "f", 1: "car" };
   // For a sentence that has no Perfect words yet, so there is nothing to offer
   const PLAIN = { 2: "“{Word}” fits, but few people know it.", 3: "OK, “{word}” works. It's a simple word.", 4: "“{Word}” is a strong word, and it fits." };
   const BLANK = ["Time's up. One good answer was “{best}”.", "The clock won this time. “{Best}” would fit well.", "No answer this time. Try to remember “{best}”."];
@@ -258,12 +262,19 @@
     name: ["“{Word}” is a name. Try an ordinary word.", "No names, please. Try an ordinary word."],
     glue: ["“{Word}” only joins other words. We need {slot}."],
     pos: ["“{Word}” is {found}. We need {slot}.", "That's {found}. This blank needs {slot}."],
-    base: ["“{Word}” is the present. We need the past.", "This already happened, so use the past tense."],
-    own: ["The past of “{verb}” is “{past}”, but it doesn't fit here."],
-    ing: ["You can say “was {word}”, but here we need the simple past."],
-    part: ["“{Word}” needs “had” before it. We need the simple past."],
+    // The right verb in the wrong form. In an essay, writers and books do things in the present, even if they are 400 years old
+    plain: ["“{Word}” needs “-s” here: “{fix}”.", "One person or thing does it, so add “-s”: “{fix}”."],
+    past: ["We write about books in the present: “{fix}”.", "In an essay, use the present: “{fix}”."],
+    ing: ["“{Word}” needs “is” before it. Say “{fix}”."],
+    to: ["After “to”, use the plain verb: “{fix}”."],
+    // The right kind of word, but the sentence around it needs another one
+    next: ["“{Word}” can't stand before “{next}”. {ask}"],
+    who: ["“{Word}” needs a person after it, like “{word} us”."],
+    person: ["Only people can do that. Here, a thing does it."],
+    small: ["“{Word}” needs “{small}” after it, so it doesn't fit here."],
+    many: ["“{Word}” means more than one. This sentence needs just one: “{fix}”."],
     ly: ["“{Word}” is an adverb. Take away “-ly” to make an adjective."],
-    noly: ["“{Word}” is an adjective. Add “-ly” to say how it happened.", "Adjectives describe things. To say how, add “-ly”."],
+    noly: ["“{Word}” is an adjective. Add “-ly” to say how.", "Adjectives describe things. To say how, add “-ly”."],
     flat: ["“{Word}” goes after the verb. Before a verb, say “{fix}”."],
     after: ["“{Word}” can't go before a noun. Say “{fix}”.", "“{Word}” never goes before a noun, but “{fix}” can."],
     before: ["“{Word}” can't go before a noun. {ask}"],
@@ -288,181 +299,192 @@
     return adj ? "an adjective" : noun ? "a noun" : "a verb";
   }
 
-  const IRREGULAR = new Map(("bear:bore beat become:became begin:began bend:bent bet bite:bit bleed:bled blow:blew break:broke breed:bred bring:brought build:built burn:burned burst buy:bought cast catch:caught " +
-    "come:came cost creep:crept cut dig:dug dive:dove draw:drew dream:dreamed drink:drank drive:drove eat:ate fall:fell feed:fed feel:felt fight:fought find:found flee:fled fling:flung fly:flew forget:forgot " +
-    "freeze:froze get:got give:gave go:went grind:ground grow:grew hang:hung hide:hid hit hold:held hurt keep:kept kneel:knelt know:knew lay:laid lead:led lean:leaned leap:leapt learn:learned leave:left lend:lent let " +
-    "lie:lay light:lit make:made meet:met pay:paid put quit read ride:rode ring:rang rise:rose run:ran saw:sawed say:said see:saw seek:sought sell:sold send:sent set sew:sewed shake:shook shed shine:shone " +
-    "shoot:shot show:showed shrink:shrank shut sing:sang sink:sank sit:sat sleep:slept slide:slid sling:slung slink:slunk slit smell:smelled sneak:snuck speak:spoke speed:sped spell:spelled spend:spent spill:spilled " +
-    "spin:spun spit:spat split spoil:spoiled spread spring:sprang stand:stood steal:stole stick:stuck sting:stung stink:stank stride:strode strike:struck string:strung swear:swore sweep:swept swell:swelled " +
-    "swim:swam swing:swung take:took teach:taught tear:tore tell:told think:thought throw:threw tread:trod wake:woke wear:wore weave:wove weep:wept win:won wind:wound wring:wrung write:wrote arise:arose awake:awoke be:was bind:bound choose:chose cling:clung deal:dealt do:did forgive:forgave have:had hear:heard lose:lost mean:meant overcome:overcame thrust understand:understood withdraw:withdrew gone:went flown:flew")
-    .split(" ").map((p) => [p.split(":")[0], p.split(":").pop()]));
-  // The ways a verb's past tense could be spelled, likeliest first: ran, hopped, hoped, hurried, jumped
-  const pasts = (v) => [IRREGULAR.get(v), /^[^aeiou]*[aeiou][^aeiouwxy]$/.test(v) && v + v.slice(-1) + "ed", /e$/.test(v) && v + "d", v.replace(/y$/, "ied"), v + "ed", v + v.slice(-1) + "ed"].filter((w) => w && w !== v || IRREGULAR.get(v) === v);
-  function pastOf(key) {                              // from any other form of the verb: jump, jumps, jumping, driven, swum
-    const ing = key.replace(/ing$/, ""), s = key.replace(/s$/, ""), n = key.replace(/n$/, "");
-    return pasts(key).concat(
-      ing === key ? [] : [ing, ing + "e", ing.replace(/(.)\1$/, "$1")].map((x) => IRREGULAR.get(x)).concat(ing + "ed", pasts(ing)),
-      s === key ? [] : [s, key.slice(0, -2), key.replace(/ies$/, "y")].flatMap(pasts),
-      n === key ? [] : [n].concat([n, key.slice(0, -2), key.replace(/(.)\1en$/, "$1e")].flatMap(pasts)), key.replace(/u(?=[nm])/, "a"));
+  /* ---------- verbs: "showed", "shown", "showing" and "shows" all come from "show" ---------- */
+  const ODD = new Map(("be:is,are,was,were,been have:has,had do:does,did,done go:goes,went,gone arise:arose,arisen awake:awoke,awoken bear:bore,borne,born beat:beaten become:became begin:began,begun bend:bent bind:bound "
+    + "bite:bit,bitten bleed:bled blow:blew,blown break:broke,broken breed:bred bring:brought build:built burn:burnt buy:bought catch:caught choose:chose,chosen cling:clung come:came creep:crept deal:dealt dig:dug "
+    + "draw:drew,drawn drink:drank,drunk drive:drove,driven eat:ate,eaten fall:fell,fallen feed:fed feel:felt fight:fought find:found flee:fled fly:flew,flown forbid:forbade,forbidden foresee:foresaw,foreseen "
+    + "foretell:foretold forget:forgot,forgotten forgive:forgave,forgiven freeze:froze,frozen get:got,gotten give:gave,given grind:ground grow:grew,grown hang:hung hear:heard hide:hid,hidden hold:held keep:kept "
+    + "kneel:knelt know:knew,known lay:laid lead:led leap:leapt learn:learnt leave:left lend:lent lie:lay,lain light:lit lose:lost make:made mean:meant meet:met mislead:misled mistake:mistook,mistaken "
+    + "overcome:overcame overthrow:overthrew,overthrown pay:paid portray:portrayed ride:rode,ridden ring:rang,rung rise:rose,risen run:ran say:said see:saw,seen seek:sought sell:sold send:sent shake:shook,shaken shine:shone "
+    + "shoot:shot show:showed,shown shrink:shrank,shrunk sing:sang,sung sink:sank,sunk sit:sat sleep:slept slide:slid speak:spoke,spoken spend:spent spin:spun spring:sprang,sprung stand:stood steal:stole,stolen "
+    + "stick:stuck sting:stung strike:struck,stricken strive:strove,striven swear:swore,sworn sweep:swept swell:swollen swim:swam,swum swing:swung take:took,taken teach:taught tear:tore,torn tell:told think:thought "
+    + "throw:threw,thrown undergo:underwent,undergone understand:understood undertake:undertook,undertaken undo:undid,undone uphold:upheld wake:woke,woken wear:wore,worn weave:wove,woven weep:wept win:won wind:wound "
+    + "withdraw:withdrew,withdrawn withhold:withheld withstand:withstood write:wrote,written rewrite:rewrote,rewritten")
+    .split(" ").flatMap((p) => { const [verb, forms] = p.split(":"); return forms.split(",").map((w) => [w, verb]); }));
+  const IRREGULAR = new Set(ODD.values());
+  // The plain verbs a word could come from, likeliest first
+  function plainOf(key) {
+    const cut = (end, ...add) => (key.length > end.length + 1 && key.endsWith(end) ? add.map((x) => key.slice(0, -end.length) + x) : []);
+    const ends = (end) => {                             // hoping: hope. hopping: hop. visiting: visit
+      const stem = cut(end, "")[0] || "", short = /[^aeiou][aeiou][^aeiouwxy]$/.test(stem);
+      return !stem ? [] : (short ? [stem + "e", stem] : [stem, stem + "e"]).concat(/([^aeiou])\1$/.test(stem) ? stem.slice(0, -1) : []);
+    };
+    const all = [key, ODD.get(key)].concat(cut("ies", "y"), cut("ied", "y"), ends("ed"), ends("ing"), cut("es", ""), cut("s", ""));
+    return all.filter((w, i) => w && all.indexOf(w) === i && (look(w) || { bits: 0 }).bits & BASE);
   }
-  /* Goed, runned, catched: the usual -ed on a verb that has its own past. Returns [go, went], and a third item
-     if the wrong form is also a word people use: "winded" is one, but not for "wound his way through". */
-  let wrong = null;
-  function ownPast(key) {
-    if (!wrong) {
-      wrong = new Map();
-      const zipf = (w) => (look(w) || { zipf: 0 }).zipf;
-      for (const [v, past] of IRREGULAR)
-        for (const w of [v + "ed", v + "d", v + v.slice(-1) + "ed", v.replace(/y$/, "ied"), past + "ed", past + "d", past + past.slice(-1) + "ed"])
-          if (w !== past && w !== v && !wrong.has(w) && w !== "sawed") wrong.set(w, zipf(w) < zipf(past) - 1.6 || !look(w) ? [v, past] : [v, past, true]);
-    }
-    return wrong.get(key);
-  }
-  /* Word families: a player who types "angry" where a noun belongs was looking for "anger" */
-  const FAMILIES = `fear afraid scared fearful frightened fearfully scare fright frighten|anger angry angrily angriness angryness angered|panic panicked panicky panicking|terror terrified terrifying terrify
-    |horror horrified horrible horribly horrifying|happiness happy happily|joy joyful joyfully joyous|sadness sad sadly|excitement excited exciting excitedly excite|surprise surprised surprising surprisingly
-    |shock shocked shocking|relief relieved relieve|confusion confused confusing confuse|chaos chaotic|anxiety anxious anxiously|worry worried worrying|nervousness nervous nervously nerves|dread dreadful
-    |awe awesome awed|hope hopeful hopefully|calm calmness calmly|confidence confident confidently|politeness polite politely|kindness kind kindly|patience patient patiently|professionalism professional professionally
-    |honesty honest honestly|grace graceful gracefully|ease easy easily easiness|warmth warm warmly|care careful carefully carefull|gentleness gentle gently|enthusiasm enthusiastic enthusiastically
-    |compassion compassionate|sympathy sympathetic|courage courageous courageously|bravery brave bravely|cheer cheerful cheerfully cheerfulness|seriousness serious seriously|coldness cold coldly
-    |misery miserable miserably|disaster disastrous disastrously|mud muddy muddiness wet|ruin ruined|mess messy messily|violence violent violently|fury furious furiously|outrage outraged outrageous
-    |silence silent silently|secret secretly secrecy|noise noisy noisily|quiet quietly quietness quite|magic magical magically|mystery mysterious mysteriously|speed speedy quick quickly quickness|slowness slow slowly
-    |boredom boring bored boringly|tiredness tired tiring tiredly weary wearily|exhaustion exhausted exhausting|sleepiness sleepy sleepily|laziness lazy lazily|danger dangerous dangerously|height high hight
-    |rock rocky rocks|stone stony|luxury luxurious luxuriously|wealth wealthy|stink stinky|rot rotten rotting|disgust disgusting disgusted|poison poisonous|importance important importantly
-    |strangeness strange strangely|suspicion suspicious suspiciously|success successful successfully|sincerity sincere sincerely|regret regretful regretfully sorry sorrow sorrowfully
-    |embarrassment embarrassed embarrassing|shame shameful ashamed|guilt guilty guiltily|frustration frustrated frustrating|disappointment disappointed disappointing|weakness weak weakly|strength strong strongly
-    |stupidity stupid stupidly|ridicule ridiculous ridiculously|emptiness empty|blankness blank blankly|destruction destroy destroyed destructive|madness mad madly|despair desperate desperately desperation
-    |hunger hungry hungrily|curiosity curious curiously|pride proud proudly|amazement amazed amazing amazingly|effort effortless effortlessly|stealth stealthy stealthily|shyness shy shyly|size big huge`;
+  // The form with -s: shows, implies, expresses
+  const third = (v) => entry({ be: "is", have: "has" }, v) || (/(s|x|z|ch|sh|o)$/.test(v) ? v + "es" : /[^aeiou]y$/.test(v) ? v.slice(0, -1) + "ies" : v + "s");
+  const formsFor = (key, pos) => plainOf(key).map((v) => (pos === "verb" ? third(v) : v));
+
+  /* Word families: a player who types "irony" where an adverb belongs was looking for "ironically".
+     They are in data/fits.js, and the first word of each is a noun. */
   const kin = new Map();
-  FAMILIES.split("|").forEach((line) => { const all = line.trim().split(" "); all.forEach((w) => kin.set(w, all)); });
-  // Feelings: people are bored, lectures are boring
+  (window.WS_FAMILIES || "").split("|").forEach((line) => { const all = line.split(" "); all.forEach((w) => kin.set(w, (kin.get(w) || []).concat(all))); });
+  // Feelings: people are bored, days are boring
   const FEELS = new Map(("bored interested tired excited confused surprised shocked frightened annoyed amused disappointed embarrassed exhausted fascinated amazed relaxed depressed disgusted frustrated irritated puzzled intrigued overwhelmed alarmed astonished bewildered thrilled worried terrified horrified satisfied "
-    + "baffled perplexed mystified befuddled dumbfounded stunned petrified stupefied bemused hypnotized hypnotised startled humiliated")
-    .split(" ").map((w) => [w, w.replace(/ied$/, "y").replace(/ed$/, "") + "ing"]).concat([["scared", "scary"], ["impressed", "impressive"]]));
+    + "baffled perplexed mystified stunned petrified startled humiliated motivated inspired encouraged discouraged devastated saddened tormented agitated unsettled disturbed unnerved touched moved conflicted "
+    + "wearied degraded demeaned dehumanized dehumanised belittled insulted patronized patronised isolated")
+    .split(" ").map((w) => [w, w.replace(/ied$/, "y").replace(/ed$/, "") + "ing"]).concat([["scared", "scary"], ["impressed", "impressive"], ["heartbroken", "heartbreaking"]]));
   const CAUSES = new Map(Array.from(FEELS, ([a, b]) => [b, a]));
+
+  // Words that students mix up in essays: the one that is meant, and how to tell them apart
+  const MIXED = {
+    infer: ["imply", "Readers “infer”. Writers and texts “imply”."],
+    effect: ["affect", "“Effect” is a noun. The verb is “affect”."],
+    illicit: ["elicit", "“Illicit” means against the law. You mean “elicit”."],
+    illusion: ["allusion", "An “illusion” isn't real. An “allusion” points to a story."],
+    ambiguous: ["ambivalent", "Words are “ambiguous”. People feel “ambivalent”."]
+  };
+  // For a blank that needs another one of these
+  const DEVICES = {
+    metaphor: "A metaphor says that one thing is another thing.", simile: "A simile compares things with “like” or “as”.", symbol: "A symbol is a thing that stands for an idea.",
+    personification: "Personification makes a thing act like a person.", hyperbole: "Hyperbole makes something sound bigger than it is.", exaggeration: "Exaggeration makes something sound bigger than it is.",
+    alliteration: "Alliteration repeats the first sound of words.", assonance: "Assonance repeats a vowel sound.", onomatopoeia: "Onomatopoeia is a word that sounds like a noise.",
+    allusion: "An allusion points to a story that everyone knows.", irony: "Irony means the opposite of what the words say.", sarcasm: "Sarcasm says the opposite, to hurt someone.",
+    symbolism: "Symbolism uses things to stand for ideas.", imagery: "Imagery helps us see, hear or feel something.", foreshadowing: "Foreshadowing is a hint of what will happen later.",
+    oxymoron: "An oxymoron puts two opposite words together.", paradox: "A paradox sounds impossible, but it is true.", euphemism: "A euphemism is a soft word for a hard thing.",
+    repetition: "Repetition says the same thing again.", rhyme: "Rhyme is when words end with the same sound.", flashback: "A flashback goes back to an earlier time.", pun: "A pun plays with two meanings of a word."
+  };
 
   // "The man is afraid", but "a frightened man": these can't stand before a noun
   const AFTER = { afraid: "frightened", asleep: "sleepy", alone: "lonely", alive: "lively", awake: "alert" };
 
-  // The same word in the shape the sentence asks for: jump and jumped, quick and quickly, boringly and boring, sad and sadness.
-  // The first word of a family is its noun.
+  // The same word in the shape the sentence asks for: show and shows, boldness and boldly, isolate and isolated, irony and ironically
   function shapes(key, pos) {
-    const family = kin.get(key) || [];
-    return pos === "noun" ? family.concat(endings(key, pos)) : endings(key, pos).concat(family);
+    const roots = [key].concat(plainOf(key), key.replace(/s$/, "")), family = roots.flatMap((w) => kin.get(w) || []);
+    if (pos === "verb" || pos === "base") return [key].concat(family).flatMap((w) => formsFor(w, pos));
+    // The first word of a family is its noun
+    if (pos === "noun") return family.concat(roots, key.replace(/ies$/, "y"), describing(key).concat(key).flatMap((w) => [w + "ness", w.replace(/y$/, "iness")]));
+    const adjectives = describing(key).concat(family, roots.concat(family).flatMap((w) => [w + "d", w + "ed", w + "ing", w.replace(/e$/, "ing"), w.replace(/y$/, "ied")]));
+    return pos === "adj" ? adjectives : [key].concat(describing(key)).flatMap((w) => [w + "ly", w.replace(/y$/, "ily"), w.replace(/le$/, "ly"), w + "ally"]).concat(family);
   }
-  function endings(key, pos) {
-    if (pos === "past") return pastOf(key);
-    if (pos === "adj") return /ly$/.test(key) ? [key.slice(0, -2), key.replace(/ily$/, "y"), key.slice(0, -1) + "e", key.replace(/ally$/, "")] : [];
-    return pos === "adv" ? [key + "ly", key.replace(/y$/, "ily"), key.replace(/le$/, "ly"), key + "ally"] : [key + "ness", key.replace(/y$/, "iness")];
-  }
+  // The adjective in "boldly" and "boldness"
+  const describing = (key) => (/ly$/.test(key) ? [key.slice(0, -2), key.replace(/ily$/, "y"), key.slice(0, -1) + "e", key.replace(/ally$/, "")] : /ness$/.test(key) ? [key.slice(0, -4), key.replace(/iness$/, "y")] : []);
 
   // The dictionary has "to purple" and "to dog", but nobody typing those means the verb.
   // If the past form is far rarer than the word itself, the word is really a noun or an adjective.
   function mostlyVerb(key, e) {
     if (!(e.bits & (NOUN | PLURAL | ADJ))) return true;
-    const stems = e.bits & BASE ? [key] : [key.slice(0, -1)].concat(/es$/.test(key) ? key.slice(0, -2) : []);
+    const stems = plainOf(key);
     if (stems.some((s) => IRREGULAR.has(s))) return true;
     const past = stems.flatMap((s) => [s + "ed", s + "d", s.replace(/y$/, "ied"), s + s.slice(-1) + "ed"]).map(look).filter((x) => x && x.bits & PAST);
     return !past.length || Math.max(...past.map((x) => x.zipf)) > e.zipf - 1.5;
   }
 
   const KEEP = ["letters", "phrase", "unknown", "typo", "tense"];
-  const ALLOWED = { past: PAST, adj: ADJ, adv: ADV, noun: NOUN | PLURAL | ING };
+  const ALLOWED = { verb: THIRD, base: BASE, adj: ADJ, adv: ADV, noun: NOUN | PLURAL | ING };
 
   /* ---------- the ruling ---------- */
+  // Only suggest words worth learning: they make sense here, and people really use them. The Perfect words were chosen by hand for that
+  const worth = (w, f) => f.fit.get(w) === PERFECT || (f.fit.get(w) >= BASIC && zipfOf(w) >= 2);
+  const suits = (key, s) => shapes(key, s.pos).find((w) => w !== key && worth(w, sense(s)));
   // ctx: { tried: Set of keys already refused this round, used: Set of lines already said this game, late: true if time ran out }
   // was: what the player typed, when `raw` is our reading of a misspelling
-  // Only suggest words worth learning: they make sense here, and people really use them
-  const worth = (w, f) => f.fit.get(w) >= BASIC && (look(w) || { zipf: 0 }).zipf >= 2;
-  const suits = (key, s) => shapes(key, s.pos).find((w) => w !== key && worth(w, sense(s)));
   function rule(raw, s, ctx, was) {
     ctx = ctx || {};
     const typed = (raw || "").trim().replace(/[.,!?;:"“”]+$/g, "");
-    const key = keyOf(typed), word = typed.toLowerCase(), e = look(key), f = sense(s);
+    const key = keyOf(typed), word = typed.toLowerCase(), e = look(key), f = sense(s), action = s.pos === "verb" || s.pos === "base";
+    /* A refusal. extra: { fix: the word to offer instead, sure: the line says it all, as: the form of the word that the line is about } */
     const no = (reason, list, extra) => {
       extra = extra || {};
-      // Offer a word that would have worked: the same one in the right shape, or another that is only a slip away (wondered, wandered)
-      const shape = e && suits(key, s);
-      const fix = extra.fix || shape || (e && reason !== "tense" && reason !== "name" && key.length > 3 && nearest(key, s, 0.9, true)) || (was && nearest(keyOf(was), s, 1, true));
-      const suggest = fix ? shown[fix] || fix : "";
-      if (fix && e && !extra.fix && (!shape || reason === "sense")) list = SAY.near;
+      // Offer a word that would have worked: the same one in the right shape, or another that is only a slip away (tedious, hideous)
+      const shape = e && !extra.sure && suits(key, s);
+      const fix = extra.fix || shape || (e && !extra.sure && reason !== "name" && key.length > 3 && nearest(key, s, 0.9, true)) || (was && nearest(keyOf(was), s, 1, true));
+      const suggest = fix ? shown[fix] || sense(s).dress.get(fix) || fix : "";
+      if (fix && e && !extra.fix && !extra.sure && (!shape || reason === "sense")) list = SAY.near;
       if (ctx.tried && key && ctx.tried.has(key)) { reason = "again"; list = SAY.again; }
       if (ctx.tried && key) ctx.tried.add(key);
-      const line = choose(list, key + reason + (ctx.tried ? ctx.tried.size : 0), ctx.used);
-      let message = fill(line.replace("{slot}", WS.POS[s.pos].a).replace("{found}", extra.found || "").replace("{fix}", suggest), word, s).trim();
+      const line = choose(list, key + reason + (ctx.tried ? ctx.tried.size : 0), ctx.used), as = extra.as || key;
+      const around = { slot: WS.POS[s.pos].a, found: extra.found, fix: suggest, small: extra.small, next: s.text.split("______")[1].trim().split(/[ ,.]/)[0] };
+      let message = fill(line.replace(/\{(slot|found|fix|small|next)\}/g, (_, k) => around[k] || ""), as === key ? word : shown[as] || as, s).trim();
       if (was && !message.toLowerCase().includes(word)) message = `“${cap(word)}”? ${message}`;
       // `keep` marks near misses worth editing; anything else is cleared so the next word can be typed straight away
       return { ok: false, key, word, typed: was, reason, message, suggest, keep: KEEP.includes(reason) };
+    };
+    // The right kind of word, but it can't go here. Some words have a line of their own, others a reason
+    const refuse = (as) => {
+      const own = f.lines.get(as), [why, small] = f.refused.get(as) || [];
+      if (own) return no("sense", [own], { sure: true, as });
+      if (why) return no("sense", SAY[why], { sure: true, small, as });
+      const device = s.pos === "noun" && entry(DEVICES, as), line = entry(s.lines, "no");
+      return no("sense", device ? [device + " {ask}"] : line ? [line + " {ask}"].concat(SAY.sense) : SAY.sense, { as });
     };
 
     if (!typed) return no("empty", SAY.empty);
     if (!key || /[0-9@#$%^&*_=+<>/\\|~]/.test(typed)) return no("letters", SAY.letters);
     const inSense = f.has(key);
-    if (respell(key) !== key) return rule(respell(key), s, ctx, word);
+    if (respell(key) !== key) return rule(respell(key), s, ctx, was || word);
     if (/\s/.test(typed) && !inSense && !shown[key]) return no("phrase", SAY.phrase);
 
-    const own = s.pos === "past" && !(ownPast(key) && ownPast(key)[2] && inSense) && ownPast(key);
-    if (own && f.has(own[1])) return accept(own[1], s, look(own[1]).zipf, ctx, word);
-    if (own && !own[2]) return no("tense", SAY.own.map((line) => line.replace("{verb}", own[0]).replace("{past}", own[1])));
-    // "A bored lecture", "a confusing expression"
+    // "People feel bored", "the days are boring"
     const pair = s.mix && (/feel/.test(s.mix[0]) ? FEELS : CAUSES).get(key);
     if (pair && !(f.fit.get(key) >= BASIC) && worth(pair, f)) return no("pos", [`${s.mix[0]} “{word}”. ${s.mix[1]} “{fix}”.`], { fix: pair });
-
-    const other = s.pos === "adj" && /(^| )(an?|the|my|his|her) (\w+ly )?_/i.test(s.text) && entry(AFTER, key);
-    if (other) return worth(other, f) ? no("pos", SAY.after, { fix: other }) : no("pos", SAY.before);
+    // Infers for implies, illusion for allusion
+    const [other, how] = entry(MIXED, key) || (action && entry(MIXED, plainOf(key)[0])) || [], meantIt = other && (s.pos === "verb" ? third(other) : other);
+    if (meantIt && worth(meantIt, f) && !(f.fit.get(key) >= BASIC)) return no("typo", [how], { fix: meantIt });
+    const behind = s.pos === "adj" && /(^| )(an?|the|but) _/i.test(s.text) && entry(AFTER, key);
+    if (behind) return worth(behind, f) ? no("pos", SAY.after, { fix: behind }) : no("pos", SAY.before);
 
     if (inSense) return accept(key, s, e ? e.zipf : 1.4, ctx, was);
 
     if (!e) {
-      const [, root, end] = key.match(/^([a-z]{3,})(like|ish)$/) || [], stem = root && look(root);   // sewer-like, corpse-like, oldish
+      const [, root, end] = key.match(/^([a-z]{3,})(like|ish)$/) || [], stem = root && look(root);   // shell-like, oldish
       if (s.pos === "adj" && stem && stem.bits & (end === "like" ? NOUN : NOUN | ADJ)) {
         if (end === "like") shown[key] = root + "-like";
-        return accept(key, s, 1.9, ctx);
+        return refuse(key);
       }
-      const jumped = s.pos === "past" && /t$/.test(key) && pasts(key.slice(0, -1)).find((w) => f.has(w));      // jumpt, stept
-      if (jumped) return rule(jumped, s, ctx, word);
       if (kin.has(key) && suits(key, s)) return no("typo", SAY.typo, { fix: suits(key, s) });
       const m = meant(key, s);
-      if (m && m.sure) return rule(m.word, s, ctx, word);
+      if (m && m.sure) return rule(m.word, s, ctx, was || word);
       if (m) return no("typo", SAY.typo, { fix: m.word });
       if (!/[aeiouy]/.test(key) || /^(asdf|qwer|zxcv|hjkl|dfgh|sdfg|jkl)/.test(key) || /(.)\1\1/.test(key)) return no("mash", SAY.mash);
       return no("unknown", SAY.unknown);
     }
     const b = e.bits;
     if (b === NAME) return no("name", SAY.name);
-    if (b === OTHER) return e.zipf > 4.5 ? no("glue", SAY.glue) : no("sense", senseLines(s, key));
+    if (b === OTHER) return e.zipf > 4.5 ? no("glue", SAY.glue) : refuse(key);
 
+    if (action) {
+      // Is it the right verb in the wrong form? Then say how to fix it. If the verb doesn't fit in any form, its meaning is the problem
+      const forms = formsFor(key, s.pos), right = forms.find((w) => f.has(w) && (worth(w, f) || mostlyVerb(key, e)));
+      if (right) return no("tense", SAY[s.pos === "base" ? "to" : b & BASE && key === plainOf(key)[0] ? "plain" : /ing$/.test(key) ? "ing" : "past"], { fix: right });
+      if (forms.length && mostlyVerb(key, e)) return refuse(forms.find((w) => f.lines.has(w) || f.refused.has(w)) || forms[0]);
+      return no("pos", SAY.pos, { found: found(key, b & ~(BASE | THIRD) || b, s.pos) });
+    }
     const participle = b & (ING | PART) || (b & PAST && /ed$/.test(key));
     if (!(b & ALLOWED[s.pos]) && !(s.pos === "adj" && participle)) {
-      if (s.pos === "past") {
-        if (b & PART) return no("tense", SAY.part);
-        if (b & ING) return no("tense", SAY.ing);
-        if (b & (BASE | THIRD) && !(b & ADV) && mostlyVerb(key, e)) return no("tense", SAY.base);
-      }
       if (s.pos === "adj" && b & ADV && /ly$/.test(key)) return no("pos", SAY.ly);
       if (s.pos === "adv" && b & ADJ && look(key + "ly")) return no("pos", SAY.noly, worth(key + "ly", f) ? { fix: key + "ly" } : {});
       return no("pos", SAY.pos, { found: found(key, b, s.pos) });
     }
     if (s.pos === "adv" && key === "fast" && f.has("quickly")) return no("pos", SAY.flat, { fix: "quickly" });
     if (s.pos === "adj" && b & COMP) return no("pos", /est$/.test(key) ? SAY.most : SAY.more);
-    if (s.pos === "adv" && b & ADJ && !/ly$/.test(key) && look(key + "ly")) return no("pos", SAY.noly, worth(key + "ly", f) ? { fix: key + "ly" } : {});   // "he slow apologized"
-    if (f.known) return no("sense", senseLines(s, key));
-    return accept(key, s, e.zipf, ctx, was);      // a sentence with no sense list: part of speech is enough
-  }
-  function senseLines(s, key) {
-    const own = entry(s.lines, key), no = entry(s.lines, "no");
-    return own ? [own] : no ? [no + " {ask}"].concat(SAY.sense) : SAY.sense;
+    if (s.pos === "adv" && b & ADJ && !/ly$/.test(key) && look(key + "ly")) return no("pos", SAY.noly, worth(key + "ly", f) ? { fix: key + "ly" } : {});   // "he slow repeats"
+    if (s.single && b & PLURAL && !(b & NOUN)) {
+      const one = [key.replace(/s$/, ""), key.replace(/ies$/, "y"), key.replace(/es$/, "")].find((w) => w !== key && f.has(w));
+      if (one) return no("tense", SAY.many, { fix: one });
+    }
+    if (f.known) return refuse(key);
+    return accept(key, s, e.zipf, ctx, was);      // a sentence with no word lists: the part of speech is enough
   }
 
   function accept(key, s, zipf, ctx, was, said) {
     const f = sense(s), word = shown[key] || f.dress.get(key) || key;
     const tier = said || category(key, s, zipf), why = f.why.get(key) || "", best = WS.words(s, "perfect", 1, word)[0];
-    const line1 = s.lines && s.lines[Object.keys(s.lines).find((k) => k !== "no" && keyOf(k) === key)];
     const c = crowdOf(s).find((x) => keyOf(x.word) === key);
-    const line = line1 || (!best && PLAIN[tier]) || choose(SAID[why && (REASON[tier] || "").includes(why) ? why : tier], key + s.id, ctx.used);
+    const line = f.lines.get(key) || (!best && PLAIN[tier]) || choose(SAID[why && (REASON[tier] || "").includes(why) ? why : tier], key + s.id, ctx.used);
     // `note` says what became of a word that was misspelled or cut short
-    const own = was && s.pos === "past" && ownPast(keyOf(was));
-    const note = own ? `The past of “${own[0]}” is “{word}”, not “${was}”.` : was ? (ctx.late ? "Time ran out at “{was}”. It counts as “{word}”." : "You typed “{was}”. The correct spelling is “{word}”.").replace("{was}", was) : ctx.late ? "Time ran out, but your word counts." : "";
+    const note = was ? (ctx.late ? "Time ran out at “{was}”. It counts as “{word}”." : "You typed “{was}”. The correct spelling is “{word}”.").replace("{was}", was) : ctx.late ? "Time ran out, but your word counts." : "";
     return { ok: true, key, word, typed: was, note: fill(note, word), score: WS.TIERS[tier - 1].points, tier, reaction: fill(line, word, s, best), why, crowd: c ? c.pct : 0, zipf };
   }
 

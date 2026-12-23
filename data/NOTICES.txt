@@ -1,6 +1,6 @@
 Licence notices for the data in this folder. CREDITS.md in the source says what each one was used for.
 
-lexicon.js and fits.js are derived from wordfreq and ConceptNet Numberbatch data and are available under
+lexicon.js and fits.js are derived from wordfreq data and are available under
 the Creative Commons Attribution-ShareAlike 4.0 licence: https://creativecommons.org/licenses/by-sa/4.0/
 fits.js also uses the Octanove Vocabulary Profile C1/C2 1.0 by Octanove Labs, under the same licence, and
 the CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from

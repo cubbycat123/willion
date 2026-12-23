@@ -1,0 +1,150 @@
+# Nouns. "fits" words are sorted by themselves: Basic if they are in basic_words.txt, Too Niche if they are in rare_words.txt, else Strong
+
+# Names for tricks with words. In a sentence about one of them, the others are wrong
+[devices]
+fits: metaphor simile irony sarcasm personification hyperbole alliteration allusion symbolism imagery onomatopoeia oxymoron repetition rhyme foreshadowing euphemism assonance anaphora rhythm
+
+[105]
+perfect: despair emptiness hopelessness disillusionment apathy weariness desolation numbness indifference
+strong: guilt futility hollowness loneliness boredom depression discontent self-pity self-hatred self-doubt
+fits: sadness pain unhappiness suffering stress tiredness regret loss fear anger disappointment frustration shame weakness mood hatred
+fits: misery sorrow grief isolation exhaustion meaninglessness melancholy gloom bitterness remorse anguish torment dissatisfaction cynicism pessimism fatigue nihilism despondency dejection desperation detachment lethargy ennui resignation purposelessness worthlessness conscience paranoia restlessness discontentment agony dread distress heartbreak lifelessness joylessness malaise listlessness disenchantment demoralization bereavement solitude dullness insomnia aloneness dismay woe alienation turmoil disgrace darkness heartache struggle angst rage misfortune hardship trauma mourning insecurity strife resentment coldness loathing self-loathing fury doubt confusion hate tragedy
+basic: crime sin murder life mind heart soul success victory
+unfit: greed ambition madness insanity power hunger desire violence cruelty fate wealth selfishness wife position status betrayal pride anxiety obsession arrogance attitude future past lust thirst jealousy envy laziness tyranny triumph corruption death spirit calamity longing thought injustice oppression yearning malice ugliness ignorance silence cowardice lament indignation discord wrath
+no: happiness joy hope love money satisfaction contentment
+
+[204]
+perfect: irony repetition juxtaposition contrast insinuation undertone refrain subtext rhetoric
+strong: sarcasm emphasis tone exaggeration
+fits: trick statement phrase joke line sentence speech pattern change order praise attitude voice style choice method lie way context quote comment remark idea word answer
+fits: technique device strategy tactic wordplay mockery satire paradox contradiction ambiguity implication understatement comparison timing placement structure twist innuendo reiteration intonation inflection connotation hypocrisy disparity incongruity double-meaning antithesis sequence delivery deception manipulation reversal echo mimicry phrasing insincerity taunt overuse chorus quip jab ridicule parallel parallelism tension discrepancy anaphora cynicism double-entendre thing assertion humor humour scorn contempt criticism disdain absurdity parody dissonance inconsistency wit trickery cunning cleverness pretense pretence performance
+basic: situation moment way action
+unfit: argument insult honor compliment expression description example story scene evidence event effect difference opinion truth mistake betrayal murder death anger hatred language feeling emotion fact reason mood notion accusation slander disrespect outrage arrogance indignation disgust treachery dishonesty explanation misunderstanding foolishness cowardice problem question
+no: metaphor simile alliteration personification rhyme symbolism imagery onomatopoeia
+
+[302]
+perfect: solace fortitude resilience reassurance consolation encouragement endurance perseverance sustenance
+strong: comfort courage confidence faith motivation meaning purpose warmth self-confidence self-belief self-worth self-respect self-awareness
+fits: strength happiness joy love support help peace light energy power life freedom belief trust dreams kindness bravery advice goals opportunities chances time patience pleasure
+fits: inspiration relief determination optimism positivity security stability willpower tenacity aid assistance guidance direction healing serenity tranquility nourishment empowerment resolve persistence grit uplift inspiration ambition drive momentum refuge shelter protection renewal clarity calm calmness fulfillment contentment cheer hopefulness reassurances vitality stamina friendship companionship sanctuary spirit incentive satisfaction salvation tolerance balm respite succor resolution composure compassion grace passion dignity imagination enjoyment vigor devotion wonder boldness enthusiasm sympathy creativity dedication mercy willingness spirituality affection gentleness potential humility humanity bliss
+basic: music songs wings gifts reasons possibilities options smiles rest melodies
+unfit: money food water things ideas shame knowledge wisdom luck health success victory answers generosity warnings nothing excitement attention experience work problems truth understanding desire forgiveness longing laughter religion soul sincerity honesty gratitude quietness solitude feelings necessity
+unfit c: chance reason goal gift dream smile song wing voice choice friend home path way lift push boost sense possibility opportunity future answer blessing feeling idea
+no: pain fear sadness sorrow despair anxiety grief anger stress
+unfit r: hope birds feathers
+basic p: something everything
+
+[404]
+perfect: allusion analogy parallel imagery accusation juxtaposition portrayal characterization
+strong: comparison metaphor reference image contrast association identification label
+fits: statement name story idea word line sentence quote title description language claim connection link speech phrase complaint scene explanation choice example picture situation passage detail
+fits: symbolism symbol irony quotation depiction self-portrait rejection betrayal abandonment treatment neglect archetype motif echo reproach lament injustice perspective viewpoint representation condemnation outburst self-description hypocrisy realization declaration confession expression indictment contradiction wording diction phrasing self-image self-perception resemblance nickname account thing mockery reality revelation implication narrative
+basic: behavior action fact feeling part attitude event truth way moment
+unfit: hyperbole personification exaggeration cruelty anger sadness loneliness emotion punishment decision mistake creature monster argument evil opinion belief message theme crime sin pain fear hatred creation fall relationship failure suffering guilt reason thought arrogance treachery absurdity deception oppression notion consequence outrage despair indignation scorn contempt
+no: simile alliteration rhyme onomatopoeia
+
+[504]
+perfect: ambiguity uncertainty duality vagueness paradox tension complexity nuance suspense
+strong: ambivalence contrast contradiction
+fits: mystery confusion question doubt difference problem secret puzzle word idea choice possibility statement ending line feeling emotion conflict surprise
+fits: riddle indecision hesitation inconsistency subtlety openness obscurity enigma equivocation dichotomy double-meaning dilemma intrigue indeterminacy unpredictability twist irony ambiguousness double-meaning open-endedness juxtaposition uncertainness polysemy multiplicity polarity variation discrepancy inconclusiveness disparity variability opposition mysteriousness conundrum suggestion implication dissonance
+basic: sound thing detail gap trick technique silence scene moment phrase situation style tone
+unfit: story poem road sentence poet ambition message mood metaphor symbol symbolism imagery repetition decision theme action reaction fact example foreshadowing game sadness anxiety stress curiosity change regret relief breath hint clue cliffhanger lie anticipation interest joke language wonder frustration meaning thought struggle notion
+unfit r: sigh
+no: clarity certainty simile alliteration answer truth
+
+[604]
+perfect: irony futility absurdity contradiction symbolism hubris vanity mockery insignificance
+strong: contrast paradox warning theme emptiness failure moral
+fits: message meaning point truth lesson joke answer idea fact result loss end pride problem reason story picture change conclusion statement evidence sadness
+fits: arrogance destruction decay ruin downfall defeat humiliation reality tragedy sarcasm satire absence fate consequence outcome implication hypocrisy desolation disparity discrepancy impermanence powerlessness collapse decline ephemerality transience mortality nothingness hollowness lie delusion demise doom devastation juxtaposition significance verdict loneliness worthlessness ridicule comeuppance foolishness humor humour
+basic: situation punishment truthfulness metaphor
+unfit: past history death scene mystery symbol image word tone sculpture proof despair command question purpose goal ending future power poem time legacy greatness repetition simile alliteration personification emotion notion certainty morality indifference ugliness
+no: sky view air horizon weather water path road way desert land sand area ground place landscape statue vision space sun day
+
+[704]
+perfect: symbol manifestation embodiment culmination representation reflection metaphor product accumulation
+strong: reminder expression image mirror consequence outcome harvest
+fits: result sign picture summary mixture mix combination collection memory message story example record part piece copy version consequence fruit
+fits: emblem token incarnation crystallization container monument byproduct distillation allegory personification confession testament portrait depiction illustration symbolization concentration vessel trace echo revelation compilation display trophy testimony remnant sum repository projection storehouse witness memorial materialization portrayal bearer fruition realization remembrance analogy
+basic: box bottle bag bowl gift lie secret proof list jar
+unfit: poison trap weapon hint warning clue word tree child seed voice friend mask cover source cause place replacement punishment substitute victim reward treasure temptation danger showcase form demonstration explanation description simile description shadow comparison contrast caricature parable tale painting statue photograph reference perception resurrection narrative presence
+unfit a: evidence imagery symbolism
+unfit: anger truth hatred
+no: poem apple light
+
+[802]
+perfect: callousness avarice hostility bitterness misanthropy heartlessness contempt indifference miserliness
+strong: cruelty coldness selfishness harshness arrogance hatred negativity self-absorption narrow-mindedness close-mindedness self-interest self-importance mean-spiritedness cold-heartedness
+fits: greed attitude anger rudeness meanness personality behavior hate temper pride character unfriendliness mood laziness unhappiness jealousy sadness stubbornness anger voice money love
+fits: stinginess grumpiness pessimism ruthlessness unkindness inhumanity apathy aloofness obsession materialism frugality parsimony venom spite malice scorn disdain cynicism distrust suspicion insensitivity grouchiness intolerance impatience aggression wickedness spitefulness hardness hard-heartedness hardheartedness coldheartedness crankiness egotism self-centeredness disposition demeanor manner nastiness nature wealth misery greediness thriftiness possessiveness gloominess resentment gruffness bitterness surliness irritability acrimony rapacity cupidity covetousness penny-pinching egoism narcissism tightfistedness animosity antagonism viciousness malevolence unpleasantness ill-will reputation brutality unfairness aggressiveness mistrust disregard aversion wrath rage
+basic: evil job work life heart face way
+unfit: loneliness isolation solitude fear past sorrow silence shyness success power guilt pain ambition poverty depression madness laughter smell grief anxiety ego introversion independence soul mind house strictness business ugliness prejudice alienation melancholy paranoia oppression hypocrisy unwillingness grudge ignorance treachery condemnation
+no: generosity kindness happiness friendliness compassion warmth honesty joy
+
+[902]
+perfect: status prestige prosperity security convenience respectability stability advancement reputation
+strong: wealth property fortune pragmatism practicality survival class rank
+fits: money power success business position duty safety image honor control society greed looks appearance appearances tradition land gold cash property gain benefits opportunity opportunities family fame respect connections expectations rules
+fits: advantage riches income finances finance economics profit ambition obligation alliances alliance inheritance estates estate necessity comfort ownership transactions contracts logic pride dowries dowry lineage assets benefit legacy commerce luxury possessions possession arrangement arrangements heirs heritage self-interest materialism pedigree nobility standing privilege influence opportunism standards title titles economy utility mobility expediency calculation negotiation climbing bloodline networking obligations independence recognition affluence matchmaking dependence propriety conformity investment self-preservation gains responsibility politics earnings rationality expectation need dignity profits compliance capital profitability selfishness savings
+basic: houses life strategy work
+unfit: beauty friendship trust pleasure freedom hope lust marriage gossip competition respectfulness death jealousy fun kindness desire loyalty passion religion shame commitment companionship attraction compatibility law circumstances culture costs agreement growth employment morality spending daughters future children men food
+no: happiness romance love rich
+
+[1004]
+perfect: candor defiance dignity assertiveness conviction boldness eloquence indignation audacity
+strong: courage confidence determination passion strength independence self-respect humanity intelligence strong-mindedness self-awareness straightforwardness self-control open-mindedness
+fits: question honesty bravery speech anger answer voice statement argument attitude personality pride emotion spirit soul heart love character power kindness response
+fits: frankness bluntness outburst wit fearlessness challenge confrontation accusation protest declaration sincerity authenticity resolve resistance rebellion insistence directness openness forthrightness self-worth self-assurance self-confidence self-possession outspokenness backbone tenacity integrity vulnerability remark reply comment reaction individuality equality protestation daring courageousness fierceness firmness fire fury outrage nerve logic bravado self-esteem intensity plea vehemence perseverance truthfulness demand outcry persistence cry wisdom moxie conscience poise fairness reasoning originality assertion decency fortitude refusal demeanor freedom uniqueness cleverness criticism morality seriousness valor valour heroism autonomy objection revolt rage toughness belief nobility composure
+basic: truth story message opinion idea
+unfit: beauty face look look appearance presence job sadness pain poverty intellect education suffering tears jealousy rudeness position status hatred death money humor action situation behavior insecurity humility maturity frustration desire compassion sense devotion dedication generosity hope creativity empathy doubt enthusiasm sympathy zeal feelings disdain contempt patience admiration despair gratitude grief anguish
+no: silence shyness weakness timidity obedience obscurity plainness fear
+
+[1104]
+perfect: momentum persistence relentlessness might dominance permanence endurance constancy inevitability
+strong: force flow pull velocity pressure influence
+fits: power strength speed energy size control movement length effect movement weight impact ability
+fits: supremacy resistance authority stamina intensity vigor magnitude determination patience motion reach grip drag tenacity perseverance inexorability scale potency strengthening vitality superiority durability longevity will duration gravity push current tide pace durability thrust command stubbornness effort impetus continuity mastery resilience unstoppability stability fortitude hold sway supply direction rate vastness immensity acceleration toughness capability capacity
+basic: number amount distance age quantity
+unfit: importance value meaning fear quality presence purpose beauty depth legacy goal wisdom mystery knowledge past future desire cost loss worth need intelligence anger ambition confidence passion significance price volume chance time potential extent effectiveness willpower boldness enthusiasm dedication flexibility ingenuity
+no: weakness love
+
+[1203]
+perfect: resolve impetus willpower determination conviction incentive tenacity drive fortitude
+strong: motivation courage confidence will inspiration ambition perseverance encouragement self-motivation single-mindedness self-respect
+fits: strength power energy desire reason chance hope ability knowledge idea freedom permission right bravery guts support time opportunity skills passion spirit will way tools plan focus help belief faith skill direction want need interest
+fits: discipline self-discipline momentum boost spark stimulus impulse means nerve grit push stamina persistence resilience motive self-confidence self-assurance self-belief wherewithal go-ahead mindset endurance urge purposefulness backbone enthusiasm capacity potential foundation mettle vigor impulse initiative fuel eagerness readiness catalyst clarity spur authority zeal assurance courageousness perseverance commitment dedication fire fervor boldness willingness devotion curiosity vitality gumption inclination nudge
+basic: start push effort space goal mind life
+unfit: money book lesson education information experience wisdom independence patience intelligence happiness answer advice honor choice job pride path voice comfort anger trust guidance excitement attitude love imagination understanding creativity possibility
+unfit r: purpose
+no: beginning fear
+
+[1304]
+perfect: insecurity vulnerability deference apprehension timidity unease trepidation submissiveness self-doubt
+strong: anxiety discomfort intimidation uncertainty hesitation powerlessness helplessness submission
+fits: fear respect shyness politeness stress worry confusion embarrassment weakness awkwardness feelings emotions fright innocence honesty obedience manners kindness emotion childishness
+fits: uneasiness inferiority immaturity youth tension courtesy humility modesty meekness dread terror panic reverence subservience servility inexperience tentativeness timidness fearfulness anxiousness diffidence docility smallness awe fragility bashfulness self-consciousness agitation nerves passivity reluctance compliance respectfulness naivety gentleness doubt disquiet inadequacy perturbation vulnerabilities bewilderment perplexity delicacy cowardice guardedness insecurities desperation turmoil concern dismay unwillingness distrust mistrust civility
+basic: age voice character personality problem mind attitude feeling
+unfit: guilt sadness loneliness shame loyalty curiosity love tears truth identity behavior secret education upbringing patience disrespect excitement surprise position intelligence frustration role formality maturity face status unhappiness inability misery sorrow anguish despair discontent eagerness dignity decency sincerity disappointment annoyance resentment dishonesty regret devotion admiration foolishness stupidity jealousy
+unfit r: nervousness
+no: confidence bravery courage boldness happiness joy strength calmness arrogance pride anger hatred
+
+[1401]
+perfect: metaphor symbol analogy allegory representation parallel emblem
+strong: comparison image stand-in model microcosm
+fits: example sign picture name substitute mirror
+fits: figure code proxy trope conceit vehicle motif parable replacement portrayal surrogate reflection signifier illustration depiction embodiment word equivalent disguise synonym reference token illustration projection embodiment counterpart image fable
+basic: story way word code
+unfit: setting place vessel home weapon tool reminder message base voice theme hope vision lesson transport leader solution map topic guide shelter vehicle archetype placeholder platform nickname character backdrop idea tale portrait narrative description caricature myth phrase paradox drawing
+unfit a: imagery symbolism evidence transportation
+unfit: irony
+no: simile personification hyperbole alliteration onomatopoeia oxymoron
+
+[1504]
+perfect: rhythm cadence tempo pace pulse delivery syntax flow
+strong: tone fluency quality structure texture meter pattern
+fits: sound feeling beat speed style effect form movement voice breath mood energy melody language manner feel shape order
+fits: character urgency stutter intensity timing pacing momentum stammer articulation phrasing intonation utterance continuity inflection tenor pitch composition fragment presentation stream discontinuity quality rhyme staccato format accent wheeze timbre resonance hesitation grammar frequency look
+basic: line pause song music stop air nature way part tune
+unfit: message meaning mind heartbeat emotion tension atmosphere image word sentence ending space expression silence rate gap interruption statement story thought spirit soul appearance presence sense attitude personality vibe nuance breathing moment thing
+no: heart arm bone leg window

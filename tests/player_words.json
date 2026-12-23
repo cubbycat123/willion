@@ -1,102 +1,77 @@
 {
- "1": {
-  "yes": "climbed jumped crawled popped leaped leapt ran fell peeked hopped darted scurried clambered burst slunk waddled sprang tumbled emerged shot rolled launched catapulted wriggled wiggled squirmed snuck sneaked ate poked oozed shimmied stumbled toppled exploded erupted levitated snacked feasted bounced slithered staggered",
-  "no": "married believed divorced voted knitted photocopied graduated owed subscribed"
- },
- "2": {
-  "yes": "floated drifted glided walked crept moved hovered wafted slid slipped strolled tiptoed danced marched flew ran swept sashayed ambled sauntered roamed wandered paced meandered levitated waltzed flitted skulked stalked prowled traipsed trudged crawled skated vanished shuffled lurked",
-  "no": "cooked purchased typed photocopied owed graduated subscribed married"
- },
- "3": {
-  "yes": "bad lame terrible weak stupid flimsy pathetic ridiculous poor silly vague feeble ludicrous convoluted believable fake false weird strange outrageous elaborate long short asinine preposterous tenuous nonsensical implausible laughable tired boring creative questionable fishy shoddy dumb pitiful unbelievable bogus hilarious confusing valid good reasonable plausible dishonest rubbish crummy sketchy",
-  "no": "triangular edible carbonated bilingual nocturnal deciduous ticklish vaccinated"
- },
- "4": {
-  "yes": "angrily sadly quickly furiously reluctantly carelessly slowly begrudgingly regretfully wearily lazily dramatically disgustedly hastily defiantly casually frustratedly bitterly grudgingly unceremoniously calmly gently accidentally immediately eventually finally shamefully tiredly somberly gloomily happily nonchalantly violently aggressively silently haphazardly wistfully mournfully resentfully",
-  "no": "biologically northward annually internationally geologically nutritionally overseas"
- },
- "5": {
-  "yes": "fear panic terror joy excitement dread horror confusion anxiety silence chaos hysteria euphoria relief darkness shock adrenaline bliss ecstasy elation despair energy awe happiness sadness anger rage disbelief bewilderment nostalgia exhilaration unease apprehension paranoia calm delight love misery foreboding consternation",
-  "no": "sandwich tractor spoon elephant pencil keyboard bicycle trousers"
- },
- "6": {
-  "yes": "ran walked sprinted crawled waddled toddled raced dashed skipped zoomed danced stumbled hopped scurried tiptoed jumped marched bolted darted galloped wobbled tottered scampered strutted stomped trotted pranced paraded flew hurtled rampaged barreled skedaddled frolicked gallivanted careened charged tore shuffled drew scribbled doodled",
-  "no": "believed married divorced owed cooked graduated subscribed purchased"
- },
- "7": {
-  "yes": "uncontrollably violently badly rapidly wildly crazily nervously quickly furiously vigorously erratically frantically slightly visibly noticeably intensely profusely incessantly constantly feverishly manically spasmodically terribly hard fast dramatically aggressively convulsively ferociously involuntarily heavily jitterily tremulously excessively awfully severely horribly continuously mildly anxiously energetically maniacally",
-  "no": "northward politically geologically financially overseas legally nutritionally"
- },
- "8": {
-  "yes": "big large huge giant massive enormous expensive fancy luxurious lavish gigantic opulent extravagant ridiculous gaudy grandiose pretentious colossal tall grand immense small tiny beautiful shiny pristine posh sleek white magnificent humongous elegant ornate monstrous garish modern clean majestic imposing titanic oversized excessive bougie swanky ritzy palatial",
-  "no": "vegetarian illiterate deciduous ticklish bilingual carbonated posthumous"
- },
- "9": {
-  "yes": "small tiny crucial minor important key subtle hidden strange weird odd minute critical vital significant obscure peculiar suspicious curious pivotal little interesting bloody obvious unusual microscopic infinitesimal telling incriminating glaring puzzling bizarre imperceptible intriguing disturbing fascinating specific secret trivial faint",
-  "no": "thirsty deciduous vegetarian ticklish carbonated drowsy bilingual"
- },
- "10": {
-  "yes": "jumped leaped hopped leapt climbed sprang bounded vaulted pounced flew crept snuck sneaked crawled launched catapulted scrambled lunged soared peed vomited puked teleported landed slid slinked slunk clambered shot barfed skidded",
-  "no": "divorced owed believed typed subscribed graduated photocopied"
- },
- "11": {
-  "yes": "calmness calm ease grace joy happiness enthusiasm compassion tact composure kindness empathy indifference glee poise nonchalance confidence bluntness coldness sensitivity cheerfulness honesty optimism delight excitement gentleness eloquence serenity tranquility stoicism detachment levity humor apathy aplomb candor equanimity clarity callousness cheer energy positivity speed frankness",
-  "no": "sandwich lamp bicycle elephant trousers table tractor spoon"
- },
- "12": {
-  "yes": "collapsed broke creaked cracked shook fell crumbled buckled groaned bent snapped trembled sagged swayed crashed shattered gave bowed shuddered wobbled quaked caved moaned splintered crumpled strained quivered sank rattled disintegrated squeaked warped failed imploded held whimpered yielded flexed dipped screamed",
-  "no": "typed subscribed married owed graduated purchased divorced knitted"
- },
- "13": {
-  "yes": "blank confused empty puzzled baffled lost dumbfounded bewildered perplexed flat neutral vacant dead horrified stunned bored clueless terrified shocked emotionless stoic serious stupefied befuddled defeated bemused vacuous mystified panicked expressionless dazed deadpan hopeless calm impassive flabbergasted nonplussed petrified sad angry worried anxious different unreadable indifferent straight numb glazed glassy disgusted",
-  "no": "edible carbonated deciduous triangular downstairs bilingual inflatable"
- },
- "14": {
-  "yes": "quickly magically suddenly skillfully effortlessly secretly slowly mysteriously easily deftly swiftly smoothly cleverly instantly miraculously carefully expertly successfully amazingly dramatically seamlessly gracefully theatrically casually silently nonchalantly astonishingly adroitly flawlessly accidentally playfully abruptly impressively masterfully flamboyantly gleefully confidently finally craftily cunningly surreptitiously",
-  "no": "geographically nutritionally northward geologically annually overseas"
- },
- "15": {
-  "yes": "bad foul rotten gross disgusting horrible putrid rancid nasty terrible stinky strange weird strong pungent awful musty sour moldy funky repulsive rank fetid noxious nauseating vile sickening unpleasant revolting acrid odd stale fishy rotting dank toxic malodorous sweet ghastly faint suspicious potent offensive ungodly cheesy decaying deathly hideous atrocious overpowering",
-  "no": "rectangular married bilingual literate vaccinated punctual unemployed"
- },
- "16": {
-  "yes": "pushed shoved forced fought elbowed made weaved wove bulldozed muscled squeezed worked navigated shouldered smiled charmed walked bullied barged maneuvered snuck wriggled wormed pressed nudged wiggled danced barreled plowed talked waved bribed lied shuffled slithered jostled powered dodged crawled swam finessed shimmied threaded",
-  "no": "believed owed subscribed evaporated graduated resembled"
- },
- "17": {
-  "yes": "chaos disaster mess mayhem misery hell pandemonium havoc mud ruin catastrophe bedlam madness anarchy destruction calamity soup mush garbage insanity carnage torture sadness terror panic horror devastation turmoil shambles darkness slop drama sludge wreckage disarray bliss trash confusion disappointment despair hilarity lunacy",
-  "no": "bicycle spoon elephant sandwich tractor keyboard trousers"
- },
- "18": {
-  "yes": "secretly quickly quietly silently discreetly sneakily stealthily carefully covertly slyly surreptitiously subtly smoothly casually deftly swiftly slowly furtively nonchalantly cautiously inconspicuously clandestinely cunningly skillfully craftily gently nervously effortlessly hastily expertly anxiously calmly seamlessly adroitly coolly hurriedly cleverly just finally suavely mysteriously",
-  "no": "geologically annually nutritionally northward geographically upstairs"
- },
- "19": {
-  "yes": "loud obnoxious annoying shrill boisterous cackling evil hysterical raucous hearty maniacal piercing booming thunderous infectious contagious joyful crazy witchy beautiful sudden nervous cheerful happy wild soft strange weird sinister silly goofy haunting uproarious snorting abrasive deep grating melodious musical bubbly jubilant demonic sharp unhinged uncontrollable creepy sweet giddy guttural gleeful quiet screeching squeaky deafening",
-  "no": "edible rectangular deciduous bilingual vaccinated unemployed inflatable"
- },
- "20": {
-  "yes": "ate grabbed snatched stole took devoured swiped pulled inhaled gobbled yanked licked snagged scarfed swallowed nabbed knocked wolfed consumed chomped pilfered dragged jacked demolished lifted removed munched gulped vacuumed hoovered filched purloined plundered seized ripped snarfed engulfed destroyed pinched obliterated annihilated slurped guzzled ingested dislodged commandeered liberated",
-  "no": "married believed owed wrote divorced subscribed resembled apologized"
- },
- "21": {
-  "yes": "boring long dull tedious monotonous bland dry uninteresting slow tiring mundane drab exhausting dreary soporific lengthy uninspiring lame bad stale lackluster unengaging repetitive tiresome flat unexciting terrible confusing complicated humdrum pedantic insipid vapid quiet soothing relaxing calm draining sleepy soft wearisome banal prosaic stultifying somniferous tranquil hypnotic arduous verbose awful plain unstimulating pointless complex esoteric abstruse",
-  "no": "nocturnal vaccinated deciduous edible married inflatable"
- },
- "22": {
-  "yes": "quickly profusely sincerely immediately nervously sheepishly frantically sadly awkwardly reluctantly hurriedly hastily embarrassingly repeatedly desperately tearfully humbly guiltily fearfully shyly politely never barely remorsefully earnestly honestly begrudgingly timidly shamefully bashfully swiftly grudgingly instantly anxiously contritely ashamedly clumsily finally eventually loudly quietly graciously abjectly vehemently",
-  "no": "geographically northward geologically nutritionally overseas upstairs"
- },
- "23": {
-  "yes": "steep high rocky tall big dangerous huge jagged treacherous massive lonely crumbling windy beautiful precarious craggy towering sheer grassy eroding sharp lofty scenic dark giant mossy vertiginous remote ancient rugged majestic perilous foggy stony isolated windswept desolate barren narrow small unstable precipitous abandoned ominous flat sandy weathered deserted haunted large granite chalky picturesque overgrown",
-  "no": "ticklish sarcastic bilingual carbonated punctual literate vaccinated"
- },
- "24": {
-  "yes": "anger outrage chaos rage uproar fury riots boos fights hate confusion controversy backlash mayhem booing panic violence pandemonium indignation debate conflict frustration disappointment protests excitement commotion disbelief hatred silence drama madness disgust arguments protest jeers tension disapproval outcry animosity hostility turmoil shock anarchy resentment joy discord havoc dismay unrest dissent revolt rioting bedlam displeasure ire wrath vitriol furor",
-  "no": "spoon sandwich bicycle tractor trousers elephant keyboard"
- },
- "25": {
-  "yes": "quickly silently suddenly swiftly quietly stealthily instantly secretly sneakily mysteriously completely magically immediately gracefully smoothly effortlessly almost rapidly soundlessly gradually fully carefully discreetly noiselessly skillfully abruptly speedily covertly surreptitiously nimbly slowly seamlessly miraculously promptly deftly cleverly nonchalantly elegantly masterfully inconspicuously imperceptibly calmly furtively",
-  "no": "nutritionally geologically annually geographically politically alphabetically"
- }
+  "101": { "yes": "shows suggests argues implies conveys believes thinks says writes explains claims warns reveals demonstrates proves states", "no": "runs eats describes tells quickly crown sad portrays" },
+  "102": { "yes": "long endless boring meaningless dull never-ending bleak infinite sad depressing repetitive slow gray", "no": "quickly happy afraid purple delicious joyful excitement" },
+  "103": { "yes": "sadly slowly desperately hopelessly bitterly tiredly constantly wearily quietly simply", "no": "happily sad slow never joyfully" },
+  "104": { "yes": "describes shows portrays presents depicts personifies represents characterizes paints", "no": "says creeps thinks eats argues" },
+  "105": { "yes": "guilt despair sadness depression regret emptiness hopelessness grief misery loneliness", "no": "happiness joy guilty table quickly" },
+  "201": { "yes": "show demonstrate illustrate explain prove reveal highlight describe express convey", "no": "shows demonstration persuade banana persuasive" },
+  "202": { "yes": "kind good great caring generous compassionate noble loving strong selfless thoughtful brave", "no": "cruel bad selfish quickly greedy kindness" },
+  "203": { "yes": "ironically sarcastically cleverly mockingly falsely subtly deliberately repeatedly", "no": "sarcastic loud irony" },
+  "204": { "yes": "irony sarcasm repetition contrast technique tone phrase", "no": "metaphor ironic simile pizza honourable" },
+  "205": { "yes": "undermines destroys breaks weakens damages ruins shakes erodes", "no": "gains builds increases earns undermine" },
+  "301": { "yes": "small little brave strong resilient singing persistent beautiful tough fearless determined", "no": "weak afraid quickly strength" },
+  "302": { "yes": "strength courage comfort joy happiness motivation energy confidence peace resilience", "no": "despair strong resilient sadness" },
+  "303": { "yes": "says states notes emphasizes explains claims mentions admits observes", "no": "tells asks quickly" },
+  "304": { "yes": "show emphasize illustrate demonstrate highlight explain express symbolize represent", "no": "shows feed tiny" },
+  "305": { "yes": "subtly cleverly clearly also gently beautifully implicitly thoughtfully", "no": "subtle cruelly" },
+  "401": { "yes": "gain evoke get earn create build win increase arouse", "no": "demonstrates lose destroy sympathize sympathetic" },
+  "402": { "yes": "lonely sad isolated alone rejected abandoned hurt angry depressed ignored unwanted unloved", "no": "happy loved joyful loneliness" },
+  "403": { "yes": "sadly bitterly ironically angrily sorrowfully dramatically", "no": "happily sad joyfully cheerfully" },
+  "404": { "yes": "comparison allusion metaphor reference description contrast image", "no": "illusion onomatopoeia pizza cruel" },
+  "405": { "yes": "emphasizes shows intensifies highlights increases deepens describes expresses amplifies", "no": "heals eases reduces painful" },
+  "501": { "yes": "represent symbolize show explore illustrate describe explain portray", "no": "walk choose shows chooses" },
+  "502": { "yes": "unsure uncertain regretful sad doubtful conflicted confused ambivalent bad guilty torn", "no": "certain happy confident regret" },
+  "503": { "yes": "sadly reluctantly honestly quietly regretfully finally openly nostalgically", "no": "sad cheerfully" },
+  "504": { "yes": "ambiguity uncertainty mystery confusion contrast tension doubt", "no": "certainty clarity truth answer ambiguous" },
+  "505": { "yes": "suggests shows implies believes thinks explains reveals hints argues", "no": "tells describes wonder choice" },
+  "601": { "yes": "mocks criticizes ridicules describes hates judges satirizes condemns", "no": "praises admires loves worships king" },
+  "602": { "yes": "ironic empty silly foolish meaningless hollow ridiculous sad pathetic arrogant", "no": "powerful true quickly irony" },
+  "603": { "yes": "arrogantly proudly boldly angrily loudly confidently", "no": "politely kindly humbly proud" },
+  "604": { "yes": "irony message meaning point lesson contrast moral", "no": "ironic sand clear" },
+  "605": { "yes": "shows symbolizes illustrates demonstrates represents reveals emphasizes proves", "no": "eats sings show sandy" },
+  "701": { "yes": "show symbolize represent illustrate explain demonstrate reveal express", "no": "water shows plant dangerous" },
+  "702": { "yes": "hidden silent suppressed unspoken secret buried bottled unexpressed", "no": "spoken expressed happy silence" },
+  "703": { "yes": "feeds nurtures waters grows hides nourishes", "no": "kills forgets water sadly" },
+  "704": { "yes": "symbol representation reminder result metaphor sign reflection product", "no": "symbolize red" },
+  "705": { "yes": "strangely secretly very truly cruelly disturbingly darkly genuinely", "no": "never glad" },
+  "801": { "yes": "shows suggests argues believes warns explains implies says teaches", "no": "describes tells greed lonely" },
+  "802": { "yes": "greed selfishness cruelty anger coldness bitterness attitude personality", "no": "kindness generosity greedy selfish" },
+  "803": { "yes": "clever powerful strong creative vivid funny beautiful interesting good descriptive", "no": "metaphor quickly" },
+  "804": { "yes": "represents symbolizes resembles reflects mirrors shows", "no": "breaks opens builds protects" },
+  "805": { "yes": "carefully selfishly greedily jealously always constantly closely fiercely", "no": "generously carelessly jealous" },
+  "901": { "yes": "criticizes mocks describes portrays satirizes shows creates presents", "no": "praises admires marries mock" },
+  "902": { "yes": "money status wealth power security reputation class property", "no": "love rich wealthy happiness" },
+  "903": { "yes": "ironically sarcastically humorously jokingly mockingly cleverly playfully", "no": "ironic funny truthful sadness" },
+  "904": { "yes": "strange funny rude cold satirical cruel disrespectful offensive insulting", "no": "romantic respectful quickly property" },
+  "905": { "yes": "criticizes shows reveals highlights explains emphasizes exposes describes", "no": "laughs praises jokingly criticize" },
+  "1001": { "yes": "challenges rejects criticizes opposes questions attacks disputes hates", "no": "supports accepts loves challenge" },
+  "1002": { "yes": "brave confident strong bold courageous smart determined fearless", "no": "weak shy afraid bravery" },
+  "1003": { "yes": "boldly bravely angrily directly confidently bluntly rhetorically passionately", "no": "shyly bold happily" },
+  "1004": { "yes": "honesty courage bravery confidence boldness strength question anger", "no": "brave shyness fear silence" },
+  "1005": { "yes": "show emphasize prove demonstrate express highlight stress", "no": "shows repeats deny equal" },
+  "1101": { "yes": "portrays describes presents depicts sees uses shows characterizes", "no": "says argues escapes portray" },
+  "1102": { "yes": "impossible unrealistic hopeless dead unattainable pointless foolish useless over", "no": "possible true easy hope" },
+  "1103": { "yes": "sadly poetically metaphorically thoughtfully beautifully wisely", "no": "poetic happily metaphor" },
+  "1104": { "yes": "power force strength speed momentum energy", "no": "weakness powerful strong boat" },
+  "1105": { "yes": "emphasizes shows intensifies describes highlights increases prolongs", "no": "ends stops reduces endless" },
+  "1201": { "yes": "argues believes shows says explains claims states proves insists emphasizes", "no": "describes tells denies freedom" },
+  "1202": { "yes": "determined brave motivated strong passionate dedicated stubborn persistent", "no": "weak lazy afraid determination" },
+  "1203": { "yes": "motivation courage strength determination confidence power drive inspiration", "no": "motivated fear laziness brave" },
+  "1204": { "yes": "cleverly successfully bravely secretly deliberately quickly cunningly", "no": "clever accidentally" },
+  "1205": { "yes": "weakens reduces breaks destroys undermines diminishes challenges", "no": "strengthens increases builds weaken" },
+  "1301": { "yes": "mocks criticizes ridicules satirizes describes portrays", "no": "praises loves says mock" },
+  "1302": { "yes": "rude mean impatient harsh cold angry unfriendly condescending dismissive", "no": "polite kind friendly rudely" },
+  "1303": { "yes": "rudely angrily sternly harshly loudly impatiently coldly", "no": "politely kindly gently rude" },
+  "1304": { "yes": "fear anxiety respect shyness insecurity nervousness politeness discomfort", "no": "confidence bravery nervous rudeness" },
+  "1305": { "yes": "show demonstrate illustrate highlight express explain emphasize", "no": "shows confuse adult quickly" },
+  "1401": { "yes": "metaphor symbol representation comparison example", "no": "simile symbolize ship onomatopoeia" },
+  "1402": { "yes": "symbolizes represents signifies marks shows means signals", "no": "prevents starts says symbolize" },
+  "1403": { "yes": "sadly desperately loudly emotionally painfully helplessly mournfully", "no": "happily calmly joyfully sad" },
+  "1404": { "yes": "emphasizes shows highlights expresses intensifies conveys demonstrates", "no": "hides reduces calms repetition" },
+  "1405": { "yes": "painful tragic sad heartbreaking devastating unbearable depressing", "no": "happy joyful painfully tragedy" },
+  "1501": { "yes": "create build increase establish show evoke generate", "no": "creates reduce release nervous" },
+  "1502": { "yes": "crazy insane nervous mad anxious paranoid unstable", "no": "calm peaceful sane insanity" },
+  "1503": { "yes": "nervously honestly openly repeatedly anxiously obsessively", "no": "calmly quietly nervous" },
+  "1504": { "yes": "rhythm sound pace feeling flow tone", "no": "rhythmic metaphor gasping table" },
+  "1505": { "yes": "shows suggests implies reveals proves indicates demonstrates", "no": "tells hides heals show" }
 }

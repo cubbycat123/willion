@@ -1,0 +1,189 @@
+# Adverbs. The groups have no categories: each sentence takes the groups that fit it and sorts them. See build_words.py
+
+[sad]
+fits: sadly mournfully sorrowfully despairingly dejectedly despondently miserably unhappily gloomily glumly somberly dolefully forlornly disconsolately morosely dismally wretchedly tearfully tragically regretfully ruefully wistfully plaintively piteously pitifully brokenly heavily grievously desolately inconsolably hopelessly bleakly grimly joylessly lugubriously woefully painfully depressingly melancholically dispiritedly crestfallenly sullenly heartbrokenly
+
+[angry]
+fits: angrily furiously irately indignantly resentfully bitterly crossly heatedly hotly testily irritably hatefully spitefully vengefully vehemently scornfully madly wrathfully
+
+[quiet]
+fits: quietly softly silently gently faintly
+
+[tired]
+fits: wearily tiredly sleepily listlessly lethargically exhaustedly languidly drowsily dully numbly lifelessly
+
+[slow]
+fits: slowly gradually steadily sluggishly lazily
+
+[again]
+fits: repeatedly constantly continually continuously incessantly relentlessly endlessly ceaselessly persistently compulsively obsessively perpetually unceasingly insistently
+
+[proud]
+fits: proudly arrogantly haughtily boastfully pompously imperiously vainly conceitedly smugly egotistically grandly grandiosely loftily majestically regally superciliously presumptuously self-importantly complacently triumphantly confidently boldly overconfidently cockily immodestly
+
+[honest]
+fits: honestly candidly frankly openly sincerely truthfully earnestly genuinely plainly bluntly directly forthrightly
+
+[clever]
+fits: cleverly skillfully masterfully ingeniously shrewdly cunningly craftily artfully strategically brilliantly expertly adroitly deftly astutely intelligently wisely tactfully smartly resourcefully
+
+[irony]
+fits: ironically sarcastically mockingly sardonically wryly satirically facetiously derisively jokingly humorously playfully wittily teasingly amusingly drolly cheekily mischievously slyly cynically
+
+[writer]
+fits: subtly implicitly indirectly delicately poetically metaphorically figuratively symbolically eloquently poignantly beautifully effectively vividly powerfully movingly artistically lyrically expressively
+
+[meant]
+fits: deliberately intentionally purposely purposefully consciously knowingly pointedly
+
+[brave]
+fits: bravely courageously fearlessly defiantly daringly audaciously heroically valiantly boldly unflinchingly unapologetically
+
+[passion]
+fits: passionately fervently ardently emotionally intensely fiercely zealously fervidly wholeheartedly
+
+[wild]
+fits: desperately frantically anxiously nervously hysterically feverishly breathlessly wildly uncontrollably dramatically manically crazily agitatedly
+
+[rude]
+fits: rudely curtly brusquely abruptly harshly sternly sharply bluntly gruffly coldly impatiently dismissively condescendingly scornfully contemptuously disdainfully strictly severely impolitely meanly patronizingly disrespectfully
+
+[103]
+perfect: wearily bleakly despairingly hopelessly listlessly grimly dejectedly mournfully despondently
+strong: numbly bitterly solemnly monotonously resignedly mechanically obsessively compulsively insistently half-heartedly
+fits: @sad @tired @slow @quiet
+fits: desperately blankly flatly emptily pessimistically cynically fatalistically stoically gravely nihilistically pensively darkly dramatically poetically deliberately intentionally purposely purposefully emotionally tonelessly robotically automatically indifferently apathetically hollowly weakly coldly seriously calmly helplessly reflectively ominously hauntingly rhythmically emphatically madly dispassionately absently absentmindedly mindlessly dryly merely poignantly pathetically soberly chillingly knowingly nonchalantly idly pointedly consciously willfully distractedly disappointedly
+basic: simply even just actually literally clearly really then always finally constantly continuously
+unfit: angrily loudly nervously anxiously fearfully boldly proudly hysterically frantically frustratedly lazily strangely annoyingly impatiently passionately sarcastically ironically secretly confusedly carefully gently cleverly furiously confidently aggressively fiercely wildly peacefully softly smartly suddenly longingly wryly regrettably unknowingly unintentionally inadvertently determinedly hesitantly mockingly disturbingly uneasily
+unfit r: repeatedly again twice
+no: happily excitedly cheerfully joyfully hopefully never rarely merrily eagerly quickly contently
+
+[203]
+perfect: ironically pointedly deliberately mockingly slyly shrewdly sardonically subtly wryly
+strong: sarcastically repeatedly insincerely strategically tongue-in-cheek light-heartedly
+fits: @irony @clever @meant @again
+fits: insincerely strategically tactically rhetorically hypocritically satirically bitterly scornfully contemptuously provocatively disingenuously falsely boldly confidently cautiously carefully openly publicly loudly calmly coolly quietly politely bravely daringly fearlessly indirectly implicitly tauntingly wickedly deviously deceptively manipulatively treacherously maliciously underhandedly rhetorically dramatically suggestively dryly coldly sneakily secretly courageously persuasively misleadingly blatantly bluntly grimly eloquently nonchalantly superbly elegantly memorably tellingly smilingly smugly willfully delicately charmingly
+basic: always often still again also even simply actually just then clearly suddenly quickly purposely obviously strangely only frequently indeed certainly definitely usually regularly
+unfit: angrily sadly nervously respectfully proudly passionately kindly seriously directly humbly formally courteously furiously hesitantly reluctantly graciously emotionally confusedly shamefully invariably routinely occasionally sometimes personally arrogantly merely compellingly admittedly apparently intriguingly poignantly unconsciously
+unfit r: immediately instantly later soon next
+no: honestly sincerely genuinely truly truthfully really accidentally mistakenly happily never rarely lovingly unintentionally unknowingly frankly
+
+[305]
+perfect: subtly implicitly delicately eloquently poetically metaphorically persuasively poignantly thoughtfully
+strong: gently indirectly tenderly light-heartedly
+fits: @writer
+fits: gently indirectly tenderly optimistically cleverly skillfully artfully masterfully wisely warmly quietly softly powerfully effectively boldly modestly humbly confidently profoundly insightfully touchingly gracefully ingeniously creatively imaginatively lovingly sweetly calmly convincingly tactfully deftly elegantly sincerely honestly earnestly passionately movingly lightly simply kindly philosophically perceptively discreetly quietly unobtrusively sensitively encouragingly reassuringly comfortingly inspiringly aptly charmingly playfully whimsically sympathetically compassionately compellingly brilliantly superbly expertly deeply succinctly wonderfully fervently engagingly exquisitely candidly tastefully wittily memorably smartly meticulously intricately humorously politely silently enthusiastically
+basic: also clearly strongly even really simply actually always then often just truly basically definitely repeatedly obviously again finally firmly later perhaps indeed sometimes certainly
+unfit: explicitly sadly secretly happily joyfully cheerfully bravely suddenly quickly slowly carefully seriously literally generously gratefully proudly briefly vaguely angrily falsely nervously ironically emotionally constantly excitedly personally painstakingly
+unfit r: hopefully freely
+no: never rarely wrongly accidentally hopelessly rudely directly openly loudly
+
+[403]
+perfect: bitterly resentfully mournfully sorrowfully despairingly dejectedly accusingly indignantly forlornly
+strong: tragically miserably regretfully shamefully metaphorically
+fits: @sad @angry
+fits: tragically shamefully guiltily metaphorically poetically symbolically ironically dramatically eloquently hopelessly desperately reproachfully self-pityingly pitifully humbly solemnly gravely emotionally painfully passionately plaintively helplessly pleadingly imploringly wearily quietly loudly softly openly honestly sincerely cynically figuratively sarcastically powerfully pointedly ruefully wistfully accusatorily defiantly coldly grimly seriously dramatically vengefully theatrically self-deprecatingly weakly darkly boldly sullenly earnestly continually emphatically soberly pathetically movingly disappointedly poignantly longingly shakily wryly dryly
+basic: constantly often always still even also now again simply actually repeatedly then clearly suddenly later just frequently finally sometimes indeed usually regularly
+unfit: strangely nervously falsely wrongly arrogantly calmly fearfully shyly directly kindly secretly confidently politely slowly quickly ashamedly surprisingly anxiously bravely gently reluctantly jealously mistakenly foolishly modestly harshly occasionally jokingly mockingly merely nonchalantly absently silently hesitantly questioningly coolly routinely personally
+no: happily proudly cheerfully joyfully excitedly gladly never rarely boastfully humorously
+
+[503]
+perfect: candidly wistfully ruefully reluctantly nostalgically pensively resignedly humbly hesitantly
+strong: regretfully frankly wryly sheepishly half-heartedly self-consciously
+fits: @sad @honest
+fits: regretfully frankly wryly sheepishly truthfully humbly modestly grudgingly shyly calmly softly quietly gently thoughtfully wearily tiredly ironically playfully slyly bashfully awkwardly guiltily reflectively meditatively philosophically poetically solemnly emotionally freely readily willingly seriously tentatively unwillingly begrudgingly embarrassedly shamefacedly cautiously contritely remorsefully apologetically uncertainly doubtfully nervously carefully slowly thoughtfully serenely simply ultimately poignantly dryly drily eloquently
+basic: finally also already even clearly simply actually now later then really still just eventually obviously probably definitely certainly surely indeed truly undoubtedly
+unfit: angrily loudly suddenly boldly quickly bravely confidently sarcastically immediately secretly bitterly strongly subtly gladly directly always often indirectly repeatedly constantly deliberately eagerly painfully dramatically desperately passionately hopefully anxiously merely personally regrettably
+no: never falsely accidentally rarely furiously proudly happily cheerfully excitedly
+
+[603]
+perfect: arrogantly haughtily boastfully pompously imperiously scornfully contemptuously disdainfully commandingly
+strong: boldly triumphantly mockingly
+fits: @proud
+fits: boldly mockingly tauntingly authoritatively domineeringly tyrannically triumphantly coldly harshly sternly aggressively fiercely forcefully powerfully loudly angrily strongly directly foolishly narcissistically ironically shamelessly threateningly menacingly cruelly ruthlessly brazenly audaciously dramatically defiantly condescendingly vaingloriously bombastically grandiloquently autocratically dictatorially bossily rudely firmly strictly coolly sarcastically gloatingly thunderously mercilessly smugly bluntly patronizingly superciliously ambitiously pointedly vehemently emphatically savagely ferociously blatantly unashamedly gleefully insultingly rashly disrespectfully daringly brutally viciously
+basic: even simply still clearly openly always often then once actually literally publicly constantly repeatedly also finally basically certainly indeed
+unfit: desperately bitterly seriously passionately sadly calmly bravely furiously quietly wisely slowly suddenly quickly jealously cleverly selfishly grimly majestically deliberately secretly nervously madly softly greedily hopelessly ominously darkly intentionally relentlessly violently cheekily slyly personally smilingly
+no: humbly politely kindly modestly gently shyly never rarely nicely respectfully fairly generously
+
+[705]
+perfect: disturbingly chillingly shamelessly unsettlingly callously eerily perversely remorselessly alarmingly
+strong: frighteningly surprisingly shockingly
+fits: strangely weirdly coldly cruelly openly quietly secretly darkly surprisingly shockingly horribly wickedly creepily scarily
+fits: disconcertingly alarmingly frighteningly horrifyingly terrifyingly genuinely sadistically maliciously unashamedly unapologetically heartlessly oddly ironically viciously vengefully triumphantly morbidly ruthlessly mercilessly pitilessly brazenly sickeningly bizarrely unnervingly ominously troublingly monstrously inhumanly smugly unnaturally undeniably uncannily bitterly spitefully savagely wrongly paradoxically immorally hatefully evilly satisfyingly appallingly blatantly unrepentantly gruesomely unexpectedly grimly psychotically maniacally ghoulishly silently absolutely startlingly astonishingly utterly remarkably worryingly unbelievably horrifically immensely strikingly exceedingly astoundingly unimaginably extraordinarily frightfully inexplicably dreadfully exceptionally outrageously disgustingly insanely undoubtedly unabashedly hideously absurdly grotesquely hauntingly evidently
+basic p: very really so truly too quite extremely actually completely totally simply just even now definitely only absolutely incredibly deeply fully always still suddenly finally clearly obviously certainly rather pretty also then highly somewhat entirely particularly especially fairly
+unfit: sadly happily awfully terribly calmly guiltily nervously angrily unusually madly wildly greatly amazingly wonderfully honestly passively briefly selfishly joyfully peacefully proudly slightly almost perfectly unhealthily falsely sarcastically foolishly devastatingly heartbreakingly depressingly painfully terrifically seemingly ridiculously
+no: never not hardly rarely scarcely barely
+
+[805]
+perfect: obsessively jealously vigilantly possessively zealously compulsively fiercely watchfully meticulously
+strong: selfishly relentlessly
+fits: @again
+fits: selfishly carefully greedily closely strongly safely secretly tightly heavily cautiously anxiously nervously desperately proudly aggressively lovingly coldly quietly angrily madly bravely seriously strictly
+fits: diligently ferociously protectively stingily avariciously covetously attentively tirelessly faithfully devotedly bitterly suspiciously warily scrupulously religiously devoutly frantically fanatically mistrustfully distrustfully parsimoniously sedulously assiduously resolutely sternly savagely rigidly loyally feverishly intensely passionately painstakingly alertly cunningly furtively grimly solemnly rabidly ruthlessly meanly cruelly callously unnecessarily overprotectively dutifully viciously unceasingly guardedly invariably doggedly fervently steadfastly staunchly ardently vehemently conscientiously determinedly skillfully skilfully
+basic: always still constantly often well even only simply just daily clearly indeed surely certainly definitely
+unfit: hungrily happily foolishly patiently calmly sadly slowly quickly loudly physically personally hardly successfully silently alone actively hatefully arrogantly rudely violently stubbornly wisely valiantly courageously thoughtfully pointedly earnestly honestly
+no: never rarely lazily carelessly loosely generously selflessly
+
+[903]
+perfect: ironically wryly playfully satirically mockingly wittily sardonically humorously slyly
+strong: sarcastically teasingly knowingly
+fits: @irony
+fits: teasingly knowingly critically subtly amusedly lightly jokingly cleverly falsely boldly confidently openly publicly exaggeratedly hyperbolically grandly skillfully shrewdly comically lightheartedly light-heartedly archly pointedly deliberately tauntingly derisively scathingly acerbically provocatively rhetorically dryly bluntly astutely artfully ingeniously scornfully impishly critically tongue-in-cheek sharply misleadingly dramatically absurdly smartly brilliantly caustically disparagingly sneakily hilariously acidly delightfully smilingly engagingly ruefully poetically sagely charmingly innocently deftly intentionally memorably eloquently purposefully smugly cunningly purposely tellingly superbly elegantly masterfully expertly marvelously entertainingly drily
+basic: simply also even clearly just actually strangely always often basically then funnily still literally indeed certainly definitely
+unfit: proudly sadly directly loudly wrongly mistakenly confusingly formally secretly calmly boastfully rudely indirectly politely suddenly foolishly quickly passionately carefully coldly bitterly strongly metaphorically harshly pompously implicitly merely oddly curiously interestingly ludicrously touchingly poignantly grimly flatly
+no: seriously honestly sincerely truthfully genuinely truly earnestly accidentally never hopelessly unintentionally angrily
+
+[1003]
+perfect: defiantly indignantly passionately fearlessly bluntly assertively vehemently rhetorically pointedly
+strong: boldly bitterly courageously
+fits: @angry @brave @passion
+fits: boldly directly bravely loudly openly honestly sadly desperately tearfully confidently candidly frankly forthrightly sharply heatedly dramatically painfully daringly audaciously proudly earnestly sincerely seriously strongly forcefully emotionally sternly resolutely unapologetically brazenly outspokenly unflinchingly challengingly accusingly reproachfully hotly agitatedly emphatically imploringly pleadingly insistently aggressively spiritedly intensely powerfully firmly sarcastically provocatively desperately determinedly coldly frustratedly wholeheartedly straightforwardly poignantly eloquently critically plainly flatly questioningly genuinely grimly succinctly adamantly steadfastly movingly doggedly poetically staunchly truthfully dryly wryly compellingly
+basic: finally suddenly even simply clearly then also actually really just quickly immediately again eventually indeed certainly definitely
+unfit: calmly quietly rudely politely curiously nervously coolly anxiously softly gently hopefully slowly carefully constantly repeatedly secretly innocently kindly jokingly often hesitantly playfully patiently fearfully arrogantly sheepishly doubtfully ironically casually obviously wittily mockingly cheekily humorously incessantly persuasively tiredly nobly
+no: shyly timidly happily cheerfully never meekly obediently rarely joyfully excitedly submissively
+
+[1103]
+perfect: metaphorically poetically wistfully poignantly eloquently pensively philosophically vividly aptly
+strong: symbolically figuratively pessimistically
+fits: @writer @sad
+fits: pessimistically figuratively symbolically cynically thoughtfully reflectively memorably creatively imaginatively cleverly accurately brilliantly bleakly darkly solemnly famously wisely insightfully profoundly perceptively gracefully elegantly nostalgically ominously astutely succinctly convincingly skillfully masterfully negatively dramatically emotionally hauntingly simply honestly perfectly gently meaningfully interestingly quietly evocatively resignedly picturesquely fatalistically allegorically intelligently ingeniously cleverly artfully compellingly lovingly candidly dryly engagingly sensitively wryly longingly deftly wearily superbly intriguingly shrewdly exquisitely expertly touchingly concisely tellingly wonderfully
+basic: often simply clearly also even always finally really just actually repeatedly basically correctly frequently now then sometimes usually certainly definitely indeed truly
+unfit: proudly directly boldly ironically strangely angrily briefly loudly confidently harshly openly critically falsely calmly seriously carefully vaguely strongly confusingly mockingly sarcastically similarly passionately nervously bitterly exactly suddenly metaphysically wittily humorously meticulously intricately worriedly tiredly smugly
+no: literally never rarely cheerfully accidentally joyfully excitedly happily
+
+[1204]
+perfect: defiantly shrewdly ingeniously deliberately strategically masterfully astutely triumphantly audaciously
+strong: skillfully resolutely boldly courageously single-mindedly self-confidently
+fits: @clever @brave @meant
+fits: skillfully successfully quickly slowly secretly quietly proudly boldly passionately eagerly patiently rebelliously heroically effectively determinedly gradually ironically creatively powerfully brilliantly wisely tenaciously persistently resourcefully inspiringly stubbornly confidently silently steadily intelligently carefully smartly completely wittily independently single-handedly inventively willfully decisively purposely relentlessly diligently cunningly tactically subversively adroitly thoughtfully imaginatively bravely consciously remarkably admirably swiftly perceptively methodically insightfully opportunistically inspirationally ambitiously ultimately subtly doggedly tirelessly steadfastly painstakingly nobly meticulously magnificently superbly slyly progressively elegantly rapidly systematically wonderfully studiously impressively splendidly capably efficiently prudently deftly expertly
+basic: finally then eventually even immediately simply also actually suddenly soon instantly just now later clearly basically really already incredibly certainly definitely sometimes usually
+unfit: easily angrily happily sadly directly perfectly literally strangely openly dangerously nervously magically selfishly desperately beautifully seriously strongly calmly naturally bitterly honestly loudly ironically surprisingly automatically hopefully amazingly fully aggressively
+no: accidentally never unintentionally unknowingly rarely lazily foolishly hopelessly obediently selflessly unwittingly inadvertently
+
+[1303]
+perfect: sternly curtly accusingly brusquely dismissively condescendingly contemptuously imperiously irritably
+strong: harshly sharply abruptly impatiently cold-heartedly matter-of-factly
+fits: @rude @angry
+fits: harshly sharply angrily loudly coldly strictly seriously aggressively demandingly authoritatively commandingly firmly haughtily arrogantly gruffly crossly severely judgmentally patronizingly disapprovingly critically forcefully disdainfully insultingly scornfully snappishly tersely grumpily fiercely accusatorily furiously testily superciliously peremptorily threateningly icily hostilely frostily unkindly annoyingly meanly bossily intimidatingly tactlessly snobbishly directly strongly unsympathetically reproachfully mockingly huffily petulantly insensitively frustratedly gravely snidely pointedly emphatically menacingly flatly grimly adamantly coolly ferociously skeptically frankly
+basic: suddenly simply immediately quickly then just even also finally actually clearly again basically instantly certainly definitely indeed sometimes
+unfit: slowly lazily sleepily languidly calmly strangely confusingly quietly boldly openly sarcastically surprisingly sadly secretly nervously honestly curiously proudly unfairly constantly mysteriously always confidently furtively wisely repeatedly randomly jokingly emotionally tiredly wrongly questioningly dryly nonchalantly hesitantly irritatingly childishly cheekily violently distractedly
+no: politely kindly gently nicely lovingly happily never cheerfully respectfully warmly patiently friendly softly encouragingly excitedly
+
+[1403]
+perfect: despairingly mournfully inconsolably sorrowfully tearfully desperately helplessly frantically woefully
+strong: passionately bitterly
+fits: @sad @wild @passion
+fits: bitterly loudly painfully helplessly agonizingly emotionally repeatedly miserably hysterically uncontrollably dramatically brokenly wildly brokenheartedly heartrendingly pitifully shakily softly quietly hoarsely weakly traumatically piercingly intensely fearfully poignantly movingly disbelievingly angrily heartbreakingly pathetically longingly earnestly touchingly vehemently maniacally wearily dreadfully
+basic: suddenly immediately instantly then finally even simply just again quickly out really openly eventually certainly definitely
+unfit: nervously slowly silently angrily gently honestly seriously furiously ironically metaphorically poetically deeply strongly heavily shockingly constantly surprisingly boldly secretly continuously lovingly anxiously endlessly always often bravely quietly softly chillingly guiltily tiredly soberly compellingly disappointedly hesitantly
+no: happily joyfully cheerfully excitedly proudly triumphantly gladly merrily never playfully rarely calmly
+
+[1503]
+perfect: frantically obsessively breathlessly feverishly insistently emphatically compulsively hysterically agitatedly
+strong: anxiously candidly repeatedly constantly self-consciously
+fits: @wild @honest
+fits: anxiously honestly openly strangely clearly eagerly excitedly defensively unashamedly dramatically vividly accurately truthfully readily freely proudly quickly loudly suspiciously manically maniacally intensely desperately urgently erratically fearfully crazily weirdly insanely madly worriedly neurotically frenziedly emotionally passionately shakily uneasily tensely candidly impatiently hastily rapidly hurriedly forcefully exaggeratedly disturbingly strongly admittedly incessantly continually pointedly vehemently warily eerily fervently unequivocally frequently
+basic: often always even simply actually also still again just really immediately now clearly then definitely literally truly suddenly first usually sometimes indeed certainly
+unfit: sadly seriously slowly secretly guiltily carefully correctly ironically falsely bravely confidently politely angrily mistakenly surprisingly reluctantly shyly coldly humbly darkly boldly painfully perfectly metaphorically softly sarcastically obviously casually occasionally undoubtedly hesitantly uncertainly eloquently vaguely shockingly wearily timidly flatly distractedly
+unfit r: nervously dreadfully very
+no: calmly peacefully happily serenely never rarely cheerfully joyfully patiently coolly relaxedly quietly

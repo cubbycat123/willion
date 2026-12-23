@@ -109,7 +109,10 @@ h1 { font-weight: 500; font-size: calc(100cqw / var(--ems, 4.8)); line-height: 1
 #round.fresh .timer i { animation: wind .5s cubic-bezier(.2, .8, .2, 1); }
 @keyframes wind { from { transform: scaleX(0); } }
 .top { flex: none; display: flex; align-items: center; gap: 4px; height: 50px; padding: 0 16px 0 8px; font-weight: 500; font-size: 15px; }
-.roundNo { flex: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 0 12px; line-height: 1.2; }
+.where { flex: 1; min-width: 0; line-height: 1.24; }
+.where .text { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 400; color: var(--soft); }
+.where .part { display: flex; align-items: center; gap: 10px; }
+.where b { font-weight: inherit; }
 .pips { display: inline-flex; gap: 4px; }
 .pips i { width: 12px; height: 12px; border-radius: 50%; background: var(--field, var(--tint)); box-shadow: inset 0 0 0 1px var(--line); }
 .pips i[class] { box-shadow: none; }
@@ -120,6 +123,7 @@ h1 { font-weight: 500; font-size: calc(100cqw / var(--ems, 4.8)); line-height: 1
 .secs.beat { animation: beat .32s ease-out; }
 @keyframes beat { from { transform: scale(1.35); } }
 #answer { width: 100%; max-width: 940px; margin: 0 auto; padding: 6px 20px 14px; }
+.before { margin-bottom: 14px; font-size: 16px; line-height: 1.45; color: var(--soft); text-wrap: pretty; }
 .kindOf { font-size: 15px; line-height: 1.3; color: var(--soft); }
 .kindOf .pos { margin-right: 6px; }
 .pos { display: inline-block; color: var(--ink); padding: 4px 12px 5px; border: 1px solid var(--ink); border-radius: var(--pill); font-weight: 500; font-size: 14px; line-height: 1.3; }
@@ -194,7 +198,7 @@ h1 { font-weight: 500; font-size: calc(100cqw / var(--ems, 4.8)); line-height: 1
 .inner { overflow: auto; min-height: 0; }
 .quote { outline: 0; font-weight: 500; font-size: 22px; line-height: 1.22; letter-spacing: -.028em; text-wrap: balance; }
 .finished { margin-top: 8px; font-size: 16px; line-height: 1.42; color: var(--soft); text-wrap: pretty; }
-.finished b, .recap b { font-weight: 600; color: var(--ink); }
+.finished b, .before b, .recap b { font-weight: 600; color: var(--ink); }
 .note { margin-top: 6px; font-size: 15px; line-height: 1.35; font-weight: 500; }
 .gloss { font-size: 16px; line-height: 1.35; text-wrap: pretty; }
 .gloss b { font-weight: 600; margin-right: 3px; }
@@ -234,12 +238,15 @@ h1 { font-weight: 500; font-size: calc(100cqw / var(--ems, 4.8)); line-height: 1
 .verdict .lock { margin-top: 16px; font-size: clamp(40px, 12.4vw, 76px); }
 .quip { max-width: 34ch; margin-top: 12px; font-size: 17px; line-height: 1.4; text-wrap: pretty; }
 .sheet { padding: 0 20px; }
+.para { padding: 20px 0 18px; border-bottom: 1px solid var(--line); font-size: 18px; line-height: 1.62; text-wrap: pretty; }
+.para b { padding: .08em .46em .14em; border-radius: var(--pill); background: var(--field); color: var(--on); font-weight: 600; white-space: nowrap; }
 .recap li { display: grid; grid-template-columns: 40px 1fr; gap: 0 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
 .recap li > * { grid-column: 2; }
 .recap .tile { grid-area: 1 / 1 / 4; width: 40px; height: 40px; }
 .recap p { font-size: 16px; line-height: 1.38; color: var(--soft); text-wrap: pretty; }
 .recap .got { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 3px; color: var(--ink); font-weight: 500; font-size: 21px; line-height: 1.2; letter-spacing: -.03em; }
 .recap .got b { font-weight: inherit; }
+.recap .got .none { color: var(--soft); }
 .recap .learn { margin-top: 4px; }
 .gap { display: inline-block; width: 3.4em; border-bottom: 1.5px solid currentColor; line-height: 1; }
 .notes { display: flex; flex-wrap: wrap; gap: 2px 18px; padding: 14px 0; font-size: 15px; color: var(--soft); }
@@ -295,7 +302,7 @@ dialog .got .n { font-weight: 500; font-size: 15px; letter-spacing: 0; }
   .plate { padding: clamp(12px, 5vh - 10px, 30px) 44px 0; }
   h1 { font-size: min(100cqw / var(--ems, 4.8), 20vh); }
   .front { padding: clamp(10px, 2.5vh, 20px) 44px clamp(16px, 8vh - 20px, 44px); gap: clamp(12px, 5vh - 14px, 26px); }
-  .pitch { max-width: 17ch; font-size: max(24px, min(max(32px, 3.3vw), 5.3vh, 48px)); line-height: 1.14; }
+  .pitch { max-width: 25ch; font-size: max(24px, min(max(32px, 3.3vw), 5.3vh, 48px)); line-height: 1.14; }
   .front .actions, .front .stats { max-width: 440px; } .tonight { text-align: left; }
   .demo { left: 48px; right: 60px; top: clamp(28px, 6vh, 48px); font-size: clamp(36px, min(5vw, 8.2vh), 78px); line-height: 1.12; }
   .poster .lock { left: 48px; bottom: 44px; font-size: clamp(64px, 14cqw, 136px); }

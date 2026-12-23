@@ -1,0 +1,275 @@
+# Verbs, always in the plain form. The builder adds "-s" for the sentences that need it. How these files work: see build_words.py
+
+# What an author (or a speaker) does before "that"
+[says-that]
+strong: indicate emphasize stress highlight underscore underline state claim hint propose declare establish confirm insist note observe remark acknowledge recognize concede communicate signal announce proclaim conclude reason reiterate expose disclose uncover reflect perceive maintain assert affirm contend posit theorize speculate convey imply suggest insinuate argue warn caution reveal demonstrate illustrate clarify comment mention articulate reinforce attest testify hold sense discover echo
+basic: show say prove explain think believe feel know write mean see find understand realize notice teach repeat add agree admit express reckon
+niche: aver avow opine postulate evidence allege surmise intimate hypothesize profess corroborate substantiate expound
+unfit: remember predict foretell foreshadow anticipate expect suspect suppose assume presume imagine guess hope wish fear dream pretend promise swear vow complain decide forget joke worry hear judge figure determine advise recommend boast brag exclaim whisper shout preach verify validate guarantee ensure identify recall regret lament dictate report learn consider foresee
+no next: describe portray depict present symbolize represent criticize mock challenge analyze examine explore discuss question evoke create use make give define characterize personify compare contrast embody exemplify satirize ridicule condemn display exhibit support promote justify introduce address reference cite quote summarize voice capture mirror intensify amplify deepen magnify heighten build develop interpret signify connote denote elucidate explicate paint picture draw dramatize showcase outline narrate detail denounce critique refute reject oppose
+no who: tell inform convince persuade remind assure notify educate
+
+# What a text does before "how"
+[shows-how]
+strong: reveal demonstrate illustrate highlight emphasize stress underscore underline convey expose explore examine express portray depict capture showcase exemplify display clarify communicate uncover indicate establish confirm dramatize symbolize represent suggest signify reflect present analyze disclose exhibit elucidate outline articulate accentuate evoke embody mirror echo encapsulate epitomize characterize unmask unveil acknowledge note observe mention reinforce signal imply introduce identify reiterate
+basic: show explain prove teach describe discuss say picture paint tell remember mean
+niche: evince explicate delineate expound evidence betoken
+unfit: understand see learn discover question measure test study notice define imagine consider investigate compare predict decide guess know hear find interpret evaluate recognize appreciate comprehend discern summarize visualize realize verify
+no next: argue claim insist assert contend maintain affirm declare believe think feel suppose assume conclude warn posit propose state agree hope infer
+
+# What an image, a word or a scene does to a thing or a feeling
+no who: inform convince persuade assure notify educate
+[shows-thing]
+strong: reveal demonstrate illustrate highlight emphasize stress underscore underline convey expose express portray depict capture showcase exemplify display communicate uncover indicate dramatize symbolize represent signify reflect present evoke embody mirror echo signal suggest accentuate encapsulate epitomize articulate characterize personify outline exhibit unveil unmask
+
+[101]
+take: says-that
+perfect: reveal imply demonstrate illustrate convey suggest warn argue caution
+unfit: discover
+basic: mention
+
+[801]
+take: says-that
+perfect: warn demonstrate illustrate argue reveal caution convey suggest imply
+strong: preach observe assert
+unfit: discover
+basic: mention
+
+[1201]
+take: says-that
+perfect: argue assert contend demonstrate affirm maintain insist testify emphasize stress
+strong: proclaim declare advocate attest preach discover conclude imply suggest consider
+basic: realize learn mention
+unfit: comment insinuate hint
+
+[505]
+take: says-that
+perfect: suggest imply hint muse reveal insinuate convey acknowledge illustrate
+strong: lament reflect recognize admit concede regret sense whisper warn argue
+unfit: testify proclaim announce declare
+basic: mention
+
+[303]
+take: says-that
+perfect: observe note marvel emphasize stress acknowledge remark recall
+strong: affirm assert insist declare state claim mention reflect confess recount reveal recognize appreciate admit report confirm comment recollect announce reiterate proclaim disclose maintain contend attest testify narrate
+basic: remember say explain notice realize think know
+unfit: imply suggest insinuate hint warn caution argue propose demonstrate illustrate prove show expose uncover discover theorize speculate posit perceive articulate convey indicate signal establish write complain
+niche: relate
+
+[1505]
+take: says-that
+perfect: suggest imply indicate reveal hint signal demonstrate insinuate
+strong: confirm illustrate convey emphasize highlight underscore underline establish expose disclose betray attest corroborate reinforce warn verify testify validate communicate confess
+basic: show prove mean say explain
+niche: evidence evince substantiate denote connote intimate
+unfit: clarify uncover foreshadow note express state echo
+no who: tell inform convince persuade remind assure notify
+no person: argue claim insist assert contend maintain affirm declare believe think feel know suppose assume conclude propose announce proclaim reason observe remark comment mention acknowledge recognize concede admit hold theorize speculate posit write see find learn understand realize notice teach agree remember reckon hope wish fear dream promise swear guess discover perceive sense reflect caution stress articulate reiterate repeat add opine aver avow postulate profess hypothesize surmise allege
+
+[1005]
+take: says-that
+perfect: emphasize stress assert affirm insist demonstrate convey declare illustrate
+strong: reiterate maintain argue confirm establish reinforce highlight underline underscore reveal proclaim state claim contend testify attest imply suggest communicate indicate signal articulate clarify acknowledge verify conclude
+basic: show prove say explain express
+unfit: note observe remark comment mention perceive theorize speculate posit hint insinuate warn caution discover uncover expose disclose propose reason concede recognize reflect think believe feel know see find learn understand realize notice agree admit remember write mean teach repeat add sense hold
+
+[201]
+take: shows-how
+perfect: demonstrate illustrate reveal expose highlight explore examine convey dramatize
+strong: investigate
+basic: test see
+unfit: represent symbolize embody mirror echo mention
+
+[304]
+take: shows-how
+perfect: emphasize illustrate demonstrate highlight reveal convey stress symbolize suggest
+unfit: investigate dramatize analyze examine introduce explore
+basic: measure mention
+
+[1305]
+take: shows-how
+perfect: illustrate demonstrate highlight reveal convey emphasize expose capture portray
+strong: satirize mock ridicule criticize explore parody critique exaggerate
+unfit: symbolize embody echo mention represent
+
+[605]
+take: shows-how
+perfect: illustrate demonstrate reveal emphasize highlight symbolize convey reflect exemplify
+basic: teach say
+unfit: explore examine analyze mention introduce acknowledge note observe identify remember
+no who: tell inform remind convince
+no person: argue claim insist think believe criticize question discuss know see understand notice
+
+[905]
+take: shows-how
+perfect: expose reveal highlight emphasize criticize lament illustrate critique condemn
+strong: demonstrate satirize denounce protest mourn explore mock ridicule scorn sense loathe recognize regret resent deplore ponder
+unfit: symbolize represent embody assess evaluate admit
+basic: complain hate see know understand notice realize mention
+
+[104]
+perfect: personify portray depict characterize present cast represent frame
+strong: paint convey define express reveal render envision treat introduce label identify expose illustrate evoke establish brand reflect conjure visualize construct reimagine recast reframe animate dramatize position humanize villainize
+basic: describe show use make picture
+niche: anthropomorphize delineate construe
+unfit: symbolize signify embody display demonstrate mean explain interpret emphasize suggest indicate imply illuminate create classify
+no person: see view imagine think consider believe perceive regard know feel hear criticize mock argue understand
+no to: compare-to liken-to relate-to connect-to
+no who: tell
+
+[1101]
+perfect: portray depict characterize present cast represent frame envision
+strong: paint personify treat define view regard perceive render reveal convey introduce express imagine interpret establish expose identify illustrate conceive label reflect evoke recognize construct conceptualize
+basic: describe show see use write picture explain
+niche: delineate construe
+unfit: consider symbolize signify embody display demonstrate believe think feel know mean accept remember criticize examine explore suggest emphasize acknowledge indicate
+no to: compare-to liken-to relate-to connect-to
+
+[205]
+perfect: undermine erode shatter dismantle subvert sabotage destabilize corrode poison
+strong: weaken diminish damage question challenge threaten manipulate exploit disrupt fracture crush demolish wreck compromise disturb lessen unsettle betray dissolve jeopardize impair eliminate cripple undercut eradicate distort derail discourage suppress degrade hinder neutralize counteract obstruct stifle impede spoil deplete minimize
+basic: destroy break ruin hurt kill shake change remove lower end test burn cut stop harm affect impact steal reduce
+niche: vitiate enervate debilitate attenuate abrade imperil
+unfit: attack mock doubt lose touch move use abuse insult criticize turn fight oppose reject ignore deny discredit mislead alienate intimidate thwart provoke contradict abandon overthrow deceive chip
+no: gain win earn build strengthen increase restore keep improve grow deserve reinforce
+
+[405]
+take: shows-thing
+perfect: intensify deepen heighten emphasize magnify amplify convey capture highlight
+strong: sharpen exacerbate aggravate reinforce compound strengthen worsen encompass enhance reiterate confirm augment escalate imply
+basic: show describe explain increase tell add raise double prove
+niche: evince
+unfit: symbolize represent signify signal embody personify exhibit display exemplify demonstrate showcase epitomize characterize introduce define present outline unveil unmask mean create affect prolong inform exaggerate bolster bring give make
+no person: feel understand know think argue criticize mock discuss see
+no: cause reduce lessen soothe ease relieve end stop heal hide
+
+[601]
+perfect: mock ridicule satirize deride condemn criticize scorn denounce belittle
+strong: challenge warn portray depict pity taunt tease insult dismiss disdain despise expose critique humble caricature parody rebuke chastise scold reject humiliate shame target denigrate disparage present lampoon caution confront characterize oppose accuse undermine loathe evoke discredit distrust disgrace damn villainize
+basic: attack describe show judge blame hate teach fight question dislike doubt disrespect
+niche: castigate censure excoriate decry admonish berate vilify pillory reprove
+unfit: address examine reveal meet use create represent symbolize illustrate discuss study explain introduce know fear understand defeat punish destroy remember renounce disregard refute acknowledge provoke mention
+no: praise admire celebrate glorify honor respect love support worship like trust believe defend
+no to: laugh-at argue-against refer-to allude-to disagree-with joke-about complain-about
+
+[701]
+take: shows-thing
+perfect: expose illustrate reveal convey demonstrate emphasize highlight symbolize dramatize
+strong: explore examine imply reinforce
+basic: show explain describe teach prove picture discuss paint
+unfit: signal echo mirror articulate exhibit define personify unmask uncover outline create introduce analyze criticize indicate suggest characterize display
+niche: evince elucidate
+no to: warn-of caution-against refer-to allude-to argue-against
+no: hide reduce avoid stop end prevent
+
+[501]
+take: shows-thing
+perfect: symbolize explore illustrate examine evoke embody portray signify contemplate
+strong: analyze define mirror characterize question consider investigate dramatize scrutinize visualize envision
+basic: show describe explain mean picture paint compare teach discuss
+unfit: stress uncover display exhibit echo signal unmask unveil introduce exemplify outline personify indicate articulate showcase epitomize make influence affect interpret imagine develop ask
+no to: refer-to allude-to relate-to focus-on delve-into
+
+[703]
+perfect: nurture cultivate nourish tend foster
+strong: sustain fertilize disguise conceal mask encourage fuel strengthen develop maintain preserve stoke irrigate protect guard moisten suppress intensify pamper coddle enrich deepen stimulate reinforce expand enhance retain promote safeguard replenish
+basic: water feed grow hide raise help treat cover keep plant build handle support increase
+niche: husband succor
+unfit: express manage show sprinkle spray wash shower drown contain spread mix soften conserve create inspire produce incorporate make
+no: kill remove cut end destroy forget release reduce lose burn stop calm control soothe lessen diminish ease
+no to: care-for look-after talk-to listen-to
+
+[804]
+take: shows-thing
+perfect: symbolize mirror reflect embody evoke parallel signify
+strong: resemble recall echo imply mimic conjure imitate visualize
+basic: match show mean describe copy explain picture
+niche: prefigure adumbrate evince typify
+unfit: reveal expose display stress express communicate articulate demonstrate exhibit uncover unmask unveil emphasize highlight underline underscore accentuate signal indicate personify characterize exemplify showcase become create form define examine encompass constitute identify
+no: protect cover hide build break destroy guard surround open
+no to: relate-to compare-to refer-to connect-to correspond-to remind-of
+
+[901]
+perfect: satirize expose critique ridicule mock criticize condemn scrutinize
+strong: portray depict reveal examine explore analyze present challenge caricature parody illustrate denounce lampoon question capture reflect dissect unmask characterize deride scorn highlight dramatize evoke mirror introduce chronicle construct uncover investigate disdain convey despise rebuke loathe envision visualize villainize
+basic: attack describe show create judge hate paint make discuss imagine build explain study see know
+niche: decry excoriate skewer delineate
+unfit: represent symbolize embody reject oppose resist live inhabit enter invent dislike blame evaluate consider interpret develop demonstrate define tell mention
+no: praise admire celebrate love support glorify like enjoy respect
+no to: laugh-at argue-against disagree-with joke-about complain-about
+
+[1001]
+perfect: challenge reject refute defy dispute contest subvert oppose denounce
+strong: condemn criticize critique undermine resist counter rebut debunk dismantle question protest dispel overturn discredit scorn ridicule mock combat deny confront reveal expose satirize dismiss despise disprove shatter abandon renounce scrutinize demolish explode disregard discard overthrow disrupt contradict battle weaken invalidate rebuke disdain loathe resent distrust
+basic: attack hate fight destroy break kill change ignore dislike refuse judge stop
+niche: repudiate gainsay decry controvert abjure impugn confute negate
+unfit: explore examine discuss analyze present portray depict illustrate describe show explain introduce address consider study doubt convey uncover violate acknowledge reiterate avoid distort reconsider
+no: support accept agree believe promote defend praise like love follow share encourage uphold endorse reinforce embrace condone tolerate perpetuate affirm
+no to: disagree-with argue-against object-to laugh-at rebel-against contend-with
+
+[1105]
+take: shows-thing
+perfect: intensify prolong emphasize heighten deepen amplify magnify convey dramatize
+strong: reinforce strengthen extend lengthen perpetuate aggravate exacerbate sustain sharpen compound elevate define escalate worsen widen expand augment imply broaden reiterate enhance exaggerate maintain
+basic: show describe explain increase stretch grow continue raise mean add
+niche: protract
+unfit: symbolize represent signify signal embody personify exhibit display exemplify demonstrate showcase epitomize introduce outline unveil unmask present indicate create make expose reveal affect complicate develop provoke inspire encourage
+no person: feel understand know think argue criticize mock discuss see
+no: end stop finish reduce weaken lessen ease solve shorten diminish minimize decrease
+
+[1205]
+perfect: undermine erode diminish dismantle challenge subvert loosen
+strong: weaken threaten lessen defy oppose resist disrupt shatter destabilize combat crush demolish counter reject dissolve overthrow sap eliminate confront sabotage contest conquer overcome corrode sever thwart cripple counteract undercut stifle suppress degrade eradicate derail hinder obstruct jeopardize limit restrict deny alleviate lighten impede
+basic: break destroy reduce remove fight lower kill end change shake stop ruin cut take hurt damage decrease beat defeat shrink burn affect
+niche: attenuate vitiate enervate abate debilitate mitigate nullify
+unfit: question erase expose reveal show attack symbolize represent emphasize explain describe release denounce deter condemn contradict relieve chip
+no: strengthen increase build grow support help keep improve reinforce raise give intensify amplify heighten perpetuate worsen prolong uphold
+
+[1301]
+perfect: mock satirize ridicule parody criticize critique caricature
+strong: lampoon tease challenge portray depict expose taunt deride belittle frustrate puzzle question bewilder perplex confront scorn target condemn baffle mimic imitate provoke characterize disdain alienate evoke humiliate embarrass villainize
+basic: describe show confuse annoy surprise judge create use trick fool hate copy blame
+niche: skewer pillory
+unfit: attack insult examine reveal illustrate introduce present represent symbolize answer meet study correct disappoint discuss warn dismiss reject amaze exaggerate amuse ignore mention disturb doubt teach
+no: praise admire celebrate respect love support honor like
+no to: laugh-at argue-against disagree-with joke-about refer-to
+
+[1402]
+perfect: symbolize signify signal herald represent
+strong: mark announce indicate suggest reflect commemorate embody imply proclaim confirm celebrate declare denote honor evoke parallel illustrate demonstrate convey reveal mirror highlight emphasize express echo constitute communicate affirm acknowledge
+basic: mean show bring tell describe explain
+niche: betoken connote presage
+unfit: foreshadow reach complete finish see portray depict capture present conclude define introduce reinforce characterize
+no: cause make start stop prevent delay
+no person: feel think know believe argue
+no to: refer-to correspond-to
+
+[1404]
+take: shows-thing
+perfect: convey mirror capture emphasize reflect intensify heighten echo amplify
+strong: express reinforce deepen magnify compound sharpen strengthen imitate mimic evoke exaggerate reiterate confirm augment enhance imply betray
+basic: show describe explain tell prove increase copy mean repeat
+niche: evince bespeak
+unfit: symbolize represent signify embody personify exhibit exemplify showcase epitomize characterize introduce outline unveil unmask display present create add affect provoke elicit
+no person: feel understand know think argue criticize mock discuss see
+no: cause reduce lessen hide end stop calm ease soothe diminish
+
+[401]
+perfect: evoke elicit arouse awaken stir kindle
+strong: inspire gain win earn provoke engage attract deepen intensify heighten strengthen ignite invite capture invoke stimulate trigger command summon generate solicit secure cultivate foster nurture draw encourage enlist amplify magnify spark rouse prompt develop claim demand enhance augment boost excite
+basic: get create make build increase bring find raise grow add touch move cause
+niche: engender galvanize
+unfit: test show express challenge reach manipulate receive obtain explore emphasize convey need reveal use take want achieve affect influence question change keep have give
+no to: appeal-to beg-for ask-for plead-for
+no: lose hide destroy kill reduce weaken avoid
+
+[1501]
+perfect: heighten generate establish intensify instill evoke amplify escalate ignite
+strong: produce induce provoke stimulate elevate convey enhance arouse strengthen inject maintain introduce spark foster cultivate elicit develop kindle deepen sustain magnify trigger prompt stir emphasize reveal express construct boost incite infuse accumulate excite rouse augment reinforce conjure incorporate embody impart expand worsen maximize
+basic: create build add increase make raise bring show cause start grow give get put provide
+niche: engender foment
+unfit: demonstrate illustrate portray depict display hold keep symbolize represent feel find attract highlight describe inspire promote encourage explain reflect
+no: reduce release relieve ease end stop lower break kill remove hide calm avoid lessen cut diminish suppress
+
+no to: contribute-to

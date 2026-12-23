@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <title>Wordsmith</title>
-<meta name="claude:search" content="Wordsmith helps students with English in two ways. Words: a daily game with a missing word and a 20-second clock, where every answer is Perfect, Strong, Basic, Too Niche or Doesn't Fit. Essays: an AI writing coach for analytical paragraphs. Students write a thesis and a PEA paragraph (Point, Evidence, Analysis) about a short text or their own topic. Claude makes four checks on each part, gives it a category, offers stronger words and says what to do next. It has sentence starters, a quote picker, 15 classic texts and a scorecard to share.">
-<meta name="description" content="Learn English one sentence at a time. Fill in the blank with the strongest word that fits, or write a thesis and a PEA paragraph with an AI coach.">
+<meta name="claude:search" content="Wordsmith helps students with academic English in two ways. Words: a daily game that builds an analytical paragraph about a classic text. Players have 20 seconds to fill in each missing word, and every answer is Perfect, Strong, Basic, Too Niche or Doesn't Fit. Essays: an AI writing coach. Students write a thesis and a PEA paragraph (Point, Evidence, Analysis) about a short text or their own topic. Claude makes four checks on each part, gives it a category, offers stronger words and says what to do next. It has 15 classic texts, sentence starters and a scorecard to share.">
+<meta name="description" content="Learn the academic words of a strong essay. Fill in the blanks of an analytical paragraph, or write your own thesis and PEA paragraph with an AI coach.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
@@ -59,12 +59,12 @@
     </header>
     <div class="poster t1" id="poster" aria-hidden="true">
       <div class="stack" id="posterStack"></div>
-      <p class="demo">Grandma <span class="blank"><b id="demoWord"></b></span> across the dance floor.</p>
+      <p class="demo">The candle <span class="blank"><b id="demoWord"></b></span> a short life.</p>
     </div>
     <div class="poster dots" id="posterEssay" aria-hidden="true" hidden></div>
     <div class="front" id="frontWords">
       <p class="issue" id="dateline">Daily no. 1</p>
-      <p class="pitch">Learn English one sentence at a time. <span>Fill in the blank with the strongest word that fits. You have <i data-seconds>20</i> seconds.</span></p>
+      <p class="pitch">Build an analytical paragraph, one academic word at a time. <span>You have <i data-seconds>20</i> seconds for each.</span></p>
       <div class="actions">
         <button type="button" class="btn" id="playDaily">Play Daily <span>(5 Rounds)</span></button>
         <button type="button" class="btn ghost" id="playEndless">Endless Practice</button>
@@ -97,12 +97,13 @@
     <div class="timer"><i id="bar"></i></div>
     <header class="top">
       <button type="button" class="icon" data-act="quit" aria-label="Leave this game"><svg><use href="#i-x"/></svg></button>
-      <p class="roundNo"><span id="roundNo">Round 1 of 5</span><span class="pips" id="pips" aria-hidden="true"></span></p>
+      <p class="where"><span class="text" id="textName"></span><span class="sr" id="roundNo">Round 1 of 5</span><span class="part"><b id="part">Thesis</b><span class="pips" id="pips" aria-hidden="true"></span></span></p>
       <button type="button" class="icon" data-act="sound" aria-label="Sound effects"><svg><use href="#i-on"/></svg></button>
       <p class="secs" id="secs" aria-hidden="true">20</p>
     </header>
     <form id="answer" autocomplete="off" novalidate>
-      <p class="kindOf" id="kindOf"><span class="pos" id="pos">Past-tense verb</span> <span id="posHelp">says what happened</span></p>
+      <p class="before" id="before" hidden></p>
+      <p class="kindOf" id="kindOf"><span class="pos" id="pos">Present-tense verb</span> <span id="posHelp">ends in -s</span></p>
       <p class="sentence" id="sentence"></p>
       <div class="say" id="say"><p id="sayText" role="status" aria-live="assertive"></p><button type="button" class="chip" id="fix" hidden><span id="fixWord"></span><svg aria-hidden="true"><use href="#i-enter"/></svg></button></div>
       <div class="entry">
@@ -160,11 +161,14 @@
       <p class="quip" id="sQuip"></p>
     </div>
     <div class="sheet">
+      <h3 class="sr">Your paragraph</h3>
+      <p class="para" id="sPara"></p>
       <ol class="recap" id="recap"></ol>
       <p class="notes" id="sNotes"></p>
       <div class="actions">
         <button type="button" class="btn" id="share">Share Results</button>
         <button type="button" class="btn ghost" id="again">Endless Practice</button>
+        <button type="button" class="btn ghost" id="sWrite">Write My Own Paragraph</button>
         <button type="button" class="btn plain" id="home">Back to Title</button>
       </div>
       <textarea id="copyBox" readonly hidden rows="4" aria-label="Your scorecard, ready to copy"></textarea>
@@ -280,12 +284,12 @@
 
 <dialog id="help" aria-labelledby="helpTitle">
   <div class="helpHead"><h2 id="helpTitle">How to play</h2><button type="button" class="icon" data-act="closeHelp" aria-label="Close"><svg><use href="#i-x"/></svg></button></div>
-  <p>Read the sentence and type one word for the blank. You have <i data-seconds>20</i> seconds.</p>
-  <p>Simple words work, but a strong word that fits exactly scores more. Try this sentence: “The violin played a <span class="gap"></span> tune in the rain.”</p>
+  <p>Every game builds one paragraph about a famous text: a thesis, a point, evidence and analysis. Each sentence has a blank. Type one word for it. You have <i data-seconds>20</i> seconds.</p>
+  <p>Simple words work, but an exact academic word scores more. Try this sentence: “The poem’s <span class="gap"></span> tone suits its story of lost love.”</p>
   <ul class="recap" id="scale" aria-label="What different words score in this sentence"></ul>
   <p>If a word can’t go in the blank, the judge tells you why. The clock keeps running, so try another word, or press Submit to use the one the judge suggests.</p>
   <p>Small spelling mistakes are corrected for you. When time runs out, the word in the box is your answer.</p>
-  <p>After each round, you can read perfect words and basic words for the sentence, and what they mean. Play the daily game every day to keep your streak. You can practice as much as you like.</p>
+  <p>After each round, you can read perfect words and basic words for the sentence, and what they mean. At the end, you get your finished paragraph. Play the daily game every day to keep your streak. You can practice as much as you like.</p>
   <p class="small">The percentages for common answers are simulated. <span id="judgeNote">The judge is built in and works offline.</span></p>
 </dialog>
 

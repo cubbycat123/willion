@@ -746,6 +746,7 @@
   }
 
   WS.essay = {
+    open(id) { read(TEXTS.find((t) => t.id === id) || today()); },
     start, front, poster, rest, resize, shareText, essayText: () => essay(piece),
     // A new version of the page reloads it. These two bring the student back to the same sentence.
     where() {

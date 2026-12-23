@@ -1,0 +1,585 @@
+# The Perfect word that is closest in meaning to other words of a sentence, for the judge to suggest. Worked out from word vectors
+# (en_core_web_lg) and looked over by hand. A pair in the sentence's own "better" line counts more. Verbs are in their plain form.
+
+101 convey: communicate articulate reflect express sense emphasise write underscore underline proclaim
+101 imply: assume presume acknowledge mean perceive posit affirm dictate remark profess
+101 suggest: explain consider indicate recommend mention evidence expect clarify find know advise confirm guess propose see predict note reckon feel notice add repeat stress comment
+101 argue: insist contend believe agree reason concede admit say assert understand conclude speculate think prove realize complain pretend imagine claim decide reiterate realise declare allege testify hold
+101 reveal: uncover expose discover disclose show hint
+101 demonstrate: emphasize identify establish recognize determine observe learn maintain reinforce validate recognise teach
+101 illustrate: highlight
+102 monotonous: uninteresting repetitive plodding banal bland interminable insipid unbearable unchanging sluggish
+102 bleak: grim gloomy dismal depressing somber ominous sombre nightmarish melancholy haunting frightening melancholic harsh disheartening sad disappointing tragic disturbing dark existential terrible scary shadowy
+102 tedious: tiresome laborious frustrating boring arduous tiring exhausting mundane needless burdensome maddening stressful predictable agonizing grueling torturous painful unpleasant routine horrible simple slow
+102 dreary: drab dull miserable dreadful lifeless wretched hellish weary dusty awful uneventful lackluster stagnant lacklustre oppressive cold ugly gray pale grey
+102 relentless: unrelenting incessant merciless ceaseless unending neverending continual constant endless steady inescapable suffocating perpetual boundless continuous heavy
+102 futile: fruitless hopeless senseless doomed inevitable intolerable aimless cruel unavoidable unhappy agonising eternal
+102 meaningless: pointless useless absurd worthless trivial mindless forgettable repeating faceless bad infinite
+102 desolate: barren forlorn deserted lonely lonesome mournful solitary cursed
+102 joyless: soulless loveless sorrowful colourless
+103 despairingly: fearfully brokenly
+103 hopelessly: woefully pathetically helplessly painfully miserably desperately tragically madly sadly emotionally purposefully deliberately
+103 bleakly: poetically depressingly
+103 grimly: determinedly coldly darkly pointedly mockingly soberly sarcastically solemnly calmly faintly bitterly cynically emphatically gravely flatly
+103 wearily: tiredly nonchalantly nervously impatiently silently unhappily quietly weakly slowly
+103 listlessly: lazily blankly idly
+104 personify: embody symbolize symbolise conjure
+104 portray: convey envision reveal expose
+104 depict: illustrate evoke
+104 characterize: describe classify demonstrate identify emphasize interpret construct
+104 present: show introduce make treat use
+104 represent: reflect indicate define imply signify establish
+105 despair: sadness anguish sorrow misery loneliness grief desperation agony fear frustration anger longing gloom heartache dismay disappointment guilt melancholy dread darkness woe yearning heartbreak misfortune torment loathing remorse rage shame angst suffering turmoil madness jealousy lament hatred regret struggle strife tragedy insanity hardship lust oppression bitterness silence envy distress desire mourning fury soul disgrace life mind doubt mood sin stress heart hate
+105 emptiness: aloneness solitude
+105 hopelessness: unhappiness pessimism insecurity futility nihilism ugliness anxiety depression isolation
+105 disillusionment: discontent dissatisfaction alienation resentment betrayal discord resignation
+105 apathy: cynicism laziness lethargy boredom malaise paranoia confusion greed
+105 weariness: tiredness exhaustion restlessness dullness coldness
+105 desolation: calamity
+105 numbness: pain fatigue weakness insomnia trauma
+105 indifference: ignorance arrogance selfishness cowardice injustice malice indignation cruelty tyranny attitude conscience detachment
+201 reveal: uncover unveil show tell say
+201 demonstrate: prove emphasize establish recognize characterize represent indicate present exhibit reinforce recognise teach test
+201 illustrate: depict describe summarize exemplify outline
+201 highlight: showcase underline display
+201 convey: communicate evoke portray embody articulate reflect comprehend express signify imply acknowledge emphasise appreciate reiterate capture
+201 explore: discover learn find introduce see
+201 examine: evaluate analyze investigate identify analyse interpret observe explain suggest clarify discuss study discern evidence decide understand elucidate consider verify visualize define delineate disclose confirm
+201 dramatize: accentuate underscore characterise
+202 compassionate: caring sincere thoughtful loving conscientious supportive honest attentive principled truthful nurturing knowledgeable courteous trustworthy intelligent hospitable gentle competent forgiving understanding patient wise tolerant prudent welcoming friendly accountable inspirational dependable kind genuine careful
+202 benevolent: benign fatherly paternal
+202 selfless: unselfish courageous heroic steadfast fearless brave dutiful commendable humble godly righteous patriotic exemplary
+202 humane: sensible fair effective
+202 altruistic: philanthropic charitable ethical moral humanitarian
+202 magnanimous: merciful amiable gracious admirable resolute generous lenient marvellous
+202 devoted: dedicated passionate loyal faithful respected diligent committed concerned beloved remarkable encouraging inspiring renowned extraordinary important successful responsible tremendous giving wonderful adored revered outstanding exceptional famous great marvelous popular
+202 noble: virtuous gallant honourable pious honorable valiant worthy splendid esteemed respectable modest magnificent
+202 empathetic: sympathetic considerate approachable affectionate polite sensitive
+203 subtly: delicately cleverly artfully masterfully deftly skillfully brilliantly elegantly expertly boldly deceptively superbly dramatically endlessly
+203 ironically: sadly admittedly apparently obviously strangely indeed clearly certainly actually even suddenly definitely perpetually still
+203 mockingly: sarcastically jokingly arrogantly loudly incessantly misleadingly
+203 wryly: humorously grimly amusingly memorably
+203 slyly: playfully nonchalantly wickedly coolly charmingly quietly
+203 shrewdly: cynically skilfully smartly wisely intelligently cautiously fearlessly confidently tactically
+203 deliberately: purposely intentionally purposefully blatantly knowingly willfully consciously repeatedly merely maliciously wilfully unconsciously falsely persistently simply continually indirectly often constantly frequently secretly carefully relentlessly publicly
+203 pointedly: bluntly angrily politely tellingly coldly eloquently bitterly calmly openly implicitly courageously
+204 irony: sarcasm absurdity cynicism satire hypocrisy humor humour mockery joke exaggeration contradiction disdain arrogance insult ambiguity understatement remark paradox outrage cleverness wordplay truth ridicule parody quip moment contempt thing attitude deception idea inconsistency wit word cunning twist
+204 repetition: sentence technique sequence overuse parallelism intonation manipulation timing inflection
+204 juxtaposition: dissonance antithesis phrasing
+204 contrast: effect comparison emphasis pattern disparity choice structure
+204 insinuation: innuendo accusation implication slander scorn pretence trickery
+204 undertone: tone
+204 refrain: phrase chorus praise lie
+204 subtext: connotation
+204 rhetoric: criticism speech hatred argument notion assertion tactic pretense context statement
+205 undermine: weaken threaten disrupt hinder contradict distort discourage compromise oppose criticize deny harm abandon provoke suppress exploit affect disturb impact challenge minimize
+205 erode: diminish degrade impair lessen dissolve spoil
+205 shatter: ruin break shake crush hurt fracture
+205 dismantle: destroy eliminate remove
+205 subvert: betray manipulate
+205 sabotage: steal
+205 poison: kill damage burn
+301 resilient: robust buoyant durable sturdy
+301 undaunted: unafraid dauntless doughty defiant jubilant
+301 steadfast: resolute staunch fervent faithful diligent ardent enduring loyal stalwart humble everlasting eternal loving steady dependable cheerful optimistic noble
+301 tenacious: dogged resourceful stubborn tough strong
+301 fearless: courageous brave daring feisty fierce spirited gutsy intrepid valiant passionate audacious heroic gallant confident rebellious energetic bold inspiring enthusiastic playful immortal brilliant joyful mighty untamed inspirational graceful joyous proud captivating calm gentle
+301 persistent: constant consistent vigorous patient
+301 indomitable: plucky invincible unstoppable
+301 unwavering: unyielding unflinching undying tireless unrelenting relentless selfless extraordinary reassuring remarkable unbreakable
+301 hardy: wild
+302 solace: solitude longing respite serenity contentment refuge tranquility happiness bliss comfort spirituality dreams warmth life sanctuary
+302 fortitude: courage bravery willpower boldness vigour vigor gentleness dignity composure calmness grit resolve
+302 resilience: vitality stability tolerance protection
+302 reassurance: calm satisfaction trust
+302 consolation: victory salvation chances
+302 encouragement: gratitude kindness enthusiasm motivation blessing joy inspiration sympathy affection friendship guidance hope advice confidence cheer empowerment peace assistance help mercy pleasure opportunities smiles support love aid freedom purpose gifts healing
+302 endurance: stamina strength
+302 perseverance: tenacity patience dedication humility persistence devotion honesty generosity sincerity compassion willingness ambition passion faith optimism determination wisdom creativity spirit grace belief positivity imagination
+302 sustenance: nourishment companionship humanity enjoyment shelter fulfilment fulfillment
+303 emphasize: reflect reinforce demonstrate convey illustrate clarify relate underscore highlight suggest underline sense teach
+303 stress: worry feel
+303 note: notice mention see report add
+303 observe: perceive conclude anticipate determine discover maintain reveal hold find
+303 remark: joke comment
+303 acknowledge: recognize affirm recognise insist imply presume assume assert admit concede understand agree believe argue disclose realize confess reiterate reason declare proclaim explain contend appreciate profess wish consider regret communicate realise confirm say express know claim testify evidence mean allege announce
+303 recall: remember recount think
+304 reveal: uncover expose discover unveil disclose show
+304 demonstrate: evaluate examine prove identify establish recognize characterize represent observe present analyze exhibit learn recognise teach measure
+304 illustrate: depict describe summarize exemplify outline visualize elucidate
+304 highlight: showcase display
+304 emphasize: reflect reinforce accentuate reiterate define underscore underline delineate characterise
+304 convey: communicate evoke portray articulate interpret comprehend express discern acknowledge capture
+304 symbolize: signify embody
+304 suggest: explain consider indicate imply mention evidence understand say clarify find know tell confirm guess decide see predict investigate imagine mean appreciate realize question remember discuss note
+305 persuasively: compellingly convincingly confidently
+305 thoughtfully: carefully lovingly smartly sympathetically meticulously sensitively calmly creatively wisely politely quietly discreetly tastefully warmly silently modestly
+305 subtly: cleverly masterfully brilliantly playfully boldly deeply
+305 implicitly: explicitly indirectly clearly strongly repeatedly
+305 delicately: artfully exquisitely expertly intricately sweetly elegantly gently skillfully deftly beautifully lightly softly gracefully skilfully wonderfully tenderly superbly
+305 poetically: lyrically philosophically artistically optimistically
+305 metaphorically: figuratively symbolically
+305 eloquently: succinctly candidly passionately aptly enthusiastically earnestly humbly fervently
+305 poignantly: movingly touchingly humorously vividly memorably powerfully engagingly charmingly profoundly
+401 evoke: convey inspire invoke create
+401 elicit: solicit amplify generate engage augment encourage enhance prompt trigger
+401 arouse: provoke rouse excite heighten engender stimulate intensify ignite attract enlist spark strengthen
+401 awaken: summon nurture deepen cultivate bring
+401 stir: add make
+401 kindle: touch
+402 isolated: solitary small insignificant
+402 abandoned: neglected forgotten discarded trapped lost broken empty devastated homeless alone wounded
+402 alienated: disillusioned embittered resentful demoralized betrayed disheartened despondent enraged unhappy powerless estranged bereft tormented frustrated distraught outraged aggrieved despairing wronged troubled heartbroken hostile depressed angry dejected frightened insecure disconnected anguished anxious vengeful confused jealous suffering bitter
+402 rejected: condemned ignored withdrawn disappointed stressed
+402 desolate: forlorn deserted lonely gloomy lonesome mournful sorrowful miserable melancholy dismal
+402 ostracized: persecuted outcast humiliated mistreated unloved unappreciated exiled
+402 forsaken: cursed wretched hopeless ashamed helpless worthless
+402 shunned: scorned despised spurned detested banished discouraged disregarded hated misunderstood unwelcome overlooked afraid
+402 marginalized: disenfranchised oppressed victimized excluded vulnerable degraded segregated unimportant
+402 ostracised: victimised demoralised
+403 mournfully: grimly poetically softly
+403 sorrowfully: soberly solemnly earnestly shamefully humbly movingly gravely
+403 despairingly: fearfully brokenly depressingly
+403 dejectedly: nonchalantly
+403 forlornly: helplessly pathetically
+403 indignantly: angrily mockingly sarcastically pointedly coldly heatedly emphatically loudly defiantly furiously boldly
+403 resentfully: guiltily crossly unhappily cynically
+403 bitterly: vehemently miserably openly ironically passionately hotly painfully quietly eloquently
+404 allusion: symbolism irony personification resemblance revelation diction quotation lament motif
+404 analogy: metaphor explanation argument notion idea phrase example thing fact perspective viewpoint situation reality reference word comparison quote realization way moment
+404 parallel: passage connection line
+404 imagery: image picture
+404 accusation: condemnation outrage indictment contempt mockery hypocrisy implication indignation hatred complaint guilt exaggeration reproach confession hyperbole injustice statement betrayal truth sentence claim outburst rejection neglect abandonment declaration
+404 juxtaposition: contradiction absurdity phrasing contrast
+404 portrayal: depiction narrative story scene attitude archetype
+404 characterization: identification expression behavior description
+405 intensify: worsen escalate increase
+405 deepen: strengthen uncover
+405 heighten: enhance raise
+405 highlight: showcase show reveal add expose
+405 emphasize: reflect reinforce demonstrate imply illustrate characterize exemplify reiterate define underscore encompass suggest underline explain indicate prove
+405 convey: communicate evoke portray embody articulate describe express signify depict inform encapsulate tell
+501 explore: develop introduce teach
+501 examine: analyze investigate analyse interpret scrutinize explain uncover suggest discuss characterize reflect reveal visualize define present expose compare scrutinise communicate question
+501 contemplate: envision consider imagine visualise
+501 illustrate: demonstrate describe emphasize outline highlight show capture
+501 portray: depict
+501 signify: indicate represent underline
+501 evoke: convey accentuate underscore
+501 embody: exemplify emphasise characterise
+502 ambivalent: resentful indifferent unconvinced mystified
+502 torn: hurt stuck terrible trapped lost
+502 conflicted: disillusioned distraught troubled insecure tormented unresolved emotional disgruntled
+502 hesitant: reluctant apprehensive unsure wary cautious anxious skeptical afraid worried embarrassed discouraged frustrated surprised disappointed bothered annoyed scared confused sceptical curious wondering flustered overwhelmed concerned shocked ashamed dissatisfied undecided tentative questioning silly
+502 doubtful: uncertain dubious confounded bad
+502 indecisive: hopeless
+502 regretful: remorseful heartbroken mortified displeased unsatisfied
+502 wistful: melancholy melancholic pensive introspective wry somber nostalgic forlorn sentimental brooding pained sombre contemplative thoughtful sad
+502 uneasy: uncomfortable fearful unsettled unhappy puzzled perplexed agitated terrified bewildered tense strange dismayed amused vexed disoriented awkward disturbed disgusted nervous restless baffled irritated stressed discontent upset miserable odd dreadful weird plagued haunted awful
+503 reluctantly: grudgingly unwillingly willingly quietly finally eventually slowly sadly ironically ultimately
+503 nostalgically: poetically
+503 pensively: thoughtfully
+503 resignedly: tiredly unhappily brokenly
+503 hesitantly: nervously guiltily uncertainly cautiously awkwardly softly calmly tentatively playfully gently
+503 humbly: earnestly sincerely solemnly modestly
+503 ruefully: grimly sarcastically
+503 candidly: eloquently truthfully bluntly openly plainly
+504 ambiguity: inconsistency confusion ambivalence implication dissonance irony discrepancy openness juxtaposition phrase obscurity hesitation silence
+504 uncertainty: unpredictability possibility indecision frustration situation conflict variability doubt disparity gap moment
+504 duality: dichotomy multiplicity polarity
+504 paradox: contradiction conundrum dilemma metaphor enigma notion riddle problem idea
+504 tension: stress anxiety feeling twist
+504 complexity: variation detail difference contrast
+504 nuance: subtlety emotion tone
+504 suspense: intrigue mystery cliffhanger ending
+505 hint: add whisper
+505 acknowledge: recognize affirm recognise insist assert admit concede agree perceive disclose realize reiterate declare proclaim contend profess wish regret anticipate realise observe establish notice claim warn hold lament
+505 convey: communicate articulate reflect express sense emphasise write underscore underline
+505 imply: assume presume argue emphasize prove mean posit dictate allege
+505 suggest: explain consider indicate think recommend believe mention evidence understand expect reason say conclude speculate clarify find know advise confirm guess propose decide see predict imagine identify determine note reckon feel caution repeat maintain stress comment
+505 insinuate: remark
+505 reveal: uncover expose discover show
+505 illustrate: demonstrate highlight reinforce teach
+601 ridicule: insult taunt provoke caricature
+601 satirize: parody characterise
+601 deride: despise
+601 condemn: oppose punish reject warn attack
+601 criticize: accuse blame dismiss dislike acknowledge hate critique portray doubt describe characterize expose judge
+601 denounce: refute confront
+601 belittle: undermine
+602 ironic: amusing sarcastic comical cynical humorous hilarious poignant funny satirical wry disturbing surprising mocking goofy weird odd tragic awkward quirky comedic comic
+602 hollow: empty
+602 absurd: ridiculous nonsensical outrageous illogical silly bizarre meaningless foolish contradictory grotesque improbable insane unreasonable fanciful exaggerated banal surreal trivial confusing strange cruel wrong paradoxical crazy inappropriate deceptive false
+602 futile: fruitless pointless vain ineffectual hopeless misguided senseless unwise unnecessary insignificant powerless misplaced obsolete
+602 ludicrous: preposterous asinine outlandish implausible inane unrealistic farcical overblown baseless untrue contrived incongruous unbelievable misleading inflated
+602 pathetic: pitiful stupid dumb lame childish worthless awful sad useless shameful wretched horrible disgraceful feeble selfish terrible boring weak disrespectful annoying sick mindless rude angry bad mad forlorn fake
+602 pompous: pretentious arrogant smug conceited bombastic hypocritical presumptuous selfserving cocky grandiose insincere
+602 laughable: idiotic disingenuous unconvincing irrelevant infuriating embarrassing insulting trite inconsequential outdated
+602 delusional: deluded narcissistic irrational naive
+603 scornfully: mockingly sarcastically
+603 contemptuously: pointedly angrily cruelly
+603 arrogantly: foolishly selfishly rudely blatantly bluntly defiantly boldly shamelessly gleefully emphatically vehemently forcefully confidently harshly openly ruthlessly viciously vainly loudly fiercely
+603 haughtily: sternly coldly coolly triumphantly
+603 pompously: grandly
+603 imperiously: threateningly
+604 irony: sarcasm satire humor humour joke juxtaposition tragedy sadness fact reason idea fate story point demise contrast
+604 futility: despair indifference emptiness loneliness desolation doom failure devastation
+604 absurdity: hypocrisy ugliness
+604 contradiction: paradox implication notion truth consequence certainty moral discrepancy morality conclusion reality disparity absence statement lie situation truthfulness evidence problem answer
+604 symbolism: metaphor significance symbol personification meaning
+604 hubris: arrogance foolishness delusion downfall pride
+604 mockery: ridicule humiliation punishment ruin
+604 insignificance: powerlessness nothingness
+605 reveal: uncover expose discover unveil disclose confirm show say
+605 demonstrate: evaluate examine prove identify establish recognize explain characterize evidence suggest observe present analyze investigate exhibit learn recognise teach
+605 illustrate: depict describe summarize outline
+605 highlight: showcase display
+605 emphasize: reinforce imply clarify reiterate define underscore underline
+605 convey: communicate evoke portray articulate interpret express acknowledge appreciate encapsulate capture
+605 exemplify: embody characterise
+605 symbolize: signify
+605 reflect: represent indicate mean
+701 reveal: uncover unveil show
+701 demonstrate: examine prove explain characterize suggest represent indicate present analyze exhibit teach explore discuss
+701 illustrate: depict describe exemplify outline elucidate
+701 highlight: showcase
+701 emphasize: reflect reinforce accentuate imply define underscore underline
+701 convey: communicate evoke portray articulate express capture
+701 symbolize: signify embody
+702 suppressed: silenced inhibited ignored disregarded uncontrolled withheld confined
+702 repressed: latent unconscious seething imprisoned masked neglected dormant
+702 concealed: hidden camouflaged disguised covert invisible locked undetected
+702 unspoken: unsaid tacit subconscious veiled unseen unnoticed hushed unresolved lingering unheard silent wordless innermost untold secret festering cloaked underlying simmering
+702 unexpressed: harboured pent harbored unrecognised unrecognized
+702 buried: trapped submerged kept deep
+702 stifled: restrained nurtured subdued swallowed
+702 smothered: smoldering
+703 nurture: encourage inspire sustain strengthen promote reinforce enhance preserve safeguard retain
+703 cultivate: deepen grow develop maintain expand intensify
+703 nourish: stimulate soften protect suppress
+703 tend: make keep treat increase hide
+703 foster: help support raise
+704 symbol: emblem token sign bearer
+704 manifestation: realization incarnation consequence revelation realisation witness outcome
+704 embodiment: example memory container display
+704 culmination: fruition testament
+704 representation: reference
+704 reflection: perception mirror expression image projection remembrance reminder picture portrait
+704 metaphor: analogy allegory symbolism narrative personification imagery parable depiction illustration story portrayal
+704 product: combination result
+704 accumulation: concentration byproduct crystallization
+705 disturbingly: frighteningly scarily shockingly terrifyingly depressingly weirdly bizarrely strangely disgustingly astonishingly strikingly absurdly horrifically terrifically awfully extraordinarily outrageously unbelievably painfully darkly dreadfully unnaturally remarkably satisfyingly horribly undeniably insanely inexplicably surprisingly incredibly somewhat utterly morbidly
+705 chillingly: devastatingly grimly
+705 shamelessly: blatantly openly secretly
+705 unsettlingly: creepily
+705 callously: cruelly selfishly coldly ruthlessly maliciously viciously
+705 eerily: oddly ironically
+705 perversely: paradoxically wickedly evilly
+705 remorselessly: mercilessly savagely
+705 alarmingly: worryingly exceedingly exceptionally unexpectedly immensely
+801 convey: communicate articulate reflect express sense emphasise write underscore underline proclaim
+801 imply: assume presume acknowledge mean perceive posit affirm dictate remark profess
+801 suggest: explain consider indicate recommend mention evidence expect clarify find know advise confirm guess propose see predict note reckon feel notice add repeat stress comment
+801 argue: insist contend believe agree reason concede admit say assert understand conclude speculate think prove realize complain pretend imagine claim decide reiterate realise declare allege testify preach hold
+801 reveal: uncover expose discover disclose show hint
+801 demonstrate: emphasize identify establish recognize determine observe learn maintain reinforce validate recognise teach
+801 illustrate: highlight
+802 callousness: viciousness inhumanity insensitivity ruthlessness meanness rudeness ugliness unfairness brutality nastiness stubbornness cruelty
+802 avarice: greed selfishness wickedness malice treachery ambition materialism evil wealth
+802 hostility: animosity resentment hatred distrust mistrust anger antagonism jealousy aggression impatience prejudice paranoia intolerance unhappiness suspicion fear oppression alienation aversion negativity aggressiveness rage temper attitude unpleasantness irritability obsession behavior hate behaviour
+802 misanthropy: narcissism
+802 contempt: disdain scorn condemnation guilt wrath disposition manner
+802 indifference: apathy ignorance cynicism disregard arrogance unwillingness laziness hypocrisy pessimism coldness misery spite loneliness demeanor demeanour pride
+802 bitterness: sadness sorrow harshness
+803 vivid: vibrant colorful dazzling bright brilliant colourful illuminating visual stark beautiful dark strange rich graphic grim fresh harsh
+803 striking: dramatic stunning impressive distinctive unusual magnificent arresting sharp peculiar pointed
+803 memorable: unforgettable enjoyable entertaining thrilling exciting delightful fantastic wonderful spectacular marvelous incredible amazing superb unique fun notable great unexpected perfect famous exceptional awesome outstanding excellent lovely odd nice good sad short
+803 evocative: poignant haunting captivating poetic emotive lyrical masterful surreal enchanting expressive exquisite splendid marvellous breathtaking suggestive masterly figurative bleak picturesque descriptive pictorial symbolic resonant
+803 imaginative: inventive creative fanciful ingenious whimsical artistic artful unconventional skillful inspired innovative skilful bizarre curious
+803 witty: humorous sarcastic irreverent amusing clever wry droll insightful hilarious comical quirky perceptive eloquent incisive thoughtful comedic satirical pithy provocative funny ironic playful astute deft intelligent shrewd charming lively succinct silly scathing smart cunning comic mocking insulting biting weird cool
+803 compelling: intriguing appealing fascinating riveting surprising inspiring meaningful enlightening interesting startling extraordinary straightforward instructive remarkable profound disturbing frightening noteworthy astonishing revealing obvious puzzling powerful strong effective telling potent simple
+803 fitting: suitable precise
+804 signify: imply
+804 reflect: emphasize represent indicate examine demonstrate illustrate describe characterize define highlight identify explain suggest present outline mean show
+804 evoke: conjure convey depict portray mimic resemble recall
+804 embody: exemplify encompass encapsulate emphasise imitate
+804 mirror: picture
+805 jealously: selfishly
+805 vigilantly: cautiously
+805 possessively: protectively greedily meanly
+805 zealously: fervently devotedly steadfastly diligently loyally earnestly tirelessly faithfully solemnly
+805 fiercely: passionately intensely bitterly staunchly vehemently relentlessly viciously resolutely determinedly violently aggressively angrily bravely ruthlessly savagely madly persistently sternly grimly quietly perpetually desperately coldly strongly cruelly tightly repeatedly heavily
+805 meticulously: painstakingly carefully skillfully lovingly thoughtfully skilfully
+805 obsessively: incessantly endlessly religiously constantly frantically dutifully secretly anxiously continually
+901 satirize: parody characterise
+901 expose: reveal uncover illustrate highlight convey
+901 critique: question challenge
+901 ridicule: caricature
+901 criticize: despise blame dislike hate portray explain imagine describe characterize judge discuss envision know
+901 condemn: denounce oppose reject attack
+901 scrutinize: examine analyze evaluate analyse investigate
+902 status: privilege respect position ownership rules
+902 prestige: luxury nobility ambition rank heritage
+902 prosperity: wealth economy riches affluence freedom fortune society independence greed expectation life profits profitability finances commerce gains capital selfishness income materialism economics politics money profit
+902 security: safety compliance responsibility control networking investment need assets transactions finance
+902 convenience: comfort practicality advantage necessity savings utility
+902 respectability: dignity propriety rationality expediency pragmatism conformity
+902 stability: mobility dependence power
+902 advancement: opportunities recognition opportunity benefits benefit gain strategy
+902 reputation: success pride fame business influence legacy honour standards expectations tradition
+903 ironically: interestingly sadly oddly strangely indeed deliberately clearly basically certainly purposely funnily actually absurdly purposefully even openly intentionally simply often falsely literally definitely still dramatically
+903 mockingly: sarcastically jokingly pointedly coldly
+903 wryly: grimly
+903 humorously: amusingly comically hilariously poetically memorably eloquently charmingly touchingly tellingly tongueincheek bluntly delightfully misleadingly
+903 playfully: boldly expertly confidently
+903 wittily: entertainingly engagingly skilfully deftly masterfully brilliantly grandly artfully skillfully smartly elegantly
+903 slyly: innocently subtly cleverly cynically
+904 dehumanizing: inhumane inhuman abhorrent
+904 absurd: ludicrous preposterous ridiculous nonsensical outrageous illogical outlandish silly bizarre unrealistic comical meaningless foolish amusing grotesque childish appalling pathetic stupid disturbing frightening obvious unacceptable puzzling awful horrifying disgusting surprising unfair troubling shocking confusing atrocious strange odd disconcerting sickening unjust useless wrong weird hideous peculiar startling dumb revolting alarming terrible terrifying crazy horrible dreadful ghastly tasteless unnerving intriguing funny telling bad unusual creepy unexpected mean outdated revealing
+904 satirical: tongueincheek irreverent humorous witty wry hilarious poignant
+904 cynical: jaded sarcastic crass ironic dismissive hypocritical arrogant selfish pompous pretentious clever pragmatic angry sad materialistic superficial evil curious blunt worldly oldfashioned
+904 calculating: gross
+904 mercenary: ruthless
+904 unromantic: loveless
+904 callous: heartless thoughtless insensitive cruel despicable inconsiderate spiteful unkind merciless sadistic greedy deplorable barbaric soulless vile presumptuous emotionless brutal impersonal nasty
+904 demeaning: belittling insulting disparaging degrading disrespectful derogatory hurtful distasteful condescending sexist hateful patronizing vulgar misogynistic patronising repugnant shameful mocking disgraceful rude unprofessional unflattering inappropriate repulsive harsh offensive
+905 criticize: complain resent acknowledge admit hate say realize mention discuss mock know mean
+905 lament: mourn regret ponder
+905 critique: analyse
+905 condemn: denounce protest
+905 reveal: uncover examine discover unveil evidence indicate prove disclose confirm show tell see realise
+905 illustrate: depict demonstrate describe summarize exemplify explain interpret portray represent outline analyze present encapsulate exhibit communicate
+905 highlight: showcase explore display capture
+905 emphasize: reflect reinforce imply convey embody characterize clarify reiterate define recognize underscore suggest underline understand identify signify establish introduce sense evoke teach articulate observe recognise characterise
+1001 challenge: fight battle question change break
+1001 reject: deny refuse dismiss ignore acknowledge abandon discard judge
+1001 refute: contradict negate reiterate explain critique
+1001 defy: confront shatter resist
+1001 subvert: undermine distort disrupt weaken destroy
+1001 oppose: protest dislike hate stop attack
+1001 denounce: condemn criticize criticise despise resent expose
+1002 assertive: forceful aggressive confrontational articulate empathetic confident persuasive strong
+1002 courageous: brave valiant heroic compassionate eloquent sincere hardworking honest truthful perceptive insightful proud empowered tough candid liberated
+1002 defiant: rebellious combative indignant insolent angry exasperated enraged rude desperate
+1002 audacious: daring brazen bold clever foolish
+1002 outspoken: staunch opinionated unapologetic brash charismatic outraged infuriated blunt
+1002 fearless: indomitable tenacious unafraid headstrong fierce resourceful intrepid inquisitive shrewd astute reckless uninhibited intelligent wise frank mad smart crazy
+1002 spirited: feisty lively impassioned vivacious gutsy passionate witty enthusiastic irreverent thoughtful sassy plucky mischievous furious cheeky saucy curious vocal
+1002 resolute: steadfast unwavering undaunted principled stoic forthright unflinching dogged dauntless uncompromising dignified stubborn doughty sensible poised
+1003 bluntly: flatly candidly succinctly eloquently truthfully plainly forcefully frankly clearly
+1003 assertively: aggressively straightforwardly
+1003 rhetorically: poetically compellingly
+1003 pointedly: sternly sarcastically humorously curiously politely jokingly coldly grimly arrogantly sharply painfully
+1003 indignantly: angrily mockingly crossly
+1003 vehemently: adamantly staunchly emphatically openly heatedly steadfastly bitterly loudly strongly hotly
+1003 fearlessly: courageously bravely boldly confidently valiantly heroically movingly
+1003 defiantly: determinedly resolutely honestly sadly seriously
+1003 passionately: fervently fiercely intensely wholeheartedly earnestly powerfully furiously madly sincerely genuinely firmly desperately proudly
+1004 candor: honesty directness sincerity bluntness openness truthfulness empathy demeanor seriousness generosity authenticity
+1004 defiance: rebellion refusal insistence revolt confrontation protest
+1004 dignity: decency compassion humanity freedom conscience morality kindness integrity nobility equality individuality pride independence sense autonomy fairness gratitude attitude confidence heroism truth composure spirit uniqueness soul personality
+1004 assertiveness: selfconfidence
+1004 conviction: plea belief objection determination assertion argument reasoning opinion declaration statement
+1004 boldness: courage zeal fortitude humility fierceness bravery perseverance bravado tenacity daring valour originality firmness toughness passion persistence strength valor
+1004 eloquence: intellect cleverness poise wisdom emotion speech wit
+1004 indignation: outrage anger disdain hatred contempt anguish fury rage outcry jealousy admiration despair frustration accusation sympathy outburst sadness criticism remark cry reaction
+1004 candour: frankness demeanour
+1005 emphasize: reflect reinforce clarify underscore highlight underline
+1005 declare: proclaim state announce
+1005 insist: argue presume assume concede pretend admit contend complain believe consider imply decide reason agree realize say dictate suppose understand worry expect suggest realise propose imagine speculate recognise forget mention reckon confirm
+1005 assert: posit claim allege postulate
+1005 affirm: acknowledge profess reiterate conclude substantiate attest corroborate testify surmise
+1005 convey: communicate articulate express sense perceive intimate
+1005 demonstrate: prove identify establish recognize explain determine evidence indicate observe learn maintain validate teach reveal show verify
+1101 portray: convey embody reveal expose
+1101 depict: illustrate evoke symbolize
+1101 characterize: describe demonstrate examine identify emphasize interpret
+1101 present: regard show explain introduce see treat use
+1101 represent: reflect indicate define recognize signify establish recognise
+1101 frame: picture paint
+1101 envision: imagine perceive consider construct
+1102 unattainable: unrealistic impractical unreachable unfulfilled unworkable insurmountable inaccessible
+1102 futile: fruitless pointless vain ineffectual meaningless foolish misguided useless absurd irrelevant ludicrous senseless unsuccessful feeble unnecessary preposterous nonsensical impossible needless superfluous inconsequential unreasonable worthless untenable implausible improbable dubious baseless silly farfetched wasted misplaced unsustainable outdated obsolete antiquated
+1102 doomed: dying tragic flawed unlikely lost dead moribund wrong distant ended extinct
+1102 illusory: fleeting ephemeral imaginary unreal idealised fanciful fantastical false
+1102 hopeless: pathetic lonely pitiful sad depressing lifeless heartbreaking unbelievable empty
+1102 delusional: deluded irrational wishful illogical insane laughable childish selfish obsessive ridiculous stupid crazy untrue unfounded
+1102 shattered: broken ruined destroyed crushed faded withered irreparable
+1102 idealistic: naive utopian idealized nostalgic poignant
+1103 pensively: worriedly grimly tiredly nervously
+1103 philosophically: profoundly meaningfully emotionally hopelessly
+1103 aptly: ironically famously cleverly
+1103 poetically: lyrically artistically artfully skilfully creatively delicately
+1103 metaphorically: figuratively symbolically
+1103 eloquently: succinctly candidly convincingly passionately thoughtfully skillfully elegantly intelligently lovingly clearly
+1103 poignantly: movingly touchingly humorously compellingly tellingly memorably powerfully engagingly sensitively deftly darkly painfully tragically depressingly cynically
+1103 vividly: brilliantly masterfully wonderfully beautifully interestingly exquisitely subtly superbly expertly accurately
+1103 wistfully: mockingly unhappily solemnly quietly
+1104 momentum: impetus push pace force impact movement velocity energy acceleration direction pressure gravity tide thrust motion strengthening flow
+1104 persistence: perseverance patience determination resilience mastery capability
+1104 relentlessness: tenacity stubbornness
+1104 might: will need chance time future potential desire worth hold fear ability effort pull influence amount reach effect current
+1104 dominance: supremacy superiority
+1104 permanence: longevity continuity stability
+1104 endurance: stamina strength toughness vigor intensity speed durability vitality resistance weight
+1104 constancy: fortitude vigour
+1104 inevitability: vastness
+1105 intensify: worsen escalate continue increase
+1105 prolong: sustain stress
+1105 heighten: elevate enhance provoke perpetuate raise
+1105 deepen: strengthen widen expand extend uncover
+1105 emphasize: reflect reinforce demonstrate imply encourage illustrate characterize exemplify reiterate define underscore highlight suggest underline explain maintain
+1105 convey: communicate evoke portray embody articulate describe express signify depict inspire encapsulate capture
+1105 dramatize: characterise
+1201 emphasize: reflect reinforce convey clarify underscore highlight underline
+1201 stress: feel
+1201 insist: presume pretend complain consider decide dictate worry realise propose recognise forget warn reckon confirm caution notice repeat
+1201 maintain: ensure establish hold guarantee state add
+1201 assert: declare posit
+1201 affirm: acknowledge proclaim profess reiterate preach express
+1201 contend: allege anticipate
+1201 argue: believe explain agree assume reason concede admit say understand conclude speculate think prove realize imply suggest imagine claim expect advocate sense perceive mean guess mention know remark see write find
+1201 demonstrate: illustrate identify recognize determine evidence indicate observe learn validate communicate teach articulate reveal show discover expose uncover
+1201 testify: judge disclose
+1202 tenacious: dogged resourceful stubborn industrious hardworking spirited tough energetic enterprising inquisitive strong gritty adventurous
+1202 resolute: courageous principled stoic obstinate defiant forceful adamant valiant brave earnest impassioned gallant disciplined fierce insistent conscientious confident purposeful optimistic audacious astute daring hopeful inflexible eager keen proactive bold desperate
+1202 undaunted: unafraid dauntless
+1202 steadfast: staunch fervent faithful diligent zealous ardent enduring attentive devoted willing committed wise
+1202 driven: motivated focused focussed determined ambitious intelligent convinced
+1202 persistent: intense serious patient active
+1202 indomitable: fearless plucky invincible headstrong heroic gutsy unstoppable intrepid cunning rebellious mighty insatiable
+1202 unwavering: unyielding unflinching uncompromising tireless unrelenting relentless selfless fanatical passionate inexorable enthusiastic
+1203 resolve: desire help need ability will reason support want hope knowledge
+1203 impetus: momentum enthusiasm fervor effort spur ambition encouragement initiative urge motive commitment curiosity mindset focus spark impulse inspiration catalyst nudge goal
+1203 willpower: stamina motivation selfconfidence mind
+1203 determination: authority confidence assurance means discipline inclination readiness direction clarity
+1203 conviction: faith belief freedom
+1203 incentive: opportunity money plan potential interest stimulus boost chance idea fuel
+1203 tenacity: persistence resilience strength dedication grit devotion passion skill
+1203 drive: way start push power right capacity time
+1203 fortitude: courage perseverance bravery boldness mettle patience wherewithal vigour vigor zeal willingness endurance eagerness guts vitality spirit fervour
+1204 triumphantly: boldly bravely confidently valiantly courageously heroically silently swiftly decisively eagerly proudly
+1204 masterfully: skillfully deftly expertly skilfully artfully brilliantly meticulously magnificently superbly beautifully painstakingly splendidly subtly elegantly admirably powerfully wonderfully impressively capably thoughtfully
+1204 ingeniously: cleverly smartly
+1204 shrewdly: wisely intelligently methodically
+1204 strategically: tactically creatively effectively efficiently
+1204 defiantly: determinedly resolutely pointedly stubbornly steadfastly passionately quietly patiently
+1204 audaciously: fearlessly
+1204 deliberately: purposely intentionally purposefully knowingly willfully consciously systematically wilfully clearly persistently simply ultimately sometimes secretly carefully relentlessly completely basically actually suddenly eventually
+1205 undermine: weaken threaten disrupt contradict oppose denounce deny confront condemn reject
+1205 erode: shatter
+1205 diminish: lessen hinder degrade reduce decrease affect eliminate suppress relieve restrict ruin hurt shrink damage
+1205 dismantle: destroy
+1205 challenge: contest overcome fight take change defeat resist conquer
+1205 subvert: defy
+1205 loosen: remove dissolve shake break
+1301 satirize: characterise
+1301 ridicule: insult taunt provoke
+1301 criticize: condemn blame ignore dismiss reject hate confuse confront annoy imitate describe characterize expose judge fool frustrate
+1301 critique: question challenge
+1301 caricature: portray depict
+1302 condescending: smug arrogant pompous snarky sarcastic judgemental insulting disrespectful pretentious demeaning hypocritical judgmental obnoxious elitist presumptuous rude conceited ignorant hateful crass overbearing idiotic pedantic mocking childish clueless cocky insensitive pushy narcissistic infuriating hurtful bossy selfish tiresome grumpy obtuse argumentative cranky annoying irritating intimidating lazy miserable awful stubborn nasty
+1302 dismissive: disparaging unsympathetic cynical unhelpful incredulous exasperated unimpressed confrontational indifferent uninterested annoyed apathetic impatient offhand unfriendly oblivious angry irritated unhappy
+1302 brusque: gruff terse surly combative domineering grouchy snappy irritable
+1302 curt: stern cryptic
+1302 contemptuous: insolent indignant spiteful callous vindictive resentful unkind petulant uncaring belligerent thoughtless vulgar hostile heartless cruel grumbling caustic
+1302 disdainful: haughty imperious aloof disinterested
+1302 abrupt: unpleasant harsh blunt strange puzzling unbearable maddening dreadful confusing terrible difficult frustrating aggressive horrible
+1302 discourteous: impolite inconsiderate uncooperative
+1303 accusingly: threateningly
+1303 curtly: coldly nonchalantly coolly abruptly
+1303 brusquely: rudely heatedly
+1303 sternly: pointedly angrily grimly harshly bluntly emphatically flatly forcefully loudly adamantly vehemently gravely fiercely bitterly
+1303 dismissively: jokingly
+1303 condescendingly: mockingly arrogantly sarcastically meanly annoyingly
+1303 irritably: crossly tiredly impatiently furiously
+1304 insecurity: insecurities inadequacy helplessness powerlessness loneliness frustration despair jealousy fear inferiority uncertainty desperation misery immaturity concern weakness intimidation stress worry attitude problem
+1304 vulnerability: vulnerabilities fragility
+1304 deference: reverence politeness admiration formality civility respect kindness manners honesty
+1304 apprehension: anxiousness anxiety guilt emotion terror agitation emotions innocence mind
+1304 timidity: cowardice shyness naivety unwillingness inexperience humility smallness modesty
+1304 unease: discontent distrust bewilderment mistrust unhappiness nervousness resentment turmoil reluctance anguish confusion discomfort feelings tension
+1304 trepidation: dismay disappointment dread eagerness hesitation sadness fright excitement embarrassment annoyance awkwardness curiosity awe panic feeling doubt
+1304 submissiveness: passivity gentleness obedience
+1305 reveal: uncover discover unveil disclose confirm show tell say
+1305 demonstrate: evaluate examine prove identify establish recognize explain characterize evidence suggest represent indicate observe understand present analyze investigate exhibit learn recognise teach introduce explore discuss
+1305 illustrate: describe summarize exemplify outline visualize elucidate analyse
+1305 highlight: showcase display
+1305 emphasize: reflect reinforce accentuate imply clarify reiterate define underscore underline exaggerate delineate critique
+1305 convey: communicate evoke embody articulate interpret comprehend express signify discern acknowledge appreciate
+1305 expose: ridicule
+1305 portray: depict criticize characterise criticise parody
+1305 capture: picture
+1401 metaphor: narrative irony imagery paradox myth phrase trope microcosm reflection word illustration story synonym way disguise
+1401 symbol: token image sign name
+1401 analogy: idea example comparison
+1401 allegory: symbolism parable depiction fable tale conceit portrayal
+1401 representation: reference
+1401 parallel: embodiment
+1401 emblem: motif
+1402 symbolize: embody evoke depict commemorate honor celebrate
+1402 signify: denote imply convey acknowledge proclaim emphasize affirm emphasise declare honour
+1402 signal: parallel
+1402 represent: reflect constitute indicate define describe demonstrate present illustrate mean explain bring communicate suggest highlight reveal show
+1403 helplessly: uncontrollably silently crazily weakly
+1403 mournfully: grimly
+1403 sorrowfully: guiltily soberly unhappily touchingly earnestly
+1403 despairingly: fearfully brokenly
+1403 tearfully: movingly bitterly vehemently
+1403 inconsolably: hysterically
+1403 woefully: hopelessly pathetically miserably dreadfully shockingly depressingly painfully sadly tragically
+1403 desperately: suddenly finally eventually fiercely passionately simply certainly quickly really again
+1403 frantically: furiously nervously anxiously angrily loudly fervently repeatedly wildly
+1404 intensify: deepen strengthen
+1404 heighten: enhance provoke
+1404 amplify: mimic signal
+1404 emphasize: reinforce demonstrate imply illustrate characterize exemplify reiterate underscore suggest underline prove expose
+1404 convey: communicate evoke portray embody articulate describe express elicit signify depict encapsulate betray imitate tell
+1404 reflect: represent indicate affect highlight explain reveal increase mean show confirm
+1405 poignant: evocative heartfelt haunting sobering somber melancholy bittersweet profound mournful ironic memorable touching eerie remarkable sombre jarring solemn stark evident
+1405 agonizing: torturous hellish frustrating pained distressing tormenting grievous torturing
+1405 heartbreaking: gutwrenching wrenching shocking disheartening depressing disturbing infuriating upsetting sorrowful emotional disconcerting surprising troubling embarrassing disappointing pitiful hurtful dismal lonely
+1405 devastating: catastrophic disastrous crippling severe brutal tremendous shattering serious traumatic crushing significant striking powerful
+1405 tragic: horrific unfortunate sad dramatic appalling shameful senseless apparent absurd obvious
+1405 harrowing: horrifying terrifying gruesome unnerving grim bleak
+1405 unbearable: intolerable maddening insufferable dreadful unpleasant miserable terrible awful horrid horrible sickening overwhelming oppressive hopeless stressful wretched cruel unhappy bitter difficult pointless unjust bad noticeable
+1405 excruciating: painful humiliating ghastly intense acute
+1501 heighten: arouse elevate enhance augment stimulate excite emphasise emphasize rouse maximise
+1501 generate: create produce construct increase maximize make build induce accumulate boost trigger inject get add
+1501 establish: maintain develop strengthen demonstrate provide expand promote encourage sustain introduce incorporate bring foster raise give grow put
+1501 intensify: deepen worsen
+1501 instill: inspire engender cultivate reinforce impart infuse
+1501 evoke: conjure elicit convey embody provoke depict portray symbolize reflect reveal
+1501 amplify: magnify
+1501 ignite: spark incite stir
+1502 frantic: furious panicked breathless panicky desperate twitchy overwhelmed ominous eerie aggressive fraught
+1502 agitated: anxious frightened disoriented alarmed angry exasperated flustered disturbed enraged impatient bewildered indignant uneasy perplexed fearful terrified distraught annoyed apprehensive restless frustrated jittery infuriated incensed perturbed puzzled excitable unsettled shaken skittish preoccupied nervous unhappy amused jumpy dazed dismayed stressed hesitant uncomfortable tense upset rattled troubled
+1502 unhinged: bonkers unnerving edgy
+1502 deranged: demented crazed lunatic psychopathic maniacal murderous loony insane sadistic bloodthirsty vengeful fanatical rabid diabolical vicious malevolent tormented sinister creepy demonic ruthless violent devious menacing devilish evil looney deceitful mysterious spooky haunted
+1502 hysterical: absurd silly melodramatic raving horrified incoherent outraged frightening disturbing horrifying funny terrifying bizarre disconcerting unconvincing dramatic insincere
+1502 paranoid: delusional neurotic obsessive irrational crazy obsessed scared mad afraid arrogant confused hypocritical illogical worried suspicious scary weird sick dishonest strange wary hostile ashamed ill troubling concerned odd serious
+1502 unstable: erratic volatile dangerous unreliable unbalanced untrustworthy shaky
+1502 frenzied: feverish delirious berserk
+1502 manic: psychotic hyperactive compulsive depressed hyper emotional
+1503 obsessively: intensely continually
+1503 insistently: incessantly earnestly
+1503 emphatically: flatly unequivocally vehemently pointedly bluntly plainly forcefully eloquently truthfully passionately openly repeatedly clearly strongly candidly frankly sincerely genuinely
+1503 frantically: madly hurriedly nervously desperately impatiently anxiously angrily hastily constantly suddenly erratically
+1503 hysterically: uncontrollably crazily loudly wildly weirdly insanely disturbingly strangely
+1503 feverishly: fervently eagerly
+1503 breathlessly: excitedly sarcastically fearfully suspiciously
+1503 agitatedly: worriedly
+1504 rhythm: melody staccato phrasing pacing tune sound music mood rhyme beat tone song breath tenor movement voice
+1504 cadence: inflection intonation fluency
+1504 tempo: timbre pause
+1504 pace: momentum speed way feel feeling
+1504 pulse: frequency intensity heartbeat resonance meter
+1504 delivery: order quality
+1504 syntax: grammar language format
+1504 flow: stream energy air timing manner effect structure line
+1505 indicate: determine identify evidence verify underscore underline
+1505 imply: presume denote mean convey dictate emphasise
+1505 suggest: explain consider recommend expect say clarify advise confirm decide predict imagine warn
+1505 insinuate: betray confess
+1505 reveal: uncover expose disclose show highlight testify
+1505 demonstrate: illustrate prove emphasize establish reinforce validate communicate

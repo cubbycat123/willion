@@ -4,7 +4,7 @@ speech and how often it turns up in English.
 
     python tools/build_lexicon.py SOURCES_DIR data/lexicon.js [work.json]
 
-SOURCES_DIR holds the raw inputs (see README, "Rebuilding the word data"):
+SOURCES_DIR holds the raw inputs (see README, "Rebuild the word data"):
     wn/wordnet31/      WordNet 3.1 dictionary files
     cmu/cmudict/       CMU Pronouncing Dictionary (for "a" versus "an")
     npm/node_modules/  wordlist-english (SCOWL), naughty-words, cuss
@@ -22,6 +22,8 @@ from spellings import plain
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC, OUT = sys.argv[1], sys.argv[2]
 WORK = sys.argv[3] if len(sys.argv) > 3 else None
+
+extra = json.load(open(os.path.join(HERE, "extra_words.json")))
 
 # One bit per thing a word can be. js/judge.js reads the same table.
 ADJ, ADV, PAST, PPART, BASE, THIRD, ING, NOUN, PLURAL, COMP, OTHER, NAME, AN = (1 << i for i in range(13))
@@ -118,9 +120,16 @@ for w in list(scowl):
             stems = (w[:-2], w[:-3] + "y" if w.endswith("ily") else "", w[:-1] + "e", w[:-2] + "l", re.sub("ally$", "", w))
             if any(s and tags.get(s, 0) & (ADJ | ING | PPART) for s in stems): add(w, ADV)
     if w not in tags and w.endswith("ness"): add(w, NOUN)
+def a_verb(w):
+    """contextualize, screenshot: there is an -ing form and an -ed form too"""
+    ing, ed = {w + "ing", re.sub("e$", "", w) + "ing", w + w[-1] + "ing"}, {w + "ed", w + "d", re.sub("y$", "ied", w), w + w[-1] + "ed"}
+    return len(w) > 3 and w in scowl and w not in extra["names"] and any(x in scowl for x in ing - {w}) and any(x in scowl for x in ed - {w})
 def guess(w):
     """Real words that no source gives a part of speech for: go by the ending."""
     T = lambda s: tags.get(s, 0)
+    if w in extra["names"]: return OTHER
+    if a_verb(w): return BASE
+    if w.endswith("s") and a_verb(w[:-3] + "y" if w.endswith("ies") else w[:-1]): return THIRD
     if w.endswith("ed") and (w[:-2] in scowl or w[:-1] in scowl or w[-3:-2] == w[-4:-3] or re.match("(un|re|de|mis|over|out)", w)): return PAST | ADJ
     if w.endswith("ing"): return ING
     if w.endswith("ness") or re.search("(ity|ment|ion|ism|ship|hood|ability|ance|ence)$", w): return NOUN
@@ -152,13 +161,19 @@ either neither some any such another other gonna wanna gotta hello hey oh wow ou
 for w in only_glue: tags[w] = OTHER
 
 # ---------------------------------------------------------------- house additions
-extra = json.load(open(os.path.join(HERE, "extra_words.json")))
 BITS = {"adj": ADJ, "adv": ADV, "past": PAST | PPART, "noun": NOUN, "plural": PLURAL}
 manual_zipf, display = {}, {}
 for kind, words in extra["add"].items():
     for w, z in words.items():
         key = re.sub(r"[^a-z]", "", w.lower())
-        tags[key] |= BITS[kind]; manual_zipf[key] = z
+        if kind != "verb": forms = {key: BITS[kind]}
+        else:                                # regular ones only: reframe, reframes, reframed, reframing. Also the British spelling
+            forms = {}
+            for v in {key, re.sub("ize$", "ise", key)}:
+                stem = v[:-1] if v[-1] in "ey" else v
+                y = v[-1] == "y"
+                forms |= {v: BASE, stem + "ies" if y else v + "s": THIRD, stem + ("ied" if y else "ed"): PAST | PPART, v + "ing" if y else stem + "ing": ING}
+        for form, bits in forms.items(): tags[form] |= bits; manual_zipf[form] = z
         if key != w: display[key] = w
 for w, fix in extra["retag"].items():
     tags[w] = sum(BITS.get(k) or {"base": BASE, "ing": ING, "third": THIRD, "part": PPART, "comp": COMP, "other": OTHER}[k] for k in fix.split())

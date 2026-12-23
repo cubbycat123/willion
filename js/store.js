@@ -1,5 +1,5 @@
 /* Saved progress (localStorage, with an in-memory stand-in where that is blocked),
-   and the daily deal: which five sentences belong to which date. */
+   and the daily deal: which paragraph belongs to which date. */
 (function () {
   "use strict";
   const WS = (window.WS = window.WS || {});
@@ -40,59 +40,25 @@
     return new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1) - n;
   };
 
-  /* ---------- seeded shuffles ---------- */
-  function rng(seed) {
-    let a = seed >>> 0;
-    return () => {
-      a = (a + 0x6d2b79f5) | 0;
-      let t = Math.imul(a ^ (a >>> 15), 1 | a);
-      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-    };
-  }
-  function shuffle(list, rand) {
+  /* ---------- the deal: a game is one paragraph, with its sentences in order ---------- */
+  const ids = (p) => p.sentences.map((s) => s.id), names = WS_PARAGRAPHS.map((p) => p.of);
+  // One paragraph a day, from the first to the last and then again. The Essays section goes through the same texts in the same order
+  const ofDay = (n) => WS_PARAGRAPHS[(((n - 1) % names.length) + names.length) % names.length];
+  WS.dailyIds = (n) => ids(ofDay(n));
+
+  function shuffle(list) {
     const a = list.slice();
-    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
     return a;
   }
-
-  /* One cycle deals every sentence once, five a day, with the parts of speech spread out.
-     No sentence shows up on two days running, even across the seam between cycles. */
-  const cycles = [];
-  function cycle(c) {
-    const per = WS_CONFIG.roundsPerGame, ids = WS_SENTENCES.map((s) => s.id), days = Math.max(1, Math.floor(ids.length / per));
-    for (let k = cycles.length; k <= c; k++) {
-      const last = k ? cycles[k - 1][days - 1] : [];
-      for (let salt = 0; ; salt++) {
-        const r = rng(9176 + k * 7919 + salt * 104729);
-        const byPos = {};
-        shuffle(WS_SENTENCES, r).forEach((s) => (byPos[s.pos] = byPos[s.pos] || []).push(s.id));
-        const line = shuffle(Object.values(byPos), r).flat().slice(0, days * per);
-        const hands = Array.from({ length: days }, () => []);
-        line.forEach((id, i) => hands[i % days].push(id));
-        const dealt = shuffle(hands, r).map((h) => shuffle(h, r));
-        if (salt > 60 || !dealt[0].some((id) => last.includes(id))) { cycles[k] = dealt; break; }
-      }
-    }
-    return cycles[c];
-  }
-  WS.dailyIds = function (n) {
-    const days = Math.max(1, Math.floor(WS_SENTENCES.length / WS_CONFIG.roundsPerGame));
-    const i = n >= 1 ? n - 1 : days * 400 + n - 1;       // a device clock set before launch still gets a game
-    return cycle(Math.floor(i / days))[((i % days) + days) % days];
-  };
-
-  /* Endless: work through a shuffled deck, reshuffling when it runs out */
+  /* Endless: work through a shuffled deck. Fresh cards go under the last few, so no paragraph comes back at once.
+     Today's paragraph is left out, because it would give away the daily game. */
   WS.drawPractice = function () {
-    const per = WS_CONFIG.roundsPerGame, all = WS_SENTENCES.map((s) => s.id);
-    let deck = read().deck.filter((id) => all.includes(id));
-    const hand = deck.splice(0, per);
-    if (hand.length < per) {
-      const rest = shuffle(all.filter((id) => !hand.includes(id)), Math.random);
-      hand.push(...rest.splice(0, per - hand.length));
-      deck = rest;
-    }
-    save({ deck });
-    return hand;
+    const today = ofDay(WS.dayNumber()).of;
+    let deck = read().deck.filter((of) => names.includes(of));
+    if (deck.length < 4) deck = deck.concat(shuffle(names.filter((of) => !deck.includes(of))));
+    const drawn = deck.find((of) => of !== today) || today;
+    save({ deck: deck.filter((of) => of !== drawn) });
+    return ids(WS_PARAGRAPHS.find((p) => p.of === drawn));
   };
 })();

@@ -1,0 +1,145 @@
+# Adjectives. "fits" words are sorted by themselves: Basic if they are in basic_words.txt, Too Niche if they are in rare_words.txt, else Strong
+
+[102]
+perfect: monotonous bleak tedious dreary relentless futile meaningless desolate joyless
+strong: endless interminable constant continuous repetitive mundane weary barren repeating drawn-out slow-moving ever-growing worn-out soul-sucking long-lasting god-forsaken
+fits: long boring sad dark slow dull gray cold lonely flat dead useless painful miserable terrible horrible awful bad unhappy tiring steady black silent quiet ugly scary
+fits: never-ending unending unchanging ceaseless unbroken infinite eternal perpetual everlasting uninterrupted unceasing incessant limitless boundless
+fits: hopeless pointless purposeless aimless senseless worthless hollow lifeless soulless colorless faceless featureless identical uniform predictable uneventful unvarying
+fits: dismal gloomy somber grim sorrowful mournful depressing tragic doomed cursed nightmarish torturous unbearable agonizing cruel merciless pitiless harsh stagnant static drab lackluster insipid
+fits: mind-numbing soul-crushing soul-destroying unfulfilling tiresome wearisome exhausting plodding creeping crawling solitary inescapable inevitable unavoidable grueling sluggish dusty shadowy
+fits: joyless cheerless loveless sunless dispiriting disheartening oppressive bland humdrum depressive forlorn melancholy melancholic nihilistic existential absurd suffocating burdensome lamentable continual fruitless banal mindless maddening frustrating unrelenting unpleasant uninteresting disappointing trivial intolerable stressful immeasurable frightening lonesome forgettable hellish laborious arduous disturbing dreadful wretched haunting deserted needless pale
+basic: straight thick heavy normal ordinary routine large big huge great simple
+unfit: thin new different similar special certain daily possible steep narrow clear sharp blurry broken countless numerous vast strange weird ominous
+unfit r: empty vacant blank void
+no: happy bright beautiful short quick fast
+
+[202]
+perfect: compassionate benevolent selfless humane altruistic magnanimous devoted noble empathetic
+strong: generous thoughtful considerate humble beloved honorable courageous just faithful loyal strong-willed strong-minded well-meaning hard-working open-minded level-headed
+fits: kind caring loving gentle warm honest brave wise fair helpful friendly supportive responsible strong powerful successful popular famous smart intelligent careful sensitive patient good-hearted
+fits: sympathetic merciful charitable unselfish benign gracious kind-hearted big-hearted warm-hearted soft-hearted tender-hearted good-natured tender affectionate giving fatherly paternal parental dedicated committed respectable respected admirable virtuous righteous upright trustworthy conscientious attentive understanding philanthropic bighearted public-spirited self-sacrificing
+fits: heroic patriotic inspiring exemplary principled dependable reliable accountable approachable humanitarian protective nurturing concerned sincere genuine moral ethical dutiful worthy esteemed adored capable effective competent moderate mild tolerant lenient forgiving modest down-to-earth outstanding superb decent splendid marvellous exceptional commendable remarkable sensible extraordinary efficient steadfast passionate phenomenal diligent resolute amiable encouraging impressive inspirational prudent tremendous magnificent pleasant revered valiant godly courteous gallant welcoming important truthful renowned polite reputable knowledgeable useful pious hospitable
+basic p: good great nice amazing excellent wonderful perfect ideal fantastic awesome incredible lovely sweet special happy big brilliant terrific marvelous
+niche: beneficent munificent eleemosynary bounteous solicitous
+unfit: democratic political military roman religious rich wealthy handsome young old busy strict serious quiet shy proud confident bold fearless mighty natural charismatic persuasive
+no: ambitious cruel selfish greedy evil ruthless tyrannical bad mean corrupt arrogant power-hungry weak terrible dangerous false angry
+
+[301]
+perfect: resilient undaunted steadfast tenacious fearless persistent indomitable unwavering hardy
+strong: courageous faithful constant unafraid determined enduring optimistic strong-willed strong-minded iron-willed free-spirited light-hearted single-minded thick-skinned ever-present hard-working headstrong
+fits: brave stubborn tough patient confident enthusiastic strong little small tiny beautiful happy free lovely pretty cute sweet wild cheerful joyful loyal gentle warm calm peaceful magical musical kind friendly powerful reliable steady proud special amazing wonderful lively playful
+fits: unyielding unbreakable relentless tireless sturdy unstoppable invincible unshakable unshakeable gallant valiant plucky spirited intrepid selfless generous comforting reassuring uplifting inspiring heroic noble humble robust rugged bold daring gutsy untiring unbeatable unconquerable immortal eternal undying undefeated unbowed defiant rebellious resolute persevering diligent dauntless doughty stalwart stouthearted stout-hearted lionhearted unfaltering unflinching unflagging indefatigable vigorous mighty radiant dependable trusty serene graceful melodious tuneful jubilant merry chirpy buoyant feathered soaring winged untamed dogged staunch durable glorious resourceful everlasting upbeat energetic feisty splendid cheery brilliant fierce marvelous marvellous enchanting audacious joyous passionate delightful inspirational ardent consistent welcoming fervent magnificent soothing rousing superb remarkable majestic fine extraordinary gorgeous charming loving unrelenting captivating terrific excellent
+basic p: good great nice
+unfit: big yellow blue white black colorful loud noisy old young fast quick busy singing flying clever smart rare exotic angry hungry lucky perfect golden delicate mysterious strange weird crazy silly lonely lost
+unfit r: hopeful stormy
+no: weak fragile sad scared dead timid afraid shy lazy tired quiet silent caged frightened cowardly
+
+[402]
+perfect: isolated abandoned alienated rejected desolate ostracized forsaken shunned marginalized
+strong: ignored trapped unwanted unloved hopeless worthless helpless invisible betrayed bitter resentful miserable cut-off fed-up worn-out
+fits: lonely sad alone unhappy upset bad terrible awful horrible angry mad depressed empty cold broken scared afraid frightened frustrated jealous different ugly ashamed tired sorry hurt hated hopeless left-out useless small weak powerless confused disappointed stressed uncomfortable unimportant unwelcome
+fits: excluded outcast friendless forlorn heartbroken devastated wretched despairing despondent disconsolate melancholy downcast dejected crestfallen crushed wounded despised detested dehumanized vulnerable neglected solitary lonesome disconnected segregated unaccepted misunderstood scorned spurned exiled banished discarded deserted tormented anguished furious vengeful hostile bereft estranged homeless unwanted overlooked disregarded unappreciated insignificant inferior humiliated degraded monstrous inhuman grief-stricken inconsolable brokenhearted broken-hearted heavyhearted hollow numb disheartened discouraged demoralized disillusioned withdrawn detached lovelorn castaway woebegone
+fits: enraged outraged aggrieved embittered wronged mistreated victimized oppressed persecuted condemned cursed insecure anxious suffering sorrowful mournful gloomy glum blue low distraught distressed troubled forgotten disenfranchised inconsequential dismal
+unfit: nervous hungry bored guilty quiet shy strange weird sick dead lucky evil dangerous separate suspicious remorseful regretful unsure
+no: happy loved welcome proud excited free calm good great accepted included safe comfortable glad grateful peaceful
+basic: lost
+unfit r: shut-out
+
+[502]
+perfect: ambivalent torn conflicted hesitant doubtful indecisive regretful wistful uneasy
+strong: uncertain undecided unsettled troubled skeptical dubious nostalgic remorseful pensive reflective thoughtful dissatisfied unsatisfied insecure divided restless apprehensive tentative wary puzzled perplexed bewildered baffled anxious haunted guilt-ridden guilt-stricken half-hearted
+fits: unsure confused bad sad nervous curious guilty sorry worried upset stressed cautious disappointed frustrated scared afraid unhappy lost strange weird uncomfortable tense
+fits: equivocal irresolute vacillating melancholy melancholic discontented discontent disturbed plagued mystified unconvinced contemplative flustered disquieted rueful irritated self-conscious unresolved vexed tormented agitated disoriented dismayed overwhelmed trapped stuck wondering questioning emotional sentimental lousy dreadful silly miserable displeased disillusioned mad confounded distraught pained disgruntled resentful bothered concerned stupid discouraged forlorn hurt somber sombre awkward reluctant introspective brooding
+basic: funny odd
+basic: terrible awful horrible
+unfit: angry annoyed embarrassed ashamed jealous lonely tired sick depressed bored indifferent neutral different serious strong mixed unlucky surprised shocked helpless hopeless devastated bitter unfulfilled incomplete fearful heartbroken mortified terrified pathetic infuriated dazed stunned disgusted wry amused worse
+no: happy sure confident certain satisfied content good great proud glad fine okay calm comfortable relaxed excited grateful lucky alright
+
+[602]
+perfect: ironic hollow absurd futile ludicrous pathetic pompous laughable delusional
+strong: meaningless ridiculous foolish comic vain tone-deaf self-absorbed self-centered self-centred short-sighted over-the-top out-of-date big-headed stuck-up power-hungry two-faced out-of-place out-of-touch narrow-minded close-minded far-fetched half-baked self-important power-mad
+fits: empty silly sad funny stupid dumb crazy strange weird odd wrong false fake weak useless untrue boring small fake
+fits: farcical preposterous nonsensical senseless pointless worthless powerless insignificant trivial inconsequential tragic pitiful pitiable misplaced inappropriate hypocritical contradictory paradoxical unconvincing exaggerated overblown outdated obsolete faint arrogant conceited boastful presumptuous grandiose pretentious bombastic deluded comical deceptive misleading inane idiotic risible fatuous vacuous grandiloquent overconfident immodest hubristic irrelevant incongruous insincere unbelievable implausible outlandish asinine childish naive void valueless forlorn embarrassing humorous amusing hilarious disingenuous ill-suited inflated comedic goofy lame ineffectual awkward grotesque trite misguided insane banal outrageous surreal shameful wretched mindless unwise mad feeble unrealistic bizarre narcissistic contrived unreasonable irrational cocky smug improbable illogical baseless fanciful fruitless self-serving hopeless
+basic: strange
+unfit: quiet sarcastic mocking bitter dark cold old ancient lonely scary broken dead haunting eerie distant faded loud sorrowful mournful confusing mysterious bad terrible awful horrible angry cruel rude harsh disturbing poignant wry insulting annoying disgraceful creepy disrespectful cynical surprising unusual infuriating unnecessary sick quirky selfish satirical
+unfit r: proud
+no: powerful impressive mighty great strong majestic grand inspiring magnificent important wise true beautiful humble good nice convincing
+
+[702]
+perfect: suppressed repressed concealed unspoken unexpressed buried stifled smothered internalized
+strong: unresolved bottled-up pent-up silenced restrained disguised masked festering simmering built-up locked-up deep-seated deep-rooted held-back
+fits: hidden silent quiet secret inner internal private kept ignored unheard deep untold covered uncontrolled
+fits: unsaid unvoiced unuttered undisclosed unacknowledged unaddressed undeclared unshared denied muted mute wordless voiceless invisible unseen nursed nurtured harbored stored trapped locked swallowed smoldering brooding seething bottled contained withheld pent veiled covert inward unreleased untreated unnoticed unrecognized unarticulated undiscussed unmentioned unrevealed secretive tacit subdued hushed latent subterranean submerged dormant unprocessed neglected imprisoned caged inhibited camouflaged cloaked hoarded underlying subconscious unconscious lingering confined innermost disregarded undetected
+unfit: strong great dark burning bitter raw pure cold slow lonely unhealthy dangerous endless constant intense unforgiven unsolved unfinished growing old real stubborn violent bad controlled forgotten intrinsic
+no: loud spoken expressed open voiced public released visible obvious shared said told
+
+[803]
+perfect: vivid striking memorable evocative apt imaginative witty compelling fitting
+strong: effective descriptive telling creative unique original humorous graphic expressive amusing thought-provoking hard-hitting mean-spirited light-hearted down-to-earth matter-of-fact well-written cold-hearted straightforward
+fits: strange funny good clever interesting strong great surprising perfect beautiful nice odd weird simple short cool excellent wonderful fun negative dark cold sharp meaningful famous suitable cruel sad fantastic smart comic
+fits: unexpected inventive ingenious poetic harsh cutting biting mocking satirical comical playful whimsical quirky peculiar bizarre concrete revealing symbolic precise potent resonant pointed insulting unflattering curious insightful perceptive masterful skillful picturesque lively colorful rich figurative hilarious entertaining fresh unforgettable impactful arresting eye-catching noteworthy remarkable extraordinary exceptional captivating artful well-chosen pithy droll suggestive unconventional incisive trenchant illuminating stark bleak visual pictorial derisive scathing intriguing fascinating vibrant startling masterly exquisite stunning artistic distinctive deft innovative fanciful amazing superb lyrical astonishing haunting marvellous eloquent delightful impressive enchanting dazzling emotive breathtaking incredible charming riveting provocative profound outstanding spectacular poignant intelligent notable puzzling lovely appealing bright splendid enlightening astute instructive wry grim enjoyable magnificent shrewd succinct cunning comedic inspired
+basic p: good great nice interesting wonderful excellent fantastic perfect brilliant marvelous
+unfit: common long lonely silly rude sarcastic metaphorical literary literal new dramatic emotional confusing complex detailed deep solitary ironic
+unfit: fishy tremendous exciting adept thrilling inspiring thoughtful creepy disturbing irreverent awkward surreal obvious frightening shocking hysterical crazy
+no: bad boring weak wrong happy empty
+basic: powerful unusual awesome
+
+[904]
+perfect: dehumanizing absurd satirical cynical calculating mercenary unromantic callous demeaning
+strong: cruel harsh shocking old-fashioned disrespectful insulting impersonal possessive materialistic transactional tone-deaf matter-of-fact mean-spirited cold-hearted cold-blooded narrow-minded close-minded one-sided one-dimensional self-centered self-centred light-hearted no-nonsense straight-faced deadpan thought-provoking money-minded money-hungry hard-hitting backhanded classist
+fits: strange weird funny bad rude cold terrible odd horrible awful unusual surprising clever greedy selfish unfair mean wrong unkind disgusting stupid silly crazy evil sad gross
+fits: objectifying degrading derogatory offensive humorous ironic sarcastic mocking comical ridiculous ludicrous witty amusing hilarious peculiar bizarre unexpected blunt heartless inhuman unfeeling detached businesslike practical pragmatic condescending belittling sexist outdated crude disturbing unsentimental superficial shallow insensitive disparaging unflattering creepy arrogant presumptuous entitled misogynistic patronizing preposterous outrageous inconsiderate distasteful tasteless repulsive appalling inappropriate loveless emotionless economic commercial dismissive ruthless troubling telling revealing startling facetious tongue-in-cheek jaded worldly inhumane unnerving barbaric hurtful crass vulgar brutal disconcerting pompous unacceptable intriguing soulless horrifying unjust outlandish disgraceful thoughtless merciless sickening dreadful foolish alarming nonsensical repugnant revolting vile terrifying grotesque sadistic abhorrent ghastly deplorable atrocious shameful despicable hideous spiteful dumb curious puzzling irreverent wry hateful
+unfit: formal legal serious simple common short interesting careful strong direct indirect different angry confusing dark dangerous pretentious frightening unrealistic unprofessional childish hypocritical illogical annoying depressing obvious meaningless useless insightful poignant pathetic
+no: romantic loving sweet lovely beautiful nice kind good great normal perfect respectful wonderful polite
+basic: nasty
+
+[1002]
+perfect: assertive courageous defiant audacious self-assured outspoken fearless spirited resolute
+strong: bold confident determined independent direct frank unafraid iron-willed thick-skinned quick-witted free-spirited level-headed single-minded self-reliant self-aware open-minded no-nonsense fed-up well-spoken matter-of-fact hot-headed
+fits: brave tough strong smart angry intelligent clever wise proud honest stubborn curious free crazy foolish rude serious upset mad open
+fits: daring dauntless intrepid plucky gutsy feisty headstrong strong-willed strong-minded opinionated forthright candid blunt dignified self-respecting self-confident valiant heroic passionate rebellious impudent impertinent insolent cheeky brazen reckless desperate undaunted empowered principled hotheaded unashamed unapologetic unflinching ballsy confrontational vocal articulate self-possessed poised indignant tenacious steadfast valorous doughty stouthearted fierce firm brash bullheaded forceful liberated indomitable uninhibited spunky sassy vivacious inquisitive irreverent uncompromising astute outraged resourceful enraged witty sensible insightful perceptive infuriated sincere dogged eloquent aggressive impassioned truthful persuasive unwavering shrewd saucy lively combative exasperated
+unfit: good kind mature careful patient loyal lucky old young beautiful calm perfect educated furious stupid emotional sensitive caring hardworking important skilled annoyed frustrated resentful incensed staunch empathetic enthusiastic happy unhappy worried charismatic stoic compassionate eager offended thoughtful mischievous
+no: rich powerful wealthy shy timid quiet scared afraid weak fearful silent poor obedient nervous
+
+[1102]
+perfect: unattainable futile doomed illusory elusive hopeless delusional idealistic shattered
+strong: unrealistic ruined destroyed faded fruitless pointless meaningless tragic irretrievable out-of-reach short-sighted one-sided soul-crushing short-lived long-gone long-lost far-off faraway self-defeating self-destructive dead-end make-believe rose-tinted rose-colored
+fits: impossible dead over sad useless foolish broken lost empty false fake silly crazy finished ended done unnecessary worthless fading stupid unreal wrong
+fits: unreachable unachievable impractical unfulfilled unfulfillable unrealizable naive deluded heartbreaking vain crushed hollow imaginary fantastical fanciful idealistic romanticized obsolete outdated nostalgic unsuccessful fleeting ephemeral distant far-fetched unlikely improbable flawed misguided misplaced irrational unobtainable inaccessible insurmountable unworkable illogical unfeasible quixotic utopian chimerical moribund ill-fated irrecoverable expired extinct absurd ridiculous ludicrous pathetic senseless baseless groundless wasted withered lifeless pitiful heart-breaking unsustainable unsalvageable irreparable untenable idealized unfounded unbelievable implausible poignant dying wishful ineffectual unreasonable irrelevant depressing dubious nonsensical laughable untrue preposterous antiquated insane feeble
+unfit: beautiful old big great childish strange romantic selfish expensive dangerous obsessive unhealthy lonely late unclear unfinished incomplete changed different forgotten boring insatiable corrupt temporary needless inconsequential whimsical superfluous overblown incomprehensible ironic
+unfit r: gone past
+no: possible realistic alive achievable real true attainable good perfect successful
+
+[1202]
+perfect: tenacious resolute undaunted steadfast driven persistent resilient indomitable unwavering
+strong: determined motivated dedicated committed passionate devoted courageous focused eager diligent defiant relentless iron-willed thick-skinned hot-headed free-spirited self-confident self-assured self-reliant clear-headed level-headed hard-headed quick-witted strong-willed strong-minded single-minded hard-working
+fits: brave stubborn enthusiastic patient strong smart intelligent clever wise curious hungry thirsty excited confident unafraid interested hardworking energetic active serious tough
+fits: persevering obstinate tireless unstoppable fearless bold daring ambitious keen studious obsessed desperate disciplined dauntless intrepid inexorable unyielding unshakable unshakeable zealous fervent ardent dogged headstrong pertinacious obdurate gritty inspired self-disciplined industrious insatiable valiant heroic audacious adamant unflinching unrelenting unflagging indefatigable inflexible bullheaded pigheaded purposeful decided set lionhearted plucky gutsy unbending uncompromising enthralled fixated absorbed engrossed mighty self-motivated gung-ho avid spirited invincible inquisitive staunch earnest conscientious resourceful impassioned willing fierce optimistic insistent forceful ingenious adventurous fanatical principled stoic rebellious proactive enterprising cunning hopeful astute attentive convinced intense
+unfit: good great kind free independent powerful talented angry careful busy proud lucky honest calm important young crazy reckless educated literate skilled special happy enduring faithful knowledgeable selfless imaginative gallant able exuberant
+no: weak lazy afraid scared shy foolish poor stupid tired
+
+[1302]
+perfect: condescending dismissive brusque patronizing curt contemptuous disdainful abrupt discourteous
+strong: harsh impatient aggressive hostile blunt arrogant stern sarcastic cold-hearted mean-spirited hard-hearted high-strung uptight hot-headed close-minded closed-minded narrow-minded self-centered self-centred self-absorbed self-important big-headed holier-than-thou high-and-mighty know-it-all passive-aggressive sharp-tongued no-nonsense matter-of-fact world-weary stuck-up tone-deaf
+fits: rude mean strict angry cold unfriendly unkind annoying annoyed bossy grumpy mad difficult demanding upset serious strange weird unpleasant unhelpful confusing horrible cruel lazy selfish stubborn bad proud terrible awful disrespectful impolite
+fits: ill-mannered insolent grouchy cranky irritable irritated haughty snobbish gruff surly churlish short-tempered bad-tempered ill-tempered confrontational uncooperative insensitive inconsiderate unsympathetic indifferent aloof distant scornful supercilious imperious intimidating judgmental critical superior snappish snappy testy crabby cantankerous grumbling argumentative unwelcoming unfeeling uncaring mocking snooty high-handed overbearing domineering frosty icy terse crusty pompous conceited exasperating frustrating infuriating obnoxious crude uncivil unmannerly offhand standoffish belligerent abrasive caustic peevish petulant moody uninterested bored unimpressed puzzling cryptic enigmatic obtuse pedantic tactless ungracious insulting demeaning heartless hateful hurtful callous crass vindictive irritating disparaging horrid pushy pretentious snarky spiteful combative dreadful vulgar tiresome thoughtless maddening cynical smug narcissistic presumptuous disinterested exasperated apathetic childish cocky incredulous oblivious ignorant miserable unbearable resentful indignant unhappy
+unfit: big blue sleepy tired quiet scary mysterious crazy wise smart funny silly loud busy confused old dangerous honest direct small evil languid elitist creepy frightening vicious hypocritical disgusting clueless irresponsible problematic bizarre disturbing enraged idiotic stupid curious
+no: polite kind nice friendly helpful caring gentle respectful welcoming patient good calm sweet
+basic: short cross nasty
+
+[1405]
+perfect: poignant agonizing heartbreaking devastating tragic harrowing unbearable excruciating heart-wrenching
+strong: depressing cruel bitter ironic distressing upsetting overwhelming touching soul-crushing soul-destroying tear-jerking heart-rending hard-hitting
+fits: painful sad terrible horrible awful difficult hard lonely shocking unfair emotional obvious real powerful serious noticeable deep heavy bad miserable severe stressful frustrating visible clear important dark
+fits: profound intense acute crushing shattering gut-wrenching sorrowful mournful isolating moving unjust senseless dramatic evident apparent stark pronounced significant conspicuous glaring lamentable grievous tormenting torturous torturing traumatic traumatizing bittersweet piercing striking unendurable insufferable intolerable grim sombre hurtful crippling wrenching disheartening dispiriting catastrophic calamitous jarring keen dreadful bleak wretched pitiful pitiable solemn inconsolable disappointing melancholy unfortunate heartfelt brutal haunting horrific appalling sickening troubling disastrous dismal pointless maddening disturbing ghastly hellish horrifying absurd disconcerting unhappy horrid unpleasant infuriating sobering eerie unnerving oppressive terrifying
+unfit: big great strange confusing scary dangerous dead empty angry final loud meaningful memorable valuable special scary impossible surprising humiliating embarrassing cold precious pathetic forlorn evocative deplorable hopeless pained gruesome discouraging shameful unacceptable remarkable tremendous problematic ridiculous laughable
+no: happy joyful cheerful funny good nice easy bearable small exciting pleasant beautiful
+
+[1502]
+perfect: frantic agitated unhinged deranged hysterical paranoid unstable frenzied manic
+strong: insane anxious disturbed disturbing tense restless distressed desperate guilty erratic delusional panic-stricken guilt-ridden guilt-stricken wound-up on-edge off-balance hot-headed fear-stricken horror-struck self-conscious half-mad grief-stricken highly-strung
+fits: nervous crazy mad scared angry worried stressed afraid frightened confused strange weird excited impatient dangerous violent evil emotional upset creepy scary sick wild suspicious serious ill uncomfortable dramatic ashamed stressed-out nuts bonkers loony
+fits: panicked panicky terrified uneasy troubled obsessed obsessive psychotic neurotic irrational excitable overexcited defensive unreliable untrustworthy feverish jumpy jittery edgy shaky unsettled maniacal unbalanced demented volatile furious aggressive frazzled overwrought distraught hyperactive hyper high-strung fidgety breathless worked-up rattled flustered fearful horrified haunted tormented overwhelmed twitchy psychopathic murderous sinister ominous unconvincing insincere hostile rabid raving berserk crazed delirious incoherent lunatic illogical apprehensive petrified fraught perturbed fanatical untruthful dishonest deceitful skittish wary shaken incensed unnerving eerie disconcerting troubling alarmed menacing demonic enraged frustrated infuriated outraged concerned melodramatic exasperated preoccupied horrifying frightening odd hesitant disoriented terrifying bizarre hypocritical diabolical mysterious devilish deceptive dismayed annoyed dazed spooky bewildered devious malevolent indignant perplexed absurd vengeful sadistic ruthless compulsive bloodthirsty vicious
+unfit: loud fast sad tired proud funny lonely rude unhappy hurt honest smart clever silly depressed drunk arrogant cruel cold bitter unsure upsetting haunting helpless startling cautious awkward timid contrived shocked stunned puzzled curious heartbroken amused foolish
+no: calm relaxed peaceful cool normal sane happy confident composed collected healthy quiet

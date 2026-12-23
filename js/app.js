@@ -30,6 +30,10 @@
   const tile = (t) => { const n = el("span", "tile t" + t); n.innerHTML = svg("t" + t); return n; };
   const totalOf = (rounds) => rounds.reduce((sum, r) => sum + r.score, 0);
   const rankOf = (rounds) => WS.rankOf(totalOf(rounds) / rounds.length);
+  // A game is one paragraph about one text. In the list of texts it may have a shorter name
+  const nameOf = (id) => { const t = (window.WS_TEXTS || []).find((x) => x.id === SENTENCE[id].of); return t ? J.cap(t.brief || t.title) : ""; };
+  // The results of a day, unless they are from an older version of the game with other sentences
+  const resultsOf = (day) => { const d = D.read().days[day]; return d && Array.isArray(d.rounds) && d.rounds.length && d.rounds.every((r) => SENTENCE[r.id]) ? d : null; };
   const persist = () => { if (game && game.mode === "daily") D.save({ game }); };
 
   function show(name) {
@@ -95,7 +99,7 @@
 
   /* ---------- title ---------- */
   // One word per category, lowest first
-  const DEMO = ["melted", "perambulated", "danced", "swayed", "twirled"];
+  const DEMO = ["melts", "betokens", "shows", "suggests", "symbolizes"];
   let demoTimer = 0;
   function demo(i) {
     clearTimeout(demoTimer);
@@ -147,11 +151,11 @@
     return g && g.mode === "daily" && g.day === WS.dayNumber() && Array.isArray(g.ids) && Array.isArray(g.rounds) && g.ids.every((id) => SENTENCE[id]) ? g : null;
   }
   function refreshTitle() {
-    const d = D.read(), n = WS.dayNumber(), done = d.days[n], open = openDaily();
+    const d = D.read(), n = WS.dayNumber(), done = resultsOf(n), open = openDaily();
     $("dateline").textContent = `No. ${n} · ` + new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" });
     const b = $("playDaily");
     b.textContent = done ? "See Today’s Results" : open ? "Resume Daily" : "Play Daily";
-    if (!done) b.append(" ", el("span", "", open ? `(Round ${Math.min(open.rounds.length + 1, open.ids.length)} of ${open.ids.length})` : `(${C.roundsPerGame} Rounds)`));
+    if (!done) b.append(" ", el("span", "", open ? `(Round ${Math.min(open.rounds.length + 1, open.ids.length)} of ${open.ids.length})` : `(${WS.dailyIds(n).length} Rounds)`));
     b.classList.toggle("ghost", !!done);
     $("playEndless").classList.toggle("ghost", !done);
     $("tonight").hidden = !done;
@@ -172,7 +176,7 @@
   }, 20000);
 
   function startDaily() {
-    const n = WS.dayNumber(), done = D.read().days[n], open = openDaily();
+    const n = WS.dayNumber(), done = resultsOf(n), open = openDaily();
     if (done) return summary({ mode: "daily", day: n, rounds: done.rounds, record: done.record }, false);
     if (!open) return begin({ mode: "daily", day: n, ids: WS.dailyIds(n) });
     game = open;
@@ -204,11 +208,15 @@
     game.end = round.end;
     persist();
 
+    $("textName").textContent = nameOf(s.id);
+    $("part").textContent = s.part;
     $("roundNo").textContent = `Round ${no} of ${game.ids.length}`;
     $("pips").textContent = "";
     game.ids.forEach((_, i) => $("pips").append(el("i", i < game.rounds.length ? "t" + game.rounds[i].tier : i === game.rounds.length ? "now" : "")));
     $("pos").textContent = WS.POS[s.pos].label;
     $("posHelp").textContent = WS.POS[s.pos].help;
+    $("before").textContent = "";
+    game.rounds.forEach((r) => { const n = el("span"); finished(n, r); $("before").append(n, " "); });
     $("sentence").innerHTML = '<span id="sA"></span><span class="blank"><b id="sWord"></b></span><span id="sB"></span>';
     $("wordLabel").textContent = "Your word. " + halves(s).join("blank");
     input.value = "";
@@ -250,11 +258,22 @@
     const free = room - $("answer").offsetTop;
     const reserve = $("sWord").textContent;
     if (reserve.length < 9) $("sWord").textContent = "mmmmmmm";     // measure as if a word were there, so typing doesn't change the size
-    let lo = 17, hi = wide.matches ? 62 : innerWidth >= 600 ? 50 : 38, best = 0;
-    while (lo <= hi) {
-      const mid = (lo + hi) >> 1;
-      line.style.fontSize = mid + "px";
-      if ($("answer").offsetHeight <= free && line.scrollWidth <= line.clientWidth + 1) { best = mid; lo = mid + 1; } else hi = mid - 1;
+    const fit = () => {
+      let lo = 17, hi = wide.matches ? 62 : innerWidth >= 600 ? 50 : 38, best = 0;
+      while (lo <= hi) {
+        const mid = (lo + hi) >> 1;
+        line.style.fontSize = mid + "px";
+        if ($("answer").offsetHeight <= free && line.scrollWidth <= line.clientWidth + 1) { best = mid; lo = mid + 1; } else hi = mid - 1;
+      }
+      return best;
+    };
+    // The paragraph so far only gets room that the sentence doesn't need
+    const before = $("before");
+    before.hidden = true;
+    const best = fit();
+    if (best && before.firstChild) {
+      before.hidden = false;
+      if (fit() < best) before.hidden = true;
     }
     line.style.fontSize = (best || 17) + "px";
     $("sWord").textContent = reserve;
@@ -307,6 +326,9 @@
     if (fitRound() < 19 && r.suggest) {               // no room for the full message beside the suggestion, so say less
       $("sayText").textContent = r.reason === "typo" ? "Did you mean this?" : "Close. Try this.";
       fitRound();
+    } else if (!fitRound()) {                         // the same without a suggestion: only the first sentence
+      $("sayText").textContent = $("sayText").textContent.replace(/([.!?]”?) .*/, "$1");
+      fitRound();
     }
     input.focus({ preventScroll: true });
   }
@@ -333,10 +355,10 @@
     if (worthAsking(r)) return appeal(typed, r, true);
     if (r.ok) finish(r); else outOfTime(typed, r);
   }
-  // There is no second Enter now, so a word the clock cut short ("surreptitiou", "jump") is finished for the player.
+  // There is no second Enter now, so a word the clock cut short ("symboliz", "show") is finished for the player.
   function outOfTime(typed, r) {
     const word = typed.toLowerCase();
-    if (r && r.suggest && (r.reason === "typo" || r.suggest.startsWith(word))) return finish(J.rule(r.suggest, round.s, round.ctx, word));
+    if (r && r.suggest && (["typo", "tense"].includes(r.reason) || r.suggest.startsWith(word))) return finish(J.rule(r.suggest, round.s, round.ctx, word));
     finish({ ok: false, word, score: 0, tier: 0, reaction: J.blank(round.s, round.ctx.used, word) });
   }
 
@@ -402,7 +424,8 @@
     });
     openTab("perfect");
     document.querySelector(".tabs").hidden = !$("list-perfect").firstChild;      // a new sentence whose words nobody has sorted yet
-    $("next").textContent = game.rounds.length < game.ids.length ? "Next Round" : "See Results";
+    const after = SENTENCE[game.ids[game.rounds.length]];
+    $("next").textContent = after ? `Next: ${after.part === s.part ? "More " : ""}${after.part}` : "See Results";
     $("leave").hidden = game.rounds.length >= game.ids.length;
     $("leave").textContent = game.mode === "daily" ? "Finish Later" : "End Practice";
     $("rSay").textContent = "";
@@ -440,7 +463,7 @@
     const scene = $("scene"), H = scene.clientHeight, side = wide.matches, card = $("card"), inner = card.querySelector(".inner"), up = climb.path.length - 1;
     // On a small screen, leave out what matters least so that the card never needs scrolling
     const row = (i) => TABS.map((c) => $("list-" + c).children[i]).filter(Boolean);
-    const spare = [row(2), [$("rMine")], [$("rSentence")], row(1), [$("rCommon").parentNode]];
+    const spare = [row(2), [$("rMine")], [$("rCommon").parentNode], row(1), [$("rSentence")]];
     const low = (n) => n.getBoundingClientRect().bottom, over = () => Math.max(...[...inner.children].map(low)) + inner.scrollTop - low(inner);
     const crowded = () => (side ? over() > 0.1 : card.offsetHeight > Math.max(H * 0.66, H - 215));
     spare.flat().forEach((n) => n.classList.remove("spare"));
@@ -542,33 +565,37 @@
   }
 
   const VERDICT = {
-    1: "A good start. Read the words below, then play again.",
-    2: "You are learning. Pick one word below, and use it tomorrow.",
-    3: "People understand you easily. Now trade simple words for stronger ones.",
-    4: "Strong, clear English. A few words could be even more exact.",
+    1: "A good start. Read the words below, then try another paragraph.",
+    2: "You are learning. Pick one word below, and use it in your next essay.",
+    3: "Your writing is clear. Now trade simple words for stronger ones.",
+    4: "Strong, clear writing. A few words could be even more exact.",
     5: "Strong words in the right places. The judge has a new favorite."
   };
   let shown = null;
   function summary(g, fresh) {
     stopAll();
     shown = g;
-    const sum = totalOf(g.rounds), rank = rankOf(g.rounds), daily = g.mode === "daily";
+    const sum = totalOf(g.rounds), rank = rankOf(g.rounds), daily = g.mode === "daily", name = nameOf(g.rounds[0].id);
     show("summary");
     $("verdict").className = "verdict t" + rank.n;
     $("sMark").setAttribute("href", "#d" + rank.n);
-    $("sKind").textContent = daily ? `Daily no. ${g.day}` : "Endless practice";
+    $("sKind").textContent = `${daily ? `Daily no. ${g.day}` : "Endless practice"} · ${name}`;
     $("sRank").innerHTML = "";
     $("sRank").append(el("span", "", twoLines(rank.name)[0] + " "), el("b", "", twoLines(rank.name)[1]));
     $("sQuip").textContent = VERDICT[rank.n];
+    // The whole paragraph with the player's words in it, and then what each word was worth
+    $("sPara").textContent = "";
     $("recap").textContent = "";
     g.rounds.forEach((r) => {
-      const li = el("li"), head = el("p", "got"), p = el("p");
-      head.append(el("b", "", r.tier ? WS.TIERS[r.tier - 1].name : "Out of Time"), el("span", "n", r.score));
-      finished(p, r);
+      const n = el("span", "t" + r.tier), li = el("li"), head = el("p", "got"), p = el("p");
+      finished(n, r);
+      $("sPara").append(n, " ");
+      head.append(el("b", r.ok ? "" : "none", r.ok ? r.word : "No word"), el("span", "n", r.score));
+      p.append(`${SENTENCE[r.id].part} · ${r.tier ? WS.TIERS[r.tier - 1].name : "Out of Time"}`);
       // One word to remember from each sentence: the player's own if it was Perfect, otherwise the one the judge offered
       const mine = r.tier === 5, word = mine ? r.word : WS.words(SENTENCE[r.id], "perfect", 1, r.word)[0], means = word && WS.meaning(r.id, word);
-      const learn = el("p", "learn", mine || !word ? "" : "Next time: ");
-      if (word) learn.append(el("b", "", word), means ? ` (${means})` : "");
+      const learn = el("p", "learn", mine ? J.cap(means) : "");
+      if (word && !mine) learn.append("Next time: ", el("b", "", word), means ? ` (${means})` : "");
       li.append(tile(r.tier), head, p, learn);
       $("recap").append(li);
     });
@@ -579,6 +606,7 @@
     share.classList.toggle("ghost", !daily);
     again.classList.toggle("ghost", daily);
     if (daily) again.before(share); else share.before(again);
+    $("sWrite").dataset.text = SENTENCE[g.rounds[0].id].of;
     $("copyBox").hidden = true;
     $("sMax").textContent = `out of ${g.rounds.length * 100}`;
     countUp($("sTotal"), sum, fresh);
@@ -609,7 +637,7 @@
     return [
       `${C.name} ${g.mode === "daily" ? "#" + g.day : "practice"}  ${totalOf(g.rounds)}/${g.rounds.length * 100}`,
       g.rounds.map((r) => (r.tier ? WS.TIERS[r.tier - 1].emoji : "⬜")).join(" "),
-      `English level: ${rankOf(g.rounds).name}`,
+      `Writing level: ${rankOf(g.rounds).name}`,
       address()
     ].filter(Boolean).join("\n");
   }
@@ -695,6 +723,7 @@
   $("share").onclick = () => copy(shareText(shown), $("share"), $("copyBox"));
   $("again").onclick = startPractice;
   $("home").onclick = () => title();
+  $("sWrite").onclick = () => { stopAll(); section = "essays"; WS.essay.open($("sWrite").dataset.text); };
   ["help", "coachHelp"].forEach((id) => $(id).addEventListener("click", (e) => { if (e.target === $(id)) ACT.closeHelp(); }));
 
   $("answer").addEventListener("submit", (e) => { e.preventDefault(); WS.sound.wake(); submit(); });

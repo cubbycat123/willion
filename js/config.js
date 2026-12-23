@@ -7,7 +7,6 @@ window.WS_CONFIG = {
   artifactUrl: "https://claude.ai/artifact/WmqCfVooepwyKazuMcYFi9",   // used on claude.ai, where the page can't see its own address
   firstDay: "2026-12-22",   // the date of daily puzzle no. 1
   roundSeconds: 20,
-  roundsPerGame: 5,
   judgeEndpoint: "",        // optional LLM judge, for example "/api/judge"
   judgeTimeoutMs: 6000,     // after this the built-in judge decides
   coachEndpoint: "",        // optional essay coach, for example "/api/coach". Not needed on claude.ai, where the page asks Claude itself

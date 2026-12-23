@@ -1,10 +1,10 @@
 # Wordsmith
 
-Two ways to build your English, on one page.
+Two ways to learn the English of essays, on one page.
 
-**Words** is a daily game. You get a sentence with one word missing and 20 seconds to fill the blank. Simple words count, but the game asks you to do better: "sad" gets 70 points, and "melancholy", a strong word that fits exactly, gets 100. After each round you see what your word means and why it got its category, with three perfect words on one tab and three basic ones on another. Five rounds a day, plus endless practice.
+**Words** is a daily game of academic words. Every game builds one analytical paragraph about a famous text: a thesis, a point, evidence and two sentences of analysis. Each sentence has a blank, and you have 20 seconds to fill it. Simple words count, but the game asks you to do better: "shows" gets 70 points, and "implies", a strong word that fits exactly, gets 100. After each round you see what your word means and why it got its category, with three perfect words on one tab and three basic ones on another. At the end you get the finished paragraph. There is one paragraph a day, plus endless practice.
 
-**Essays** is an AI coach for analytical writing. You write a thesis and then a PEA paragraph (Point, Evidence, Analysis), one part at a time, about a short text or your own topic. Claude checks every part, puts it in a category from Basic to Perfect, and tells you what to do next.
+**Essays** is an AI coach for your own writing. You write a thesis and then a PEA paragraph (Point, Evidence, Analysis), one part at a time, about a short text or your own topic. Claude checks every part, puts it in a category from Basic to Perfect, and tells you what to do next.
 
 ## Open it
 
@@ -18,7 +18,7 @@ python3 -m http.server 8000
 
 ## Put it online
 
-Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole page is about 700 KB compressed.
+Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole page is about 600 KB compressed.
 
 ## The look
 
@@ -40,7 +40,7 @@ Everything is in `js/config.js`.
 | `playUrl` | The link at the end of the share text. Empty means the page's own address |
 | `artifactUrl` | The same, for the copy on claude.ai |
 | `firstDay` | The date of daily no. 1 |
-| `roundSeconds`, `roundsPerGame` | 20 and 5 |
+| `roundSeconds` | The time for each blank |
 | `judgeEndpoint` | Address of an AI judge. Empty means the built-in judge works alone |
 | `judgeTimeoutMs` | How long to wait for the AI judge before the built-in ruling stands |
 | `coachEndpoint` | Address of the writing coach. The included server fills this in |
@@ -81,10 +81,10 @@ The page checks some things itself, before Claude is asked. A quotation that isn
 
 ## How a word is judged
 
-1. **Is it a word?** The dictionary holds about 118,000 words with their parts of speech. Misspelled words are corrected (see below). British and American spellings count the same.
-2. **Is it the right part of speech?** An adverb in a verb slot is refused, and so is a verb in the wrong tense.
+1. **Is it a word?** The dictionary holds about 119,000 words with their parts of speech. Misspelled words are corrected (see below). British and American spellings count the same.
+2. **Is it the right part of speech, in the right form?** An adverb in a verb slot is refused, and so is "showed" where the sentence needs "shows".
 3. **Does it make sense here?** Each sentence has its own list of words that can go in the blank (`data/fits.js`).
-4. **Which category is it in?** The list says that too. There are five, and each is worth a fixed number of points. The examples are for "The violin played a ___ tune in the rain."
+4. **Which category is it in?** The list says that too. There are five, and each is worth a fixed number of points. The examples are for "The poem's ___ tone suits its story of lost love."
 
 | Category | Points | What it means | Example |
 | --- | --- | --- | --- |
@@ -96,19 +96,21 @@ The page checks some things itself, before Claude is asked. A quotation that isn
 
 If you run out of time, the round is worth 0.
 
-The judge also explains mistakes that learners often make: "runned" and "ran", "bored" and "boring", "angry" and "angrily", "fast" and "quickly".
+A word that isn't on a sentence's list is refused, and the player can try another one.
+
+The judge also explains mistakes that students often make in essays: the past tense for something that a writer or a book does, "describes that" and "tells that", "infer" and "imply", "bored" and "boring", "irony" and "ironically".
 
 The crowd percentages are made up. They live in `js/sentences.js`.
 
 ## Misspelled words
 
-Type a word that isn't in the dictionary, press Enter, and the judge plays the word you meant: "scrambeld" counts as "scrambled", and the reveal shows the correct spelling.
+Type a word that isn't in the dictionary, press Enter, and the judge plays the word you meant: "demonstates" counts as "demonstrates", and the reveal shows the correct spelling.
 
 The judge suggests a word instead of playing it in three cases. Pressing Enter again takes the suggestion.
 
 - It isn't sure what you meant, or the word looks made up on purpose ("loopily").
-- You typed a real word that doesn't fit, but one slip away is a word that does ("wondered" and "wandered").
-- You typed the right word in the wrong form ("angry" and "angrily", "run" and "ran").
+- You typed a real word that doesn't fit, but one slip away is a word that does ("illusion" and "allusion").
+- You typed the right word in the wrong form ("irony" and "ironically", "showed" and "shows").
 
 Gibberish and swear words are refused, never corrected. The two limits that decide how close is close enough are in `meant()` in `js/judge.js`.
 
@@ -141,10 +143,10 @@ In the word game, Claude only ever sees one of the game's own sentences and a si
 **Using another service for the word game.** Point `judgeEndpoint` at any address that accepts this:
 
 ```json
-{ "id": 1, "word": "yoinked", "sentence": "The raccoon ______ out of the recycling bin at 2 a.m.", "pos": "past" }
+{ "id": 101, "word": "evinces", "sentence": "In Macbeth, Shakespeare ______ that a crown won by murder brings no joy.", "pos": "verb" }
 ```
 
-and answers with this (only `valid` is required):
+(`pos` is `verb` for the form with -s, `base` for a verb after "to", `adj`, `adv` or `noun`) and answers with this (only `valid` is required):
 
 ```json
 { "valid": true, "category": "strong", "reaction": "One line from the judge, in simple English." }
@@ -152,38 +154,41 @@ and answers with this (only `valid` is required):
 
 The category is `perfect`, `strong`, `basic`, `niche` or `unfit`. If the game has already accepted the word, the request also has `"given"` with its category. Then only the reaction is used.
 
-## Add a sentence
+## Add a paragraph
 
-Copy a block in `js/sentences.js` and give it a new `id`. It works straight away: any word with the right part of speech is accepted as Basic, Strong or Too Niche. Nothing can be Perfect until you sort some words for it.
+A game is one paragraph about one of the texts in `js/texts.js`, and both files have the same order. So the game and the essay of a day are about the same text. To add one:
 
-1. List its words in `tools/categories.txt`, best ones first. Give it at least four Perfect and four Basic words, because the game shows three of each after a round and leaves out the player's own.
-2. Write what those words mean in `tools/meanings.txt`.
-3. Rebuild:
+1. Copy a block in `js/texts.js`, for the text itself, and one in `js/sentences.js`, for its five sentences. Give the sentences new numbers. The top of the file explains every field.
+2. Give each sentence a section with its number in `tools/words/verbs.txt`, `adjectives.txt`, `adverbs.txt` or `nouns.txt`, and sort its words there, best ones first. It needs at least five Perfect and five Basic words, because the game shows three of each and leaves out the player's own.
+3. Write what new words mean in `tools/words/meanings.txt`.
+4. Rebuild with Python 3. There is nothing to install:
 
 ```bash
-python3 tools/build_fits.py && python3 tools/build_meanings.py
+python3 tools/build_words.py
 ```
 
-Once a sentence has a list, words that aren't on it are refused, so be generous. The included sentences accept between 500 and 4,500 words each.
+5. Add a line for each sentence to `tests/player_words.json` and to the examples in `tests/judge.test.mjs`, and run the tests.
 
-New sentences change which ones fall on which day.
+Without the second step a sentence works too, but then any word with the right part of speech is accepted, and nothing can be Perfect.
+
+Once a sentence has a list, words that aren't on it are refused, so be generous. The included sentences accept between 60 and 230 words each. Adding a paragraph changes which one falls on which day.
 
 ## Change a category, a meaning or a ruling
 
-Each of these is a line in a text file. The number is the sentence's `id`. Rebuild afterwards with the command above.
+Each of these is a line in a text file. Rebuild afterwards with the command above.
 
 | To change | Edit | Example |
 | --- | --- | --- |
-| Which category a word is in | `tools/categories.txt` | `1 perfect: scrambled clambered scurried` |
-| Which words are simple, or too rare, in every sentence | `tools/basic_words.txt`, `tools/rare_words.txt` | `past: walked moved went` |
-| Which stronger word the judge offers | `tools/better_words.txt` | `1 climbed>clambered crawled>crept` |
-| Why a word lost points | `tools/fit_grades.txt`, with a letter (the top of the file lists them) | `1 48 f: departed exited` |
-| What a word means | `tools/meanings.txt` | `crept: moved slowly and quietly, so nobody would notice` |
-| What it means in one sentence only | the same file, with the sentence's number | `16 made: “made his way” means moved forward` |
-| What it means as one part of speech | the same file, with `past`, `adj`, `adv` or `noun` | `adj calm: quiet and relaxed` |
-| Whether a word is accepted | the end of `tools/sense_by_hand.txt` | `1 yes: orbited` or `1 no: orbited` |
+| Which category a word is in | the sentence's section in `tools/words/` | `perfect: bleak tedious dreary` |
+| Which words are simple, or too rare, in every sentence | `tools/basic_words.txt`, `tools/rare_words.txt` | `adj: sad happy long` |
+| Which stronger word the judge offers | a `better` line in the sentence's section | `better: gloomy>bleak` |
+| Why a word lost points or is refused | a letter or a word after the category (`build_words.py` lists them) | `unfit r: empty vacant` |
+| What a word means | `tools/words/meanings.txt` | `verb accuse: says that someone did something wrong` |
+| What it means in one sentence only | the same file, with the sentence's number | `604 irony: when the result is the opposite of what someone wanted` |
+| Which words belong together | `tools/words/families.txt` | `irony ironic ironically` |
+| What the judge says about a certain word | `lines` in `js/sentences.js` | `shows: "OK, “shows” always works. …"` |
 
-The first nine Perfect words of a sentence are the ones players are shown as examples, so put the most useful ones there.
+The first nine Perfect and Basic words of a sentence are the ones players are shown as examples, so put the most useful ones there.
 
 A word the judge has never heard of isn't in the dictionary yet. Add it to `tools/extra_words.json` and rebuild the dictionary first (see below).
 
@@ -193,35 +198,23 @@ A word the judge has never heard of isn't in the dictionary yet. Add it to `tool
 npm install && npm test
 ```
 
-They cover the judge, the categories and meanings, the daily deal, saved progress, the writing coach, the dot pictures and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
+They cover the judge, the paragraphs and their quotations, the categories and meanings, the daily deal, saved progress, the writing coach, the dot pictures and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
 
 ## Rebuild the word data
 
-You only need this to change the dictionary itself. Build the dictionary first and the lists second, because a word accepted in one spelling is accepted in all the spellings the dictionary has. `tools/spellings.py` decides which spellings are the same word.
+`tools/build_words.py` makes `data/fits.js` and `data/meanings.js` from these files:
+
+| File | What is in it |
+| --- | --- |
+| `words/verbs.txt`, `adjectives.txt`, `adverbs.txt`, `nouns.txt` | The words each blank takes, sentence by sentence, and why others are refused |
+| `words/meanings.txt` | About 2,700 short meanings in simple English |
+| `words/closest.txt` | Which Perfect word is closest in meaning to another word |
+| `words/families.txt` | About 790 families of words, for players who type the right word in the wrong form |
+| `basic_words.txt` | Simple words. One that fits is Basic, unless its sentence says something else |
+| `rare_words.txt` | Words few people use. One that would fit is Too Niche |
+
+You only need the rest to change the dictionary itself. Build the dictionary first and the lists second, because a word accepted in one spelling is accepted in all the spellings the dictionary has. `tools/spellings.py` decides which spellings are the same word.
 
 `tools/build_lexicon.py` makes `data/lexicon.js`. It needs `pip install wordfreq lemminflect` and a folder with WordNet 3.1, the CMU Pronouncing Dictionary and the npm packages `wordlist-english`, `naughty-words` and `cuss`. The top of the file shows the layout. Swear words are left out; only their hashes ship, so the judge doesn't take them for typos.
 
-`tools/build_fits.py` makes `data/fits.js`. It puts each word in a category with these files:
-
-| File | What is in it |
-| --- | --- |
-| `categories.txt` | About 4,500 rulings, sentence by sentence. This is the one to edit |
-| `basic_words.txt` | About 2,100 simple words. One that fits is Basic |
-| `rare_words.txt` | About 2,300 words few people use. One that would fit is Too Niche |
-| `better_words.txt` | The stronger word to offer for a simpler one that means nearly the same |
-| `fit_grades.txt` | How well about 10,800 words fit, from 0 to 100. Players never see this number. A word that scores too low is Doesn't Fit |
-| `fit_learned.txt` | The same for all other words, worked out from the graded ones closest in meaning |
-
-Which words are accepted at all comes from five more files. Where they disagree, the higher one wins:
-
-| File | What is in it |
-| --- | --- |
-| `sense_by_hand.txt` | Rulings Claude made word by word. This is the one to edit |
-| `sense_seeds.json` | The first words picked for each sentence |
-| `sense_adverbs.json` | Adverbs sorted into kinds, and which sentences each kind suits |
-| `sense_learned.txt` | Rarer words, judged by a classifier trained on the rulings above |
-| `sense_scores.tsv` | Everything else: how strongly a small language model, Qwen3-8B, agreed that the finished sentence works |
-
-`tools/build_meanings.py` makes `data/meanings.js` from `meanings.txt`, short meanings for about 2,200 words in simple English.
-
-Claude sorted and graded the words and wrote the meanings while building the game. Sources and licenses are in [CREDITS.md](CREDITS.md).
+Claude wrote the paragraphs and the meanings and sorted the words while building the game. Sources and licenses are in [CREDITS.md](CREDITS.md).

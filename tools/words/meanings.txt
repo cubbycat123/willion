@@ -1,0 +1,2746 @@
+# Short meanings in simple English, written for learners. Verbs are in their plain form, and the meaning is about one person: "shows"
+#   word: meaning             in every sentence that takes the word
+#   noun word: meaning        in every sentence that needs a noun (also verb, adj and adv)
+#   101,304 word: meaning     only in these sentences
+#   verb hold: keeps or has* it    any verb after the first one has a star, so that it can become "keep or have it" after "to"
+# The most exact line wins. A word that is not here is shown without a meaning.
+
+# verbs
+verb abandon: leaves something and never comes* back
+verb abuse: treats someone very badly
+verb accentuate: makes something easier to notice
+verb accumulate: builds something up over time
+verb accuse: says that someone did something wrong
+verb acknowledge: accepts that something is true
+verb add: puts something more to it
+verb admit: says that something is true, although you don't want to
+verb advocate: speaks in support of something
+verb affirm: says strongly that something is true
+verb aggravate: makes something bad even worse
+verb alienate: makes someone feel that they don't belong
+verb alleviate: makes something bad easier to live with
+verb amplify: makes something louder or stronger
+verb analyze: looks at the parts of something to understand it
+verb announce: tells everyone something new
+verb annoy: makes someone a little angry
+verb appreciate: understands how good something is
+verb argue: gives reasons why something is true
+verb arouse: wakes up a feeling
+verb articulate: puts an idea into clear words
+verb assert: says something in a strong, sure way
+verb attack: tries to hurt someone, with words or with force
+verb attest: says or shows* that something is true
+verb attract: pulls people toward something
+verb augment: makes something bigger by adding to it
+verb awaken: wakes up a feeling that was asleep
+verb baffle: makes someone unable to understand
+verb battle: fights hard against something
+verb beat: wins against something
+verb believe: thinks that something is true
+verb belittle: makes someone seem small and unimportant
+verb betray: shows something that you wanted to hide
+verb bewilder: makes someone very confused
+verb blame: says that something is someone's fault
+verb boost: lifts something up; makes* it stronger
+verb brand: gives someone a bad name that stays
+verb break: makes something fall into pieces
+verb bring: comes with something
+verb broaden: makes something wider or more general
+verb build: makes something, piece by piece
+verb capture: shows exactly what something is like
+verb caricature: makes a funny picture of someone, with everything too big
+verb cast: shows someone or something in a certain role
+verb cause: makes something happen
+verb caution: tells people to be careful
+verb celebrate: shows that something is important and good
+verb challenge: asks if an idea is really true or right
+verb change: makes something different
+verb characterize: describes what someone or something is like
+verb chastise: tells someone strongly that they were wrong
+verb chronicle: tells events in the order they happened
+verb claim: says that something is true, often without proof
+verb clarify: makes something easier to understand
+verb coddle: treats something too softly
+verb combat: fights against something
+verb command: gets something because people respect you
+verb commemorate: keeps alive the memory of an event
+verb comment: gives an opinion about something
+verb communicate: gives an idea or a feeling to others
+verb compare: looks at how two things are the same or different
+verb complain: says that you are not happy with something
+verb complete: finishes something
+verb compound: makes something bad even worse
+verb compromise: puts something in danger
+verb conceal: hides something with care
+verb concede: accepts that something is true, without liking it
+verb conceive: thinks of something in a certain way
+verb conceptualize: makes an idea of something in the mind
+verb conclude: decides that something is true after thinking
+verb condemn: says very strongly that something is wrong
+verb confess: says that you did or felt* something
+verb confirm: shows that something really is true
+verb confront: faces someone or something directly
+verb confuse: makes it hard for someone to think clearly
+verb conjure: brings a picture to your mind, as if by magic
+verb conquer: wins against something strong
+verb consider: thinks carefully about something
+verb constitute: is the same as something
+verb construct: builds something from many parts
+verb contemplate: thinks about something slowly and deeply
+verb contend: says in an argument that something is true
+verb contest: says that an idea is not true or fair
+verb continue: goes on without stopping
+verb contradict: says the opposite of something
+verb convey: makes an idea or a feeling clear
+verb copy: does the same as something else
+verb corroborate: gives more proof that something is true
+verb corrode: destroys something slowly, as water does to metal
+verb counter: answers an argument with another one
+verb counteract: works against something to stop it
+verb cover: puts something over a thing, to hide it
+verb create: makes something new
+verb cripple: damages something so badly that it can't work
+verb criticize: says what is wrong with something
+verb critique: looks carefully at what is wrong with something
+verb crush: presses something until it breaks
+verb cultivate: grows something on purpose, with care
+verb damage: makes something worse or less useful
+verb damn: says that someone is very, very bad
+verb debunk: shows that a popular idea is false
+verb declare: says something clearly, for everyone to hear
+verb deepen: makes a feeling or an idea stronger
+verb define: says exactly what something is
+verb defy: refuses to obey
+verb degrade: makes something worse in quality
+verb demand: asks for something very strongly
+verb demolish: destroys something completely
+verb demonstrate: shows something clearly, with proof or an example
+verb denigrate: says that someone is worth nothing
+verb denote: is a sign or a name for something
+verb denounce: says in public that something is wrong
+verb deny: says that something is not true
+verb depict: shows something in words or pictures
+verb deplete: uses up almost all of something
+verb deplore: says that something is very bad
+verb derail: makes something go wrong, like a train off its tracks
+verb deride: laughs at someone as if they were stupid
+verb describe: says what something is like
+verb despise: hates someone and has* no respect for them
+verb destabilize: makes something shaky, so that it may fall
+verb destroy: breaks something so badly that it is gone
+verb develop: makes something grow, step by step
+verb diminish: makes something smaller or weaker
+verb discard: throws something away
+verb disclose: tells something that was secret
+verb discourage: makes people less sure or less hopeful
+verb discover: finds something for the first time
+verb discredit: makes people stop believing in someone
+verb discuss: talks about something in detail
+verb disdain: thinks that someone is not good enough
+verb disgrace: makes people lose respect for someone
+verb disguise: changes how something looks, to hide it
+verb dislike: doesn't like something
+verb dismantle: takes something apart, piece by piece
+verb dismiss: treats something as unimportant
+verb disparage: says that someone or something is no good
+verb dispel: makes a false idea go away
+verb display: shows something, so that everyone can see it
+verb disprove: shows that something is not true
+verb dispute: says that an idea is not true
+verb disregard: acts as if something isn't important
+verb disrupt: stops something from going on as normal
+verb dissect: looks at every part of something
+verb dissolve: makes something slowly disappear
+verb distort: changes something, so that it is no longer true
+verb distrust: does not trust someone
+verb disturb: changes something calm or safe
+verb double: makes something two times as big
+verb doubt: thinks that something may not be true
+verb dramatize: makes something feel exciting, like a scene in a play
+verb draw: pulls something out of people
+verb earn: gets something because of what you do
+verb echo: repeats something, like a voice in a cave
+verb elevate: raises something to a higher level
+verb elicit: gets a feeling or an answer from someone
+verb eliminate: gets rid of something completely
+verb elucidate: makes something hard easy to understand
+verb embarrass: makes someone feel shy or silly
+verb embody: is a perfect example of an idea
+verb emphasize: shows that something is very important
+verb encapsulate: shows the main idea in a small form
+verb encompass: has all of something inside it
+verb encourage: helps something to grow
+verb end: stops something
+verb engage: gets someone interested
+verb enhance: makes something better or stronger
+verb enlist: gets someone to help you
+verb enrich: makes something better or fuller
+verb envision: sees something as a picture in the mind
+verb epitomize: is a perfect example of something
+verb eradicate: destroys something completely
+verb erode: destroys something slowly, bit by bit, like water on a rock
+verb escalate: gets or makes* something stronger, step by step
+verb establish: sets something up, so that it is there from the start
+verb evoke: brings a feeling or a picture to your mind
+verb exacerbate: makes something bad even worse
+verb exaggerate: makes something seem bigger than it is
+verb examine: looks at something very carefully
+verb excite: wakes up a strong feeling
+verb exemplify: is a very good example of something
+verb exhibit: shows something openly
+verb expand: makes something bigger
+verb explain: makes something easy to understand
+verb explode: shows suddenly that an idea is wrong
+verb exploit: uses something for your own gain
+verb explore: looks at all sides of a question
+verb expose: shows a bad truth that was hidden
+verb express: puts a feeling or an idea into words
+verb extend: makes something longer
+verb fear: is* afraid of something
+verb feed: gives food to something
+verb feel: has a feeling about something
+verb fertilize: gives the soil food, so that plants grow
+verb fight: tries hard to stop something
+verb find: gets something by looking for it
+verb foster: helps a feeling to grow
+verb fracture: breaks something hard
+verb frame: shows something in a certain way
+verb frustrate: makes someone annoyed, because they can't get an answer
+verb fuel: gives something the energy to grow
+verb gain: gets something useful
+verb generate: makes something that wasn't there before
+verb get: comes to have something
+verb grow: gets bigger, or helps* something to get bigger
+verb guard: watches over something to keep it safe
+verb hate: dislikes something very strongly
+verb heighten: makes a feeling stronger
+verb help: makes something easier for someone
+verb herald: is a sign that something is coming
+verb hide: puts something where nobody can see it
+verb highlight: makes you notice something important
+verb hinder: makes something harder to do
+verb hint: gives a small clue
+verb hold: believes that something is true
+verb honor: shows respect for something
+verb hope: wants something good to happen
+verb humble: makes someone feel less proud
+verb humiliate: makes someone feel very small and ashamed
+verb hurt: makes someone feel pain
+verb identify: says what something is
+verb ignite: starts something suddenly, like a fire
+verb ignore: acts as if something isn't there
+verb illustrate: makes an idea clear with an example
+verb imagine: makes a picture of something in the mind
+verb imitate: copies someone or something
+verb impair: makes something work less well
+verb impart: gives a feeling or knowledge to others
+verb impede: slows something down or stops* it
+verb imply: says something without using the exact words
+verb incite: makes people feel something strong and act*
+verb incorporate: puts something in, as one part of the whole
+verb increase: makes something bigger or stronger
+verb indicate: is a sign of something
+verb induce: makes something happen
+verb infuse: fills something with a feeling
+verb inject: puts something in, all at once
+verb insinuate: says something bad without saying it directly
+verb insist: says something very strongly, again and again
+verb inspire: makes someone feel something good and strong
+verb instill: puts a feeling into someone's mind
+verb insult: says something rude to or about someone
+verb intensify: makes something stronger
+verb interpret: explains what something means
+verb introduce: shows something for the first time
+verb invalidate: shows that something is wrong or has* no value
+verb investigate: tries to find out the truth about something
+verb invite: asks for something in a gentle way
+verb invoke: calls up a feeling or an idea
+verb irrigate: brings water to plants
+verb jeopardize: puts something in danger
+verb joke: says something funny
+verb judge: decides if someone is good or bad
+verb keep: holds on to something
+verb kill: ends the life of something
+verb kindle: starts a feeling, as you start a fire
+verb know: has something in the mind and is* sure of it
+verb label: gives a name to something
+verb lament: says how sad something is
+verb lampoon: makes fun of someone in public
+verb lengthen: makes something longer
+verb lessen: makes something smaller or less
+verb lighten: makes something less heavy
+verb limit: keeps something small or under control
+verb loathe: hates something very strongly
+verb loosen: makes something less tight
+verb lower: makes something smaller or less high
+verb magnify: makes something look bigger
+verb maintain: keeps saying that something is true
+verb make: puts something together
+verb manipulate: controls people in a clever, unfair way
+verb mark: shows that something happens now
+verb marvel: feels great surprise and wonder
+verb mask: hides something, as if behind a mask
+verb match: looks the same as something else
+verb maximize: makes something as big as possible
+verb mean: has this meaning
+verb mention: speaks about something in a few words
+verb mimic: copies the way someone or something acts
+verb minimize: makes something as small as possible
+verb mirror: looks the same as something else
+verb mock: laughs at someone in an unkind way
+verb moisten: makes something a little wet
+verb mourn: feels very sad about a loss
+verb muse: thinks about something quietly
+verb narrate: tells a story
+verb neutralize: takes away the power of something
+verb note: notices something and says* it
+verb nourish: feeds something, so that it grows
+verb nurture: cares for something while it grows
+verb observe: notices something and says* it
+verb obstruct: gets in the way of something
+verb oppose: is against something
+verb outline: gives the main points of something
+verb overcome: wins against a problem or a fear
+verb overthrow: takes power away by force
+verb overturn: turns an old idea or rule around
+verb paint: shows something in words or colors
+verb pamper: gives something too much care
+verb parallel: is very similar to something else
+verb parody: copies someone in a funny way
+verb perceive: sees or understands* something
+verb perpetuate: makes something go on forever
+verb perplex: makes someone confused, because something is strange
+verb personify: makes a thing act like a person
+verb picture: sees something in the mind
+verb pity: feels sorry for someone
+verb poison: slowly makes something bad from the inside
+verb ponder: thinks about something for a long time
+verb portray: shows someone or something in a certain way
+verb posit: gives an idea to build an argument on
+verb preach: tells people how they should live
+verb present: shows something in a certain way
+verb preserve: keeps something as it is
+verb proclaim: says something loudly, to everyone
+verb produce: makes something happen
+verb prolong: makes something last longer
+verb promote: helps something to grow
+verb prompt: makes someone feel or do* something
+verb propose: offers an idea for others to think about
+verb protect: keeps something safe
+verb protest: says strongly that something is wrong
+verb prove: shows that something is true
+verb provoke: causes a strong feeling, often anger
+verb puzzle: makes someone think hard and not understand
+verb question: asks if something is really true
+verb raise: moves something up
+verb reason: thinks about something step by step
+verb rebuke: tells someone that they were wrong
+verb rebut: answers an argument and shows* that it is wrong
+verb recall: remembers something from the past
+verb recast: shows something in a new way
+verb reckon: thinks that something is true; an informal word
+verb recognize: knows or accepts* that something is true
+verb recollect: remembers something from the past
+verb recount: tells what happened
+verb reduce: makes something smaller or less
+verb reflect: shows something, like a mirror
+verb reframe: shows something from a new side
+verb refute: proves that an idea is wrong
+verb regard: thinks of something in a certain way
+verb regret: feels sorry about something
+verb reimagine: thinks of something in a new way
+verb reinforce: makes an idea or a feeling stronger
+verb reiterate: says something again
+verb reject: says no to an idea
+verb remark: says something that you noticed
+verb remove: takes something away
+verb render: shows something in a certain way
+verb renounce: says that you give something up forever
+verb repeat: says or does* something again
+verb replenish: fills something up again
+verb report: tells people what happened
+verb represent: stands for something else
+verb resemble: looks like something else
+verb resent: feels angry about something unfair
+verb resist: fights against something
+verb restrict: keeps something under control
+verb retain: keeps something
+verb reveal: shows something that was hidden
+verb ridicule: makes someone look silly
+verb rouse: wakes something up
+verb ruin: destroys something completely
+verb sabotage: secretly damages something on purpose
+verb safeguard: keeps something safe
+verb sap: takes away strength, little by little
+verb satirize: uses jokes to show what is wrong with people
+verb say: puts something into words
+verb scold: speaks angrily to someone who did wrong
+verb scorn: shows that you have no respect for something
+verb scrutinize: looks at every small detail of something
+verb secure: gets something, and makes it safe
+verb see: understands or notices* something
+verb sense: feels that something is there
+verb sever: cuts something off completely
+verb shake: makes something move quickly from side to side
+verb shame: makes someone feel bad about what they did
+verb sharpen: makes something clearer or stronger
+verb shatter: breaks something into many small pieces
+verb show: lets people see something
+verb showcase: shows the best side of something
+verb signal: is a sign of something
+verb signify: is a sign of something
+verb solicit: asks people for something
+verb spark: makes something start, like a small fire
+verb speculate: guesses without knowing all the facts
+verb spoil: makes something bad or less good
+verb state: says something clearly and formally
+verb steal: takes what belongs to someone else
+verb stifle: holds something back, so that it can't grow
+verb stimulate: makes something more active
+verb stir: makes people feel something strongly
+verb stoke: gives more fuel to a fire or a feeling
+verb strengthen: makes something stronger
+verb stress: says that something is very important
+verb stretch: makes something longer
+verb subvert: attacks an idea or a power from the inside
+verb suggest: makes you think of an idea, without saying it directly
+verb summon: calls for something to come
+verb suppress: holds something down by force
+verb surprise: does something that nobody expects
+verb sustain: keeps something going for a long time
+verb symbolize: stands for an idea, as a heart stands for love
+verb target: chooses someone to attack
+verb taunt: says unkind things to make someone angry
+verb teach: helps people to learn something
+verb tease: laughs at someone, often in a friendly way
+verb tell: gives someone information in words
+verb tend: looks after something, like a garden
+verb testify: says what you saw or lived through, as in court
+verb theorize: makes a guess about how something works
+verb think: has an idea or an opinion
+verb threaten: makes something unsafe
+verb thwart: stops a plan from working
+verb treat: acts toward something in a certain way
+verb trick: makes someone believe something that isn't true
+verb trigger: makes something start suddenly
+verb uncover: finds or shows* what was hidden
+verb undercut: makes something weaker from below
+verb underline: shows that something is important
+verb undermine: makes something weaker, slowly and secretly
+verb underscore: makes something look more important
+verb unmask: shows what someone is really like
+verb unsettle: makes people feel nervous or unsure
+verb unveil: shows something for the first time
+verb validate: shows that something is true or right
+verb verify: checks that something is true
+verb view: sees something in a certain way
+verb visualize: makes a picture of something in the mind
+verb warn: tells people about a danger
+verb water: gives water to a plant
+verb weaken: makes something less strong
+verb whisper: says something very quietly
+verb widen: makes something bigger from side to side
+verb win: gets something by trying hard
+verb worry: thinks about bad things that could happen
+verb worsen: makes something worse
+verb wreck: damages something so badly that it is useless
+verb write: puts words on paper
+
+# adjectives
+abandoned: left forever
+abrasive: rude and rough
+abrupt: too quick, and not polite
+absorbed: so interested that you forget everything else
+absurd: completely silly or unreasonable
+accountable: ready to answer for what you do
+acute: very strong and sharp
+adamant: sure, and not changing your mind
+admirable: so good that people look up to it
+adored: loved very much
+adventurous: ready to try new and dangerous things
+affectionate: showing love
+afraid: feeling fear
+aggressive: ready to attack
+agitated: so worried that you can't keep still
+agonizing: very painful
+alarmed: suddenly worried or afraid
+alarming: making you worried or afraid
+alienated: feeling that you don't belong
+adj alone: without other people
+altruistic: helping others and wanting nothing back
+amazing: very surprising, in a good way
+ambivalent: with two opposite feelings at the same time
+amusing: funny in a light way
+ancient: very, very old
+angry: feeling or showing anger
+anguished: showing great pain or sadness
+annoyed: a little angry
+annoying: making you a little angry
+anxious: worried and nervous
+appalling: shockingly bad
+apparent: easy to see
+appealing: attractive and interesting
+apprehensive: a little afraid of what will happen
+apt: just right for this
+ardent: with very strong, warm feeling
+arduous: very hard and tiring
+arresting: so striking that you stop and look
+arrogant: thinking you are better than others
+adj articulate: able to say things clearly
+assertive: saying what you want in a strong, calm way
+astonishing: very surprising
+atrocious: extremely bad
+attentive: listening and caring for others
+audacious: very brave, in a surprising way
+avid: very keen on something
+awesome: extremely good; an informal word
+awful: very bad
+awkward: a little embarrassed and uncomfortable
+bad: not good
+baffled: not able to understand something at all
+banal: boring, because it says nothing new
+banished: sent away as a punishment
+barbaric: very cruel
+barren: so dry or rocky that nothing grows
+beautiful: very nice to look at or hear
+beloved: loved by many people
+benevolent: kind, and wanting to do good
+benign: kind and doing no harm
+betrayed: hurt by someone you trusted
+bewildered: very confused, with no idea what to do
+big: not small
+biting: unkind and clever, in a way that hurts
+bitter: angry and sad for a long time
+bittersweet: happy and sad at the same time
+bizarre: extremely strange
+black: the color of night
+bland: with no strong taste or interest
+bleak: cold, empty and sad
+blunt: direct and not very polite
+bold: brave and not shy
+bored: tired because nothing is interesting
+boring: not interesting at all
+bossy: always telling others what to do
+bottled: kept inside, like water in a bottle
+bottled-up: kept inside and not let out
+brave: not afraid to do something dangerous or hard
+breathless: finding it hard to breathe
+breathtaking: extremely beautiful or impressive
+bright: full of light
+brilliant: very clever
+broken: in pieces, or not working
+brusque: quick and not kind when you speak
+brutal: very cruel and strong
+buried: hidden deep inside
+calculating: planning everything for your own gain
+callous: not caring when others are hurt
+adj calm: quiet and relaxed
+calm: a quiet, peaceful way of being
+candid: honest and open
+capable: able to do things well
+captivating: so interesting that you can't look away
+caring: kind and helpful to others
+catastrophic: causing terrible damage
+certain: particular; or completely sure
+charitable: giving help to people in need
+charming: very pleasant and easy to like
+cheeky: a little rude, but in a funny way
+cheerful: happy and friendly
+childish: like a child, not grown-up
+clear: easy to see or understand
+clever: smart; showing quick thinking
+clueless: having no idea what to do
+cocky: too sure of yourself, in a rude way
+cold: with a low temperature; not friendly
+comedic: made to be funny
+comic: funny
+comical: funny, often without wanting to be
+committed: giving time and energy to something
+common: happening often
+compassionate: feeling other people's pain and wanting to help
+compelling: so strong that you have to listen
+competent: good enough to do the job well
+complex: with many parts, so hard to understand
+compulsive: not able to stop yourself
+concealed: hidden
+concerned: worried
+concrete: easy to see or touch, not only an idea
+condemned: judged and punished
+condescending: talking as if you were better than others
+confident: sure of yourself
+confined: kept in a small space
+conflicted: with two feelings that fight each other
+confounded: surprised and confused
+confused: not understanding what is happening
+confusing: hard to understand
+conscientious: doing your work with great care
+considerate: careful not to hurt others
+consistent: always the same
+conspicuous: very easy to notice
+constant: never stopping
+contained: kept inside something
+contemptuous: showing that you have no respect
+continuous: going on without a break
+contradictory: saying the opposite of another fact
+contrived: planned in a way that feels fake
+cool: a little cold; or fashionable
+courageous: very brave
+courteous: polite
+covert: secret
+crawling: moving very slowly
+crazy: not sensible at all
+creative: full of new ideas
+creeping: moving very slowly
+creepy: making you feel afraid
+crestfallen: suddenly sad and disappointed
+crippling: so bad that you can't go on
+critical: always saying what is wrong
+cross: a little angry
+crude: simple and rude
+cruel: happy to hurt other people
+crushed: broken by something too heavy
+crushing: so heavy that it breaks you
+cryptic: with a hidden meaning, hard to understand
+adj cunning: clever at getting what you want
+curious: strange and interesting
+adj cursed: under bad magic
+curt: using very few words, in a rude way
+cute: pretty in a sweet way
+cutting: unkind, in a way that hurts
+cynical: believing that people only care about themselves
+dangerous: able to hurt you
+dark: with little or no light; sad or evil
+dauntless: never afraid
+dazed: not able to think clearly, as after a hit on the head
+dazzling: so bright or good that it is hard to believe
+dead: no longer alive
+decent: good enough
+deceptive: making you believe something false
+decided: having made up your mind
+dedicated: working hard for something you believe in
+deep: going far down; very strong
+defiant: refusing to obey
+degraded: treated without respect
+degrading: treating people without respect
+dehumanizing: treating people like things
+dejected: sad and disappointed
+delightful: very pleasant
+delusional: believing things that are clearly not true
+demeaning: making people feel less important
+demonic: like an evil spirit
+denied: not accepted as real
+dependable: always there when people need you
+deplorable: very, very bad
+depressed: very sad for a long time
+depressing: making you feel sad
+depressive: feeling or causing deep sadness
+deranged: mad and out of control
+derogatory: showing a low opinion of someone
+descriptive: telling what something looks or feels like
+deserted: empty, with no people
+desolate: empty, with no people
+desperate: almost without hope, and ready to try anything
+despicable: so bad that people hate it
+despised: hated and not respected
+despondent: very sad and without hope
+destroyed: broken completely
+detached: without feeling, as if not part of it
+detailed: with a lot of information
+determined: sure that you will do it
+devastated: extremely sad and shocked
+devastating: so sad or shocking that it is hard to live with
+devoted: giving all your love and time
+different: not the same
+difficult: not easy
+dignified: calm, and worth respect
+diligent: working hard and with care
+direct: saying clearly what you think
+discarded: thrown away
+disciplined: able to control yourself
+disconnected: feeling far from other people
+adj discontent: not happy with things
+discontent: a feeling of not being happy with things
+discouraged: having lost hope
+discourteous: not polite
+disdainful: acting as if others are not good enough
+disgraceful: so bad that you should be ashamed
+disguised: made to look like something else
+disgusted: feeling sick because something is so bad
+disgusting: so bad that you feel sick
+disheartened: having lost hope and confidence
+dishonest: not telling the truth
+disillusioned: sad to learn that a dream was false
+disingenuous: not really honest; a formal word
+disinterested: not on anyone's side; also “not interested”
+dismal: dark, sad and without hope
+dismayed: worried and disappointed
+dismissive: acting as if someone is not important
+disoriented: confused about where you are
+disrespectful: without respect
+dissatisfied: not happy with something
+distant: far away; not friendly
+distinctive: easy to recognize because it is different
+distraught: very worried and upset
+distressed: very worried and upset
+distressing: making people very upset
+disturbed: not well in the mind
+disturbing: making you feel worried or upset
+divided: pulled in two directions
+doomed: sure to end badly
+dormant: asleep, but able to wake up
+doubtful: not sure that something is right
+drab: dull and without color
+dramatic: sudden and very strong
+dreadful: very bad
+dreary: sad and boring
+driven: working very hard for a goal
+dubious: probably not true or honest
+dull: not interesting; without life or color
+dumb: not clever; an informal word
+durable: lasting a long time without breaking
+eager: wanting very much to do something
+earnest: serious and honest
+edgy: nervous and easily upset
+eerie: strange and a little scary
+effective: working well
+eloquent: using words in a clear and beautiful way
+elusive: hard to find or catch
+embarrassed: feeling shy or silly
+emotional: showing strong feelings
+emotionless: showing no feelings
+empathetic: able to feel what others feel
+empowered: feeling strong enough to act
+empty: with nothing inside
+endless: with no end
+enduring: lasting for a very long time
+energetic: full of energy
+enigmatic: hard to understand; mysterious
+enraged: very, very angry
+enthusiastic: very interested and full of energy
+entitled: thinking that you should get everything
+erratic: changing all the time, without a reason
+esteemed: respected by many people
+estranged: no longer close to people you loved
+eternal: lasting forever
+ethical: doing what is right and fair
+everlasting: lasting forever
+evident: easy to see
+evil: very bad; wanting to hurt people
+evocative: bringing pictures and feelings to your mind
+exaggerated: made bigger than is natural
+exasperated: very annoyed, with no patience left
+excellent: extremely good
+exceptional: much better than normal
+excluded: kept out of a group
+excruciating: so bad that it almost hurts
+exemplary: so good that others should copy it
+exhausting: making you very tired
+exiled: sent away and not allowed to come back
+existential: about the big question of why we live
+expensive: costing a lot of money
+expired: past its time
+expressive: showing a lot of feeling
+exquisite: very beautiful and fine
+extraordinary: very unusual and special
+exuberant: full of energy and joy
+adj faded: less bright or strong than before
+faint: weak and hard to notice
+fair: treating everyone in the same way
+faithful: always true to someone
+fake: not real
+false: not true
+famous: known by many people
+fanciful: from the imagination, not real
+fantastic: extremely good
+far-fetched: very hard to believe
+farcical: so silly that it is like a comedy
+fascinating: extremely interesting
+adj fast: moving or happening quickly
+fatuous: silly; a formal word
+fearful: full of fear
+fearless: not afraid of anything
+feeble: very weak
+festering: rotting and getting worse
+fierce: strong and frightening
+final: last
+firm: strong and not changing
+fishy: making you think something is not honest
+fitting: just right for this
+flat: with no change; without life
+flawed: having something wrong with it
+fleeting: lasting for only a very short time
+focused: thinking hard about one thing
+foolish: silly; not wise
+forceful: strong and sure
+forgettable: too ordinary to remember
+forlorn: sad and lonely
+formal: serious and official
+forsaken: left alone by everyone
+frank: honest and direct
+frantic: wild with worry or fear
+free: able to do what you want
+frenzied: wild and out of control
+fresh: new and different
+friendly: kind and pleasant
+frightened: feeling fear
+frosty: cold and unfriendly
+fruitless: with no result
+frustrated: annoyed, because you can't do something
+frustrating: making you annoyed, because nothing works
+adj fun: enjoyable; making you happy
+fun: something enjoyable
+funny: making you laugh, or a little strange
+furious: extremely angry
+futile: with no chance of success
+gallant: brave and polite
+generous: happy to give to others
+gentle: soft and kind
+genuine: real and honest
+ghastly: very unpleasant
+giving: happy to share
+glaring: very easy to see
+gloomy: dark and sad
+glorious: great and beautiful
+godly: good and religious
+golden: the color of gold
+good: of high quality; right for the job
+goofy: silly in a funny way
+gorgeous: very beautiful
+graceful: moving in a beautiful way
+gracious: polite and kind
+grandiose: too big and showy, made to look important
+graphic: very clear and full of detail
+gray: the color of rain clouds
+great: very good; very big
+grievous: very serious and painful
+grim: very serious and worried
+gritty: brave and never giving up
+gross: disgusting; an informal word
+grotesque: strange and ugly
+grumpy: in a bad mood
+guilty: feeling bad about something wrong you did
+happy: feeling pleased and glad
+hard: not soft; not easy
+hardworking: always working hard
+hardy: strong enough to live through bad weather
+harrowing: very painful to see or to live through
+harsh: rough and unpleasant
+hated: disliked very strongly
+hateful: full of hate
+haunted: not able to forget something bad
+haunting: beautiful and sad, and hard to forget
+heart-wrenching: making you feel deep sadness
+heartbreaking: making you feel very, very sad
+heartbroken: very, very sad
+heartfelt: felt deeply and honestly
+heartless: without any kindness
+heavy: weighing a lot
+helpless: not able to do anything about a problem
+heroic: brave like a hero
+hesitant: slow to act, because you are not sure
+hidden: not easy to see
+hideous: extremely ugly or unpleasant
+hilarious: very funny
+hollow: empty inside; with no real meaning
+honest: telling the truth
+honorable: honest and doing what is right
+hopeless: with no hope
+horrible: very bad and unpleasant
+horrid: very unpleasant
+horrific: shocking and terrible
+horrified: very shocked and afraid
+horrifying: very shocking and scary
+hostile: angry and ready to fight
+huge: very, very big
+humane: treating people with kindness
+humanitarian: helping people who suffer
+adj humble: not proud
+humdrum: ordinary, the same every day
+humiliated: made to feel small and ashamed
+humorous: funny
+hyper: too excited; an informal word
+hypocritical: saying one thing and doing another
+hysterical: wild and impossible to control
+icy: very cold and unfriendly
+ideal: perfect for this
+idealistic: believing in a perfect world
+identical: exactly the same
+idiotic: very stupid
+ignorant: not knowing something you should know
+ignored: noticed by nobody, or by people who look away
+illogical: not making sense
+illusory: not real, only in the mind
+imaginary: only in the mind
+imaginative: full of new ideas
+immortal: living forever
+impatient: not wanting to wait
+impersonal: cold, as if people were things
+implausible: hard to believe
+important: having a big effect; mattering a lot
+impossible: not able to happen
+impractical: not possible in real life
+impressive: so good or big that people admire it
+imprisoned: locked up
+improbable: not likely to be true
+inaccessible: impossible to get to
+inane: very silly; a formal word
+inappropriate: not right for the place or moment
+inconsequential: not important at all
+incredulous: not able to believe something
+indecisive: not able to choose
+independent: not needing help from others
+indifferent: not interested; not caring
+indomitable: impossible to beat
+inevitable: sure to happen
+inferior: less good than others
+infinite: without any end
+inflated: made bigger than it really is
+ingenious: very clever and new
+inhuman: not like a person
+inner: on the inside
+innovative: using new ideas
+insane: completely crazy
+insecure: not sure of yourself
+insensitive: not caring how others feel
+insightful: showing deep understanding
+insignificant: too small to matter
+insipid: with no taste or interest; a formal word
+inspirational: giving others hope and new ideas
+inspiring: making others want to do great things
+insulting: rude, in a way that hurts
+intelligent: good at learning and understanding
+intense: very strong
+interested: wanting to know more
+interesting: making you want to know more
+interminable: seeming to have no end; a formal word
+internal: on the inside
+internalized: kept inside yourself
+intimidating: making you feel small or afraid
+intolerable: too bad to accept
+intrepid: very brave and ready for adventure
+intriguing: strange and interesting
+inventive: full of clever new ideas
+invincible: impossible to beat
+invisible: seen by nobody
+inward: pointing to the inside
+ironic: the opposite of what you expect
+irrational: not based on clear thinking
+irrelevant: not connected with the subject
+irretrievable: gone, and impossible to get back
+irritated: a little angry
+irritating: annoying
+isolated: alone and far from other people
+isolating: making you feel alone
+joyful: very happy
+joyless: without any happiness
+joyous: full of joy
+jubilant: very happy because of a success
+judgmental: quick to say that others are wrong
+adj just: fair and right
+just: simply; a moment ago
+keen: very interested
+kept: not given away or let out
+kind: friendly and helpful
+knowledgeable: knowing a lot
+laborious: slow, with too much effort
+lackluster: without energy or interest
+lame: weak and not very good; an informal word
+large: big
+late: after the right time
+latent: there, but not yet active
+laughable: so bad that it is funny
+lazy: not wanting to work
+legal: allowed by law
+liberated: free from old rules
+lifeless: with no energy or interest
+limitless: without any limit
+lingering: staying for a long time
+little: small
+lively: full of energy
+locked: closed with a key
+lonely: sad, because you are alone
+lonesome: sad and alone
+long: not short
+lost: gone, and not to be found
+loud: making a lot of noise
+lousy: very bad; an informal word
+lovely: beautiful or very pleasant
+loving: showing love
+low: sad and without energy
+loyal: always on someone's side
+ludicrous: so silly that it is funny
+lunatic: completely crazy
+lyrical: beautiful, like a song
+mad: angry; or crazy
+maddening: very annoying
+magnanimous: kind and forgiving, with a big heart
+magnificent: extremely beautiful and big
+majestic: big, beautiful and impressive
+maniacal: wild and crazy
+manic: much too excited, with wild energy
+marginalized: pushed to the edge and treated as unimportant
+marvelous: wonderful
+masked: hidden, as if behind a mask
+masterly: done with great skill
+materialistic: caring too much about money and things
+adj mean: not kind
+meaningless: with no meaning
+adj melancholy: sad in a deep, quiet way
+melodious: nice to hear, like music
+memorable: easy to remember, because it is special
+menacing: looking or sounding dangerous
+mercenary: only interested in money
+merciful: forgiving, even when you could punish
+merry: happy and cheerful
+mighty: very strong
+mild: gentle and calm
+mind-numbing: so boring that you cannot think
+mindless: without any thought
+mischievous: playful, as if planning a small trick
+miserable: very unhappy
+misguided: based on a wrong idea
+misleading: making people believe something wrong
+misplaced: in the wrong place
+misunderstood: seen in the wrong way by others
+mocking: laughing at someone in an unkind way
+modest: not talking about how good you are
+monotonous: always the same, so it becomes boring
+monstrous: very big and ugly
+moody: often in a bad mood
+adj moral: knowing right from wrong
+mortified: very embarrassed
+motivated: wanting very much to do something
+moving: making you feel something deeply
+mundane: ordinary and not exciting
+murderous: ready to kill
+musical: pleasant to hear, like music
+mute: not speaking
+muted: made quiet
+mysterious: strange and hard to explain
+mystified: completely unable to understand
+naive: too ready to believe that all is well
+narcissistic: only in love with yourself
+narrow: not wide
+nasty: very unpleasant
+natural: made by nature; normal
+needless: not necessary
+neglected: not given enough attention
+nervous: worried and a little afraid
+neutral: showing no opinion or feeling
+never-ending: going on forever
+new: not old; not known before
+nice: pleasant
+noble: brave, honest and good
+noisy: making a lot of noise
+nonsensical: with no meaning; silly
+normal: usual; not strange
+nostalgic: thinking of the past with love and sadness
+notable: worth noticing
+noteworthy: interesting or important enough to notice
+numb: without any feeling
+nurturing: caring for others while they grow
+oblivious: not noticing what is around you
+obnoxious: very rude or unpleasant
+obsessed: thinking about only one thing
+obsessive: thinking about one thing too much
+obsolete: old and no longer used
+obvious: very easy to see or understand
+odd: a little strange
+offensive: rude, in a way that upsets people
+old: not new; from a long time ago
+old-fashioned: from an earlier time
+ominous: making you feel that something bad will happen
+oppressive: so heavy that it is hard to live with
+optimistic: believing that good things will happen
+ordinary: normal; not special
+original: new; not copied
+ostracized: pushed out of a group by everyone
+outdated: too old to be useful
+outlandish: very strange and hard to believe
+outraged: angry and shocked
+outrageous: so bad that it makes people angry
+outspoken: saying what you think, even if others don't like it
+outstanding: much better than others
+over: finished
+overblown: made to seem bigger than it is
+overlooked: not noticed by other people
+overwhelmed: not able to cope, because it is all too much
+overwhelming: too strong
+pained: showing that something hurts
+painful: hurting a lot
+panicked: suddenly very afraid
+paranoid: thinking that everyone is against you
+passionate: full of strong feeling
+paternal: like a father
+pathetic: so weak that it makes people sad or angry
+patient: able to wait calmly
+patriotic: loving your country
+patronizing: acting as if the other person knows nothing
+peaceful: quiet and calm
+peculiar: strange in an unusual way
+pedantic: caring too much about small rules
+pensive: thinking deeply, often a little sadly
+pent-up: held inside for a long time
+perfect: with nothing wrong
+perpetual: never ending
+perplexed: confused by something difficult
+persecuted: treated badly for being who you are
+persistent: trying again and again
+persuasive: good at making people agree
+perturbed: worried about something
+petrified: so frightened that you can't move
+phenomenal: so good that it is hard to believe
+pictorial: like a picture
+picturesque: pretty, like a picture
+piercing: sharp, like a knife
+pious: very religious
+pitiful: so weak or bad that you feel sorry
+plagued: troubled by something again and again
+playful: full of fun
+poetic: beautiful, like a poem
+poignant: so sad that it touches your heart
+adj pointed: with a sharp end
+pointless: without any reason or use
+poised: calm and sure of yourself
+pompous: too proud, with big words
+possessive: treating people as if you own them
+possible: able to happen
+potent: very strong
+powerful: very strong
+powerless: without any power
+practical: thinking about what is useful
+pragmatic: thinking about what works, not about dreams
+precise: exact
+predictable: easy to guess before it happens
+preoccupied: thinking about something else all the time
+preposterous: completely silly and impossible to believe
+pretentious: trying too hard to look important
+pretty: nice to look at
+private: not for everyone to know
+proactive: acting first, without waiting
+profound: very deep
+proud: pleased with yourself
+provocative: made to get a strong reaction
+prudent: careful and wise
+psychotic: so ill in the mind that you can't tell what is real
+puzzled: not understanding, and thinking hard about why
+puzzling: hard to understand or explain
+questioning: asking if something is right
+quick: fast; taking little time
+quiet: making little noise
+quirky: unusual in an interesting way
+radiant: shining with light or joy
+rare: not often seen or found
+adj rattled: nervous, because something went wrong
+real: true; not invented
+reassuring: taking your worries away
+rebellious: fighting against rules
+reckless: not thinking about danger
+reflective: thinking quietly and deeply
+regretful: sad about something you did
+rejected: not wanted by anyone
+relentless: never stopping and never getting weaker
+reluctant: not really wanting to do something
+remarkable: unusual and worth noticing
+remorseful: very sorry for something you did
+renowned: famous for something good
+repeating: coming again and again
+repetitive: saying the same thing again and again
+repressed: pushed deep inside and not shown
+repugnant: so horrible that you want to get away
+repulsive: extremely unpleasant
+reputable: known to be good and honest
+resentful: angry about something unfair
+resilient: able to get strong again after hard times
+resolute: having decided, and not changing your mind
+respectable: good in the eyes of others
+respected: admired for being good
+restless: not able to relax
+restrained: held back
+revealing: showing something that was secret
+revered: deeply respected, almost like a god
+revolting: so unpleasant that you feel sick
+ridiculous: so silly that people laugh at it
+righteous: good and fair in the eyes of God
+robust: strong and healthy
+routine: normal and done every day
+rude: not polite
+rugged: strong and rough
+ruined: completely destroyed
+ruthless: without any pity
+sad: making you feel unhappy
+sadistic: enjoying the pain of others
+sarcastic: saying the opposite of what you mean, to be funny or unkind
+sassy: lively, bold and a little rude
+satirical: using jokes to show what is wrong
+scared: feeling afraid
+secret: known by only a few people
+secretive: hiding things from others
+segregated: kept apart from others
+self-assured: sure of yourself
+selfless: caring about others more than about yourself
+senseless: without any meaning
+sensible: making good, practical choices
+sensitive: quick to feel things
+sentimental: full of soft feelings
+serene: calm and peaceful
+serious: not joking
+sexist: treating women as less than men
+shadowy: dark and hard to see
+shaken: upset and shocked
+shaky: weak and likely to fail
+shallow: not deep; not serious
+shameful: so bad that you should feel sorry
+adj shattered: broken into many small pieces
+shattering: so shocking that it breaks you
+shocked: very surprised, in a bad way
+shocking: very surprising, in a bad way
+short: not long
+shunned: avoided by everyone on purpose
+shy: nervous with other people
+sick: ill; or in bad taste
+sickening: making you feel sick
+significant: important
+silenced: stopped from speaking
+silent: with no sound
+silly: not serious or sensible
+similar: almost the same
+simmering: hot under the surface, like water that will soon boil
+simple: easy to understand; plain
+sincere: meaning what you say
+sinister: making you think something bad will happen
+skeptical: not sure that something is true
+slow: not fast
+sluggish: slow and without energy
+small: not big
+smart: quick to learn and understand
+smothered: covered, so that it can't get out
+smug: too pleased with yourself
+soaring: flying very high
+solemn: very serious
+solitary: alone, without other people
+somber: dark, serious and sad
+soothing: making you feel calm
+special: different from what is normal
+spectacular: very exciting to look at
+spirited: full of energy and courage
+splendid: beautiful and very impressive
+spooky: strange and frightening
+stagnant: old and bad from not moving, like still water
+stark: clear and hard, with nothing to make it softer
+startling: very surprising
+static: not moving or changing
+staunch: strong and loyal
+steadfast: strong, and never changing
+steep: going up or down very sharply
+stern: serious and strict
+stifled: held back and not let out
+stoic: not showing pain or feelings
+stored: put away and kept
+stormy: with strong wind and rain
+straight: not bent or curved
+strange: unusual and surprising
+stressed: worried and tense
+strict: wanting everyone to follow the rules
+striking: easy to notice, because it is unusual
+strong: having a lot of power
+stubborn: not wanting to change your mind
+stunned: so surprised that you cannot move
+stunning: extremely beautiful
+stupid: not clever; not sensible
+sturdy: strong and not easy to break
+subdued: quieter and weaker than normal
+suffering: feeling pain or sadness
+suggestive: making you think of something else
+superb: very, very good
+superficial: only looking at the surface
+superior: thinking that you are better than others
+suppressed: held down and not shown
+surprised: feeling that you did not expect something
+surprising: not what you expected
+surreal: strange, like a dream
+suspicious: making you think something is wrong
+swallowed: held back and not said
+symbolic: standing for an idea
+sympathetic: understanding how others feel
+tedious: long, slow and boring
+telling: showing what is really true
+tenacious: holding on and never giving up
+tender: soft and loving
+tense: nervous, not able to relax
+tentative: careful, because you are not sure
+terrible: very bad
+terrific: very good; an informal word
+terrified: extremely afraid
+terrifying: very frightening
+thick: not thin
+thin: not thick
+thoughtful: thinking about what others need
+tiny: very, very small
+tired: needing rest or sleep
+tiresome: making you bored and annoyed
+tiring: making you tired
+tolerant: accepting people who are different
+tormented: in deep pain in the mind
+torn: pulled between two choices
+torturing: causing great pain
+touching: making you feel sad or tender
+tough: hard; not easy
+tragic: very sad, often with a death
+trapped: not able to get out
+traumatic: so terrible that you can't forget it
+tremendous: very great
+trivial: too small to matter
+troubled: worried and unhappy
+troubling: making you worry
+trustworthy: safe to trust
+truthful: always saying what is true
+ugly: not nice to look at
+unacceptable: so bad that people can't allow it
+unafraid: not afraid
+unattainable: impossible to reach
+unavoidable: impossible to stop or escape
+unbalanced: not steady in the mind
+unbearable: so bad that you can't stand it
+unbeatable: impossible to beat
+unbelievable: very hard to believe
+unbroken: without a break
+uncertain: not sure
+unconscious: not known to your own mind
+uncontrolled: not held back by anything
+unconventional: not done in the usual way
+unconvincing: not easy to believe
+undaunted: not afraid, even when things are hard
+undecided: not having chosen yet
+undefeated: never beaten
+underlying: under the surface, but important
+adj understanding: kind about other people's problems
+undisclosed: kept secret
+uneasy: a little worried
+unending: going on and on
+uneventful: with nothing interesting happening
+unexpected: surprising, because nobody thought it would happen
+unexpressed: felt, but not shown
+unfair: not right or equal
+unforgettable: impossible to forget
+unfortunate: unlucky or sad
+unfounded: not based on facts
+unfriendly: not friendly
+unhappy: not happy
+unhinged: not in control of your mind
+unimpressed: not thinking that something is good
+uninterested: not wanting to know more
+uninteresting: not interesting
+uninterrupted: going on without a stop
+unique: the only one of its kind
+unjust: not fair
+unkind: not kind
+unlikely: probably not true
+unloved: loved by nobody
+unnecessary: not needed
+unnoticed: not seen by anyone
+unpleasant: not nice
+unreal: not real
+unrealistic: not seeing how things really are
+unreasonable: not fair or sensible
+unreleased: not let out
+unreliable: impossible to trust
+unresolved: still without an answer or an end
+unromantic: with no love in it
+unseen: not seen by anyone
+unsettled: not calm; a little worried
+unspoken: felt, but not said
+unstable: likely to change suddenly
+unstoppable: impossible to stop
+unsuccessful: without success
+unsure: not sure
+untenable: impossible to defend; a formal word
+untold: not told to anyone
+untreated: not given any care or medicine
+untrue: false
+unusual: not common; different
+unwanted: not wanted by anyone
+unwavering: never getting weaker or unsure
+upbeat: happy and full of hope
+uplifting: making you feel happier and full of hope
+upright: honest and fair
+upset: unhappy or worried about something bad
+upsetting: making people sad or worried
+useless: of no use
+vacuous: showing no thought; a formal word
+vain: too proud; without any result
+valiant: very brave
+vast: extremely big
+veiled: partly hidden
+vexed: annoyed and worried
+vibrant: full of life and color
+vicious: cruel and violent
+vigorous: strong and full of energy
+vile: extremely unpleasant
+virtuous: always doing what is right
+vivacious: lively and full of energy
+vivid: so clear that you can see it in your mind
+vocal: saying your opinions openly
+void: completely empty
+volatile: changing suddenly, and maybe exploding
+vulgar: rude and without good taste
+vulnerable: easy to hurt
+warm: friendly and kind
+wary: careful, because there may be danger
+wasted: used for nothing
+weak: not strong
+wealthy: very rich
+wearisome: making you feel tired and bored
+weary: very tired
+weird: very strange
+white: the color of snow or chalk
+willing: ready to do something
+winged: having wings
+wise: knowing a lot about life
+wistful: a little sad, thinking of what could have been
+withdrawn: quiet and staying away from others
+withheld: not given or told
+witty: funny in a clever way
+wonderful: extremely good
+worldly: interested in money and things
+worried: thinking about something bad
+worthless: having no value
+wounded: hurt, on the body or inside
+wretched: very unhappy
+wrong: not right
+yellow: the color of a lemon
+young: not old
+
+# adverbs
+abruptly: suddenly, with no warning
+absently: while thinking about something else
+absurdly: in a way that makes no sense
+accurately: with no mistakes
+accusingly: as if someone has done something wrong
+acidly: with sharp, unkind words
+actually: in fact; really
+adamantly: refusing to change your mind
+admirably: in a way that people respect
+admittedly: saying that it is true
+adroitly: with skill; a formal word
+again: one more time
+aggressively: with anger and force
+agitatedly: in a worried, nervous way
+agonizingly: in a very painful way
+alarmingly: in a way that makes you afraid
+alertly: ready to notice everything
+almost: nearly, but not completely
+already: before now
+also: too
+always: every time
+amazingly: in a very surprising way
+amusedly: finding it funny
+angrily: in an angry way
+annoyingly: in a way that makes people a little angry
+anxiously: in a worried way
+apathetically: without caring at all; a formal word
+apparently: it seems so; people say so
+aptly: in just the right way
+arrogantly: as if you were better than everyone
+artfully: in a clever way
+artistically: with skill, like an artist
+ashamedly: feeling bad about what you did
+assertively: in a strong and sure way
+astonishingly: in a very surprising way
+astutely: in a clever way that sees the truth quickly
+attentively: watching or listening with care
+audaciously: very bravely, in a surprising way
+authoritatively: like someone who has the power to decide
+automatically: without thinking about it
+awfully: very badly
+awkwardly: in an uncomfortable, embarrassed way
+bashfully: in a shy way
+beautifully: in a very nice way
+begrudgingly: without wanting to, and a little angry about it
+bitterly: in an angry and disappointed way
+bizarrely: in a very strange way
+blankly: with no feeling or thought on the face
+blatantly: so openly that nobody can miss it
+bleakly: without any hope
+bluntly: directly, without soft words
+boastfully: telling everyone how great you are
+boldly: bravely, without any fear
+bravely: without showing fear
+brazenly: openly, without any shame
+breathlessly: so fast that there is no time to breathe
+briefly: for a short time
+brilliantly: in a very clever way
+brokenheartedly: with a broken heart
+brokenly: with a voice that keeps stopping
+brusquely: quickly and not politely
+brutally: in a very cruel, strong way
+callously: without caring that someone is hurt
+calmly: without worry or hurry
+candidly: honestly, hiding nothing
+capably: with skill, without problems
+carefully: with attention, trying not to make a mistake
+casually: in a relaxed way, as if it did not matter
+cautiously: slowly and with care, because of danger
+ceaselessly: without stopping; a formal word
+certainly: without any doubt
+charmingly: in a way that makes people like you
+cheekily: in a playful, slightly rude way
+chillingly: in a way that makes you cold with fear
+clearly: in a way that is easy to see
+cleverly: in a smart way
+closely: with great care, from very near
+coldly: without kindness or feeling
+comically: in a funny way
+commandingly: like a leader who gives orders
+compellingly: in a way that makes you listen
+completely: totally; in every way
+compulsively: again and again, because you can't stop
+concisely: in a few clear words
+condescendingly: as if the other person is stupid
+confidently: in a way that shows you are sure
+constantly: all the time
+contemptuously: without any respect
+continually: again and again, without stopping
+continuously: all the time, without a stop
+contritely: in a way that shows you are sorry
+convincingly: in a way that makes you believe it
+coolly: calmly, without showing feeling
+courageously: without fear of danger
+craftily: in a smart, secret way
+crazily: without control
+creatively: with new ideas
+creepily: in a way that makes you afraid
+critically: saying what is wrong with something
+crossly: in an annoyed way
+cruelly: wanting to give pain
+cunningly: in a smart, secret way
+curtly: in very few words, and rudely
+cynically: as if nothing good can be true
+adv daily: every day
+dangerously: in a way that could hurt someone
+darkly: in a sad or frightening way
+deceptively: in a way that hides the truth
+decisively: quickly and surely
+deeply: very much; with strong feeling
+defensively: as if someone were attacking you
+defiantly: refusing to obey
+definitely: without any doubt
+deftly: with quick, skilled hands
+dejectedly: in a sad way, without hope
+deliberately: on purpose
+delicately: very carefully and gently
+delightfully: in a way that gives you joy
+demandingly: expecting a lot from others
+depressingly: in a way that makes you sad
+despairingly: without any hope
+desperately: with great need, almost without hope
+despondently: in a very sad way, without hope
+determinedly: with a strong wish to do it
+devotedly: with great love
+diligently: with careful, hard work
+directly: in a clear way, hiding nothing
+disappointedly: in a sad way, because it did not go well
+disapprovingly: showing that you think it is wrong
+disconcertingly: in a way that makes you unsure and worried
+disconsolately: very sadly; a formal word
+discreetly: carefully, so that other people do not notice
+disdainfully: as if others are not good enough
+disingenuously: not quite honestly
+dismissively: as if it was not important
+disrespectfully: without any respect
+distractedly: while thinking about something else
+disturbingly: in a way that makes you worried
+doggedly: without giving up
+dolefully: very sadly; a formal word
+dramatically: in a big, exciting way, as in a theater
+dreadfully: very badly
+dryly: in a quiet way that is secretly funny
+dutifully: because it is your duty
+eagerly: wanting very much to do it
+earnestly: in a serious and honest way
+easily: without difficulty
+eerily: in a strange and frightening way
+effectively: in a way that works
+efficiently: well, without wasting time
+elegantly: in a beautiful, stylish way
+eloquently: in clear and beautiful words
+embarrassedly: with a red face, feeling silly
+emotionally: with strong feeling
+emphatically: very strongly and clearly
+emptily: without any meaning or feeling
+endlessly: without ever stopping
+engagingly: in a way that keeps your interest
+entertainingly: in a way that is fun
+entirely: completely
+erratically: with no regular pattern
+even: used to show that something is surprising
+eventually: after a long time
+evilly: in a very bad way
+exaggeratedly: making it sound bigger than it is
+exceedingly: very, very
+exceptionally: much more than normal
+excitedly: in a happy, excited way
+expertly: with a lot of skill
+exquisitely: in a very beautiful and delicate way
+extremely: very, very
+faintly: in a weak way that is hard to notice
+faithfully: always, like a true friend
+falsely: in a way that is not true
+famously: in a way that many people know
+fearfully: in a frightened way
+fearlessly: without any fear
+ferociously: with wild, violent force
+fervently: with very strong feeling
+feverishly: very fast, as if excited or sick
+fiercely: with great force or strong feeling
+figuratively: with words that paint a picture
+finally: after everything else; at last
+firmly: in a strong way that will not change
+first: before anything else
+flatly: without any feeling in the voice
+foolishly: in a silly way
+forcefully: with a lot of strength
+forlornly: in a sad and lonely way
+formally: in a serious and polite way
+frankly: honestly and directly
+frantically: very fast, in a worried way
+frenziedly: in a wild way; a rare word
+frequently: often
+frighteningly: in a way that makes you afraid
+frustratedly: in an annoyed way, because nothing is working
+fully: completely
+furiously: in a very angry way
+furtively: secretly, hoping nobody will notice
+gently: softly and with care
+genuinely: really; in an honest way
+gleefully: with great joy, often at bad luck
+gloomily: in a sad way, without hope
+glumly: in a sad, quiet way
+gracefully: in a smooth and beautiful way
+gradually: slowly, step by step
+grandly: in a big, important way
+gravely: in a very serious way
+greatly: very much
+greedily: wanting more and more for yourself
+grimly: in a serious, hopeless way
+grudgingly: without really wanting to
+grumpily: in a bad mood
+guiltily: in a way that shows you know you did wrong
+happily: in a happy way
+hardly: almost not
+harshly: in a hard, unkind way
+hastily: in a hurry
+haughtily: proudly, looking down on others
+hauntingly: in a sad way that stays in your mind
+heartrendingly: in a very, very sad way
+heatedly: with anger in the voice
+heavily: a lot; with much weight
+helplessly: not able to do anything about it
+heroically: like a hero
+hesitantly: slowly, because you are not sure
+hideously: in a very ugly way
+hilariously: in a very funny way
+hoarsely: with a rough voice, as after crying
+honestly: truthfully; really
+hopelessly: without any hope
+horribly: very badly
+horrifically: in a shocking, terrible way
+horrifyingly: in a way that shocks and frightens you
+humbly: in a modest way, not proud
+humorously: in a funny way
+hurriedly: in a hurry
+hyperbolically: making it sound much bigger than it is
+hypocritically: saying one thing and meaning another
+hysterically: in a wild way, with no control
+idly: without any real purpose
+imaginatively: with new and clever ideas
+immediately: at once, with no waiting
+immensely: very much
+impatiently: in a way that shows you do not want to wait
+imperiously: like a king who expects people to obey
+implicitly: without saying it directly
+impressively: in a way that people admire
+incessantly: without stopping; a formal word
+inconsolably: so sadly that nobody can help
+incredibly: in a way that is hard to believe
+indignantly: angrily, because something feels unfair
+indirectly: not saying it straight out
+inexplicably: in a way that nobody can explain
+ingeniously: in a very clever way
+innocently: as if you have done nothing wrong
+insanely: in a crazy, extreme way
+insincerely: without really meaning it
+insistently: strongly, again and again
+instantly: at once, with no waiting
+intelligently: in a clever way
+intensely: very strongly
+intentionally: on purpose
+intricately: with many small, careful steps
+intriguingly: in a way that makes you want to know more
+invariably: every time, without change
+ironically: meaning the opposite of the words
+irritably: in an annoyed way
+jealously: afraid that others will take it
+jokingly: as a joke
+judgmentally: too ready to say that others are wrong
+kindly: in a kind way
+knowingly: with a secret that others don't see
+later: after some time
+lazily: slowly, without much effort
+lethargically: slowly, with no energy
+lightly: gently; not seriously
+listlessly: with no energy or interest
+literally: in the real meaning of the words
+longingly: wanting something very much
+loudly: with a lot of noise
+lovingly: with love
+lugubriously: very sadly; a rare word
+madly: without control
+magically: as if by magic
+magnificently: in a very impressive way
+maliciously: wanting to hurt someone
+maniacally: wildly, like a crazy person
+manically: in a wild, very excited way
+masterfully: with the skill of an expert
+mechanically: like a machine, without thinking
+memorably: in a way that people remember
+mercilessly: without any pity
+merely: only
+metaphorically: using one thing to talk about another
+methodically: step by step, with a clear plan
+meticulously: with great care about every detail
+mindlessly: without thinking
+mischievously: in a playful, slightly naughty way
+miserably: in a very unhappy way
+misleadingly: in a way that gives the wrong idea
+mockingly: laughing at someone in an unkind way
+modestly: without being proud
+monotonously: in the same boring way, again and again
+morbidly: with too much interest in death
+morosely: in a very unhappy, silent way
+mournfully: in a very sad way, as if someone had died
+movingly: in a way that makes you feel sad or tender
+mysteriously: in a way that nobody can explain
+naturally: in a normal way; of course
+negatively: seeing only the bad side
+nervously: in a worried way
+nonchalantly: in a relaxed way, as if it did not matter
+nostalgically: with love for the past
+now: at this time
+numbly: without feeling anything
+obsessively: again and again, thinking of nothing else
+obviously: as anyone can see
+occasionally: sometimes, but not often
+oddly: in a strange way
+often: many times
+ominously: as if something bad will happen
+once: one time; in the past
+only: and nothing more
+openly: without hiding it
+optimistically: hoping for the best
+outrageously: in a shocking, extreme way
+painfully: in a way that hurts
+painstakingly: with great care and effort
+paradoxically: in a way that seems impossible, but is true
+passionately: with a heart full of feeling
+pathetically: in a way that makes people feel sorry
+patiently: calmly, without hurrying
+pensively: deep in thought
+perfectly: in the best possible way
+perpetually: all the time, never stopping
+persistently: without stopping or giving up
+personally: doing it yourself, not through another person
+persuasively: in a way that makes you believe it
+perversely: in a strange way that feels wrong
+pessimistically: expecting the worst
+petulantly: in a bad mood, like a child who did not get something
+philosophically: thinking about the big questions of life
+physically: with the body
+piercingly: in a very high, sharp voice
+playfully: in a fun way
+poetically: like a poem
+poignantly: in a sad way that touches your heart
+pointedly: in a way that shows what you really think
+politely: with good manners
+pompously: with big, proud words
+possessively: never wanting to share
+powerfully: with great strength
+adv pretty: a little more than usual
+profoundly: very deeply
+progressively: more and more, step by step
+protectively: wanting to keep something safe
+proudly: feeling very pleased with yourself
+provocatively: in a way that makes people angry or excited
+publicly: in front of other people
+purposefully: with a clear aim
+purposely: on purpose
+quickly: fast; in a short time
+quietly: with very little noise
+quite: a little, but not very
+randomly: with no plan
+rapidly: very fast
+rashly: too fast, without thinking
+readily: quickly and without a problem
+really: very much; in fact
+rebelliously: fighting against the rules
+reflectively: thinking quietly and deeply
+regretfully: feeling sorry that it had to happen
+relentlessly: without ever stopping
+religiously: every time, as if it were a holy rule
+reluctantly: without wanting to
+remarkably: in a way that people notice
+remorsefully: feeling very sorry
+remorselessly: without feeling sorry
+repeatedly: again and again
+resentfully: angrily, because something was unfair
+resignedly: in a sad way, because nothing can change it
+resolutely: without changing your mind
+respectfully: in a polite way
+rhetorically: as a question that needs no answer
+rhythmically: with a regular beat
+ridiculously: in a silly, extreme way
+rigidly: without any change
+rudely: without good manners
+ruefully: with a sad smile, feeling sorry
+ruthlessly: without any pity
+sadly: in a sad way
+safely: without danger
+sagely: like a wise old person
+sarcastically: saying the opposite of what you mean
+sardonically: in a bitter, mocking way
+satirically: with jokes that show what is wrong
+satisfyingly: in a way that makes you feel pleased
+savagely: in a wild and cruel way
+scarily: in a way that makes you afraid
+scornfully: as if others are worth nothing
+scrupulously: with care for every detail
+secretly: so that nobody knows
+seemingly: as it looks, but maybe not really
+selfishly: thinking only of yourself
+sensitively: with care for people's feelings
+seriously: in a serious way; very badly
+severely: very strongly, in a bad way
+shakily: in a weak, shaking way
+shamefully: in a way that you should feel bad about
+shamelessly: without feeling bad about it
+sharply: suddenly and not kindly
+sheepishly: in an embarrassed way, after doing something silly
+shockingly: in a way that surprises and upsets you
+shrewdly: in a clever, practical way
+shyly: in a way that shows you are afraid to speak
+silently: without making any sound
+simply: in an easy way; just
+sincerely: in an honest way, meaning every word
+single-handedly: alone, without help
+skillfully: in a way that shows skill and practice
+sleepily: as if you need to sleep
+slightly: a little
+slowly: not fast; taking a long time
+slyly: in a smart, secret way
+smilingly: with a smile
+sneakily: secretly, in a slightly dishonest way
+so: to a high degree
+soberly: in a serious, quiet way
+softly: quietly and gently
+solemnly: in a very serious way
+sometimes: at some times, but not always
+somewhat: a little
+soon: after a short time
+sorrowfully: in a very sad way
+splendidly: very, very well
+startlingly: in a way that makes you jump
+staunchly: strongly and loyally
+steadfastly: strongly, and without ever changing
+steadily: without stopping or changing
+sternly: in a serious, strict way
+still: now, the same as before
+straightforwardly: in a clear and honest way
+strangely: in an unusual way
+strategically: as part of a clever plan
+strikingly: in a way that you notice at once
+strongly: with a lot of force
+stubbornly: refusing to give up
+subtly: in a small way that is hard to notice
+successfully: with the result that you wanted
+succinctly: in a few clear words
+suddenly: quickly, when nobody expects it
+sullenly: in a silent, bad-tempered way
+superbly: extremely well
+surprisingly: in a way that nobody expected
+suspiciously: not trusting anyone
+swiftly: quickly and smoothly
+symbolically: with one thing that stands for another
+sympathetically: with understanding for someone's pain
+tactically: as part of a clever plan
+tastefully: in a beautiful and simple way
+tauntingly: trying to make someone angry
+tearfully: while crying
+tellingly: in a way that shows the truth
+tenaciously: never giving up
+tenderly: in a gentle, loving way
+tentatively: carefully, because you are not sure
+terrifyingly: in a way that makes you very afraid
+testily: in an annoyed way
+theatrically: in a big way, like an actor
+then: after that; next
+thoughtfully: carefully and kindly
+threateningly: as if ready to hurt someone
+tightly: holding on hard
+timidly: in a shy, frightened way
+tiredly: in a tired way
+tirelessly: without ever getting tired
+adv tongue-in-cheek: as a joke, but with a serious face
+too: also
+totally: completely
+touchingly: in a way that makes you feel something
+tragically: in a very sad way
+traumatically: in a deeply shocking way
+triumphantly: with the joy of winning
+truly: really; honestly
+truthfully: without lying
+twice: two times
+tyrannically: like a cruel ruler
+ultimately: in the end
+unabashedly: without any shame
+unashamedly: without feeling bad about it
+unbelievably: so much that it is hard to believe
+uncertainly: in a way that is not sure
+uncontrollably: in a way that cannot be stopped
+undeniably: so clearly that nobody can say no
+undoubtedly: without any doubt
+uneasily: in a nervous, worried way
+unequivocally: so clearly that there is no doubt
+unexpectedly: when nobody thought it would happen
+unhappily: in a sad way
+unintentionally: by accident, not on purpose
+unnaturally: in a way that is not normal
+unobtrusively: without getting any attention
+unsettlingly: in a way that makes you nervous
+unusually: in a way that is not normal
+unwillingly: not wanting to do it
+urgently: quickly, because it is important
+usually: most of the time
+utterly: completely
+vainly: with too much pride in yourself
+valiantly: with great courage
+vehemently: with very strong, almost angry feeling
+very: a lot
+viciously: in a violent, cruel way
+vigilantly: always watching for danger
+violently: with great force
+vividly: so clearly that you can see it
+warily: carefully, because there may be danger
+warmly: in a kind and friendly way
+watchfully: looking carefully for danger
+weakly: with little strength
+wearily: in a very tired way
+weirdly: in a very strange way
+well: in a good way
+wholeheartedly: with all your heart
+wickedly: in a bad, but often funny way
+wildly: without control
+willfully: on purpose, although it is wrong
+willingly: happily, because you want to
+wisely: in a smart, sensible way
+wistfully: with a quiet wish for what is gone
+wittily: in a clever and funny way
+woefully: very badly; very sadly
+worryingly: in a way that makes you worry
+wrongly: in a way that is not right
+wryly: in a dry, quietly funny way
+zealously: with very strong feeling and energy
+
+# nouns
+abandonment: leaving someone alone
+ability: being able to do something
+absurdity: being silly and without sense
+acceleration: getting faster and faster
+accent: the way people from one place speak
+accumulation: many small things that come together over time
+accusation: saying that someone did something wrong
+action: things that people do
+advancement: moving up in life
+affection: a feeling of liking and caring
+age: how old someone is
+aggression: angry, violent behavior
+agitation: being too worried to keep still
+agony: very great pain
+aid: help
+alienation: the feeling that you don't belong
+allegory: a story in which everything stands for something else
+alliance: an agreement to help each other
+alliances: agreements to help each other
+allusion: words that point to a famous story
+ambiguity: having two or more possible meanings
+ambition: a strong wish to be successful
+ambivalence: having two opposite feelings at the same time
+amount: how much there is
+analogy: a comparison that explains something
+anger: the feeling you have when something is unfair or wrong
+angst: a deep worry about life
+anguish: very great pain or sadness in the mind
+animosity: strong dislike
+noun answer: what you say when someone asks you something
+anticipation: the feeling of waiting for something exciting
+anxiety: a feeling of worry
+apathy: not caring about anything
+appearances: how things look to others
+apprehension: worry about what is going to happen
+argument: an angry talk between people who do not agree
+arrangement: a plan that people agree on
+arrangements: plans that people agree on
+arrogance: thinking that you are better than others
+assertion: something that is said in a strong, sure way
+assertiveness: saying what you want in a strong, calm way
+assets: things you own that are worth money
+assistance: help
+association: a link in the mind between two things
+assurance: confidence, being sure of yourself
+attitude: the way you think and feel about something
+audacity: surprising courage
+authenticity: being real and true to yourself
+authority: the power to tell people what to do
+autonomy: being free to decide for yourself
+avarice: a very strong love of money
+aversion: a strong dislike
+awe: great respect mixed with a little fear
+awkwardness: a feeling of not being comfortable
+backbone: the courage to stand up for yourself
+bag: a thing that you carry things in
+noun beat: a regular sound, like a heart or a drum
+beauty: being beautiful
+behavior: the way someone acts
+betrayal: hurting someone who trusted you
+bewilderment: great confusion
+bitterness: anger that stays for a long time
+bliss: perfect happiness
+bluntness: saying what you think, even if it hurts
+boldness: courage, not being afraid to act
+noun boost: something that lifts you up
+boredom: the feeling when nothing is interesting
+bottle: a thing with a thin neck for water or juice
+bowl: a round dish that is open at the top
+box: a thing with a lid that you keep things in
+bravery: being ready to face danger
+brutality: being very cruel
+business: buying and selling to earn money
+cadence: the way a voice goes up and down
+calculation: careful planning to get what you want
+callousness: not caring that other people are hurt
+calmness: a quiet, peaceful way of being
+candor: being honest and open
+capability: what something is able to do
+capacity: how much something can hold or do
+capital: money that is used to make more money
+catalyst: something that makes a change begin
+certainty: being completely sure
+noun challenge: words that ask someone to prove something
+chance: a time when you can do something
+noun change: becoming different
+character: what a person is like
+characterization: the way a writer shows what a person is like
+cheer: a happy feeling
+child: a very young person
+chorus: words that are repeated, as in a song
+civility: polite behavior
+noun claim: something you say is true
+clarity: being easy to understand
+class: your group in society, high or low
+code: a secret way to write or say something
+coldness: showing no friendly feelings
+collapse: when something falls down completely
+collection: many things that belong together
+combination: different things put together
+comfort: a relaxed, pleasant feeling
+noun command: power over others
+commerce: buying and selling
+commitment: a strong promise to do something
+companionship: having someone with you
+comparison: showing how two things are the same or different
+compassion: kindness to someone who is sad or in trouble
+compilation: many things brought together in one
+complexity: having many parts that are hard to understand
+compliance: following the rules
+composition: the way something is put together
+composure: staying calm and in control
+concentration: a lot of something in one small place
+concern: worry
+condemnation: very strong public criticism
+confession: saying that you did something wrong
+confidence: being sure of yourself
+conflict: a serious fight or argument
+conformity: doing what everyone else does
+confrontation: facing someone in an argument
+confusion: when people do not understand what is happening
+connections: important people that you know
+conscience: the voice inside that tells you what is right
+consequence: what happens because of something
+consolation: something that helps you when you are sad
+constancy: never changing
+contempt: the feeling that someone is worth nothing
+context: the words and facts around something
+continuity: going on without a break
+contracts: agreements on paper
+contradiction: two things that can't both be true
+contrast: a big difference between two things
+control: the power to decide what happens
+convenience: being easy and useful
+conviction: a very strong belief
+counterpart: the matching thing on the other side
+courage: the strength to do something difficult or frightening
+courtesy: polite behavior
+crime: something that the law doesn't allow
+criticism: saying what is bad about something
+cruelty: hurting others and not caring
+culmination: the point that everything was leading to
+noun cunning: being clever at tricking people
+curiosity: the wish to know more
+current: water that moves in one direction
+danger: the chance that something bad will happen
+noun daring: being ready to take a risk
+darkness: when there is no light
+death: the end of life
+decay: slowly falling to pieces
+decency: honest, polite, kind behavior
+deception: making someone believe something false
+declaration: words said clearly, for everyone to hear
+decline: slowly getting worse or weaker
+dedication: giving all your time and effort
+noun defeat: losing a fight
+deference: polite respect for someone with more power
+defiance: refusing to obey
+delicacy: great care not to upset someone
+delivery: the way someone says their words
+delusion: a false idea that someone believes
+demeanor: the way someone looks and acts
+demise: the end or death of something
+dependence: needing someone else to live
+depiction: the way something is shown
+depression: a long, deep sadness
+desire: a strong wish
+desolation: deep sadness and loneliness
+despair: the feeling that there is no hope
+desperation: the feeling when there is almost no hope
+destruction: when everything is broken
+detachment: not showing personal feelings
+detail: one small piece of information
+determination: the strong wish to do something, whatever happens
+devastation: terrible damage everywhere
+device: a trick that writers use
+difference: the way in which two things are not the same
+dignity: a calm and serious way that people respect
+dilemma: a hard choice between two things
+directness: saying clearly what you mean
+disappointment: sadness because something was not as good as you hoped
+discipline: control over yourself
+discomfort: not feeling comfortable
+discrepancy: a difference between things that should be the same
+noun disdain: the feeling that someone is not good enough
+noun disgrace: losing the respect of others
+noun disguise: something that hides what a thing really is
+disgust: a strong feeling that something is horrible
+disillusionment: sadness, because a dream was false
+dismay: a feeling of worry and disappointment
+disparity: a big, often unfair, difference
+noun display: something that shows a feeling openly
+disposition: the way someone usually feels and acts
+disquiet: a feeling of worry
+noun disregard: not caring about something
+dissatisfaction: not being happy with something
+distance: how far it is
+distress: great worry or pain
+noun distrust: not trusting others
+dominance: having more power than everything else
+doom: a terrible end that nobody can stop
+doubt: not being sure
+downfall: losing all your power
+drag: a force that slows things down
+dread: fear of something bad that is going to happen
+drive: the energy to reach a goal
+duality: having two opposite sides
+durability: being able to last for a long time
+duration: how long something lasts
+duty: something you should do
+earnings: money that you get for work
+noun echo: a sound or a word that comes back
+economics: everything about money and trade
+economy: money and trade
+effect: what something does to people or things
+effort: hard work
+eloquence: the skill of speaking well and beautifully
+embarrassment: feeling silly in front of others
+emblem: a picture that stands for a group or an idea
+embodiment: an idea or a feeling in a form you can see
+emotion: a strong feeling
+emotions: strong feelings
+empathy: understanding how another person feels
+emphasis: extra force on a word or an idea
+empowerment: the feeling that you can change your life
+emptiness: the feeling that nothing matters
+encouragement: words or help that give you hope
+endurance: the strength to go on for a long time
+energy: the power to move and do things
+enigma: something that nobody can explain
+enthusiasm: strong, happy interest in something
+equality: having the same rights and value
+equivalent: something that has the same meaning or value
+estate: a big house with a lot of land
+estates: big houses with a lot of land
+event: something that happens
+noun evidence: facts that show something is true
+noun evil: something very bad and cruel
+exaggeration: making something sound bigger than it is
+example: one thing that shows what others are like
+excitement: a happy feeling when something good is going to happen
+exhaustion: being extremely tired
+expectation: what people think you should do
+expectations: what others think you should do
+expression: a way of saying something
+fable: a short story with a lesson
+face: the front of your head
+fact: something that is true
+failure: when something does not work
+faith: strong belief
+fate: what happens to someone in the end
+fatigue: great tiredness
+fear: the feeling you have when something is dangerous
+feeling: something you feel
+noun figure: a person or thing that stands for an idea
+finance: everything about money
+finances: how much money you have
+firmness: being strong and not changing your mind
+flow: moving smoothly, without stopping
+fluency: speaking easily, without stopping
+food: what you eat to stay alive
+force: power that moves things
+noun form: the shape of something
+format: the way something is arranged
+fortitude: courage and strength in a hard time
+fortune: a lot of money
+foundation: the base that everything stands on
+fragment: a small, broken piece
+frankness: saying honestly what you think
+freedom: being able to do what you want
+frequency: how often something happens
+fright: a sudden feeling of fear
+fruition: the moment when a plan becomes real
+frustration: feeling annoyed because you cannot change something
+noun fuel: something that gives energy
+fulfillment: the feeling that your life is good and full
+fury: very strong anger
+futility: having no use and no chance of success
+future: the time that is still to come
+noun gain: getting more money or power
+gains: things that you get
+gap: an empty space between two things
+gentleness: a soft and kind way of doing something
+gift: something nice that you give to someone
+gloom: sadness and darkness
+goal: something you want to reach
+grace: a polite and pleasant way of behaving
+grammar: the rules for putting words together
+gravity: the force that pulls things down
+greed: always wanting more money or things
+grief: deep sadness after a loss
+grip: a strong hold on something
+grit: courage that never gives up
+guidance: help and advice
+guilt: feeling bad because you did something wrong
+guts: courage; an informal word
+happiness: the feeling of being happy
+harshness: being unkind and hard
+harvest: what you get after a long time of growing
+hate: a very strong feeling of not liking
+hatred: a very strong feeling of not liking
+healing: getting better after pain
+heart: the place of your feelings
+heartache: deep sadness, often about love
+heartbreak: very deep sadness
+heartlessness: having no kindness at all
+heirs: people who get your money when you die
+noun help: what you give to someone who needs you
+helplessness: not being able to do anything about it
+heritage: what comes to you from your family's past
+heroism: great courage
+hesitation: waiting, because you are not sure
+hollowness: the feeling that nothing has any meaning
+honesty: telling the truth
+honor: doing what is right
+hope: wanting and expecting something good
+hopelessness: the feeling that nothing will get better
+hostility: very unfriendly feelings
+hubris: too much pride, which leads to a fall
+humanity: being kind to other people
+humiliation: being made to feel small and ashamed
+humility: not thinking you are better than others
+humor: the ability to be funny
+hypocrisy: saying one thing and doing another
+idea: a thought or a plan
+identification: saying that one thing is the same as another
+illustration: a picture or an example that explains
+image: a picture in words
+imagery: words that paint a picture in your mind
+impetus: a push that makes something start
+implication: something that is said without words
+impulse: a sudden wish to do something
+incentive: a good reason to do something
+inclination: a feeling that you want to do something
+income: the money you get every year
+inconsistency: a part that does not fit with the rest
+indecision: not being able to choose
+independence: not needing others
+indictment: words that show how wrong something is
+indifference: not caring at all
+indignation: anger about something unfair
+individuality: being different from everyone else
+inevitability: the fact that nobody can stop it
+noun influence: the power to change what others do
+inheritance: money you get when someone in the family dies
+initiative: starting something without being told to
+injustice: something that is not fair
+innocence: not knowing about bad things
+insanity: complete craziness
+insecurities: things you are not sure about in yourself
+insecurity: not feeling sure of yourself
+insignificance: being small and unimportant
+insinuation: something bad that is said indirectly
+insistence: saying something again and again, strongly
+insomnia: not being able to sleep
+inspiration: something that gives you new ideas and energy
+integrity: always being honest and true to yourself
+intelligence: being smart
+intensity: great strength of feeling
+interest: wanting to know more
+intimidation: making someone afraid
+intolerance: not accepting people who are different
+intrigue: something secret that makes you curious
+investment: putting in money to get more back
+irony: words that mean the opposite of what they say
+isolation: being far from other people
+jab: a short, sharp, unkind remark
+jar: a glass pot with a lid
+jealousy: wanting what others have
+job: work that you do for money
+joke: something funny
+joy: great happiness
+juxtaposition: two different things placed side by side
+kindness: being friendly and helpful
+knowledge: what you know
+noun label: a name that you give to someone
+noun lament: words that show great sadness
+laughter: the sound of people laughing
+legacy: what you leave behind when you die
+length: how long something is
+lesson: something you learn
+lie: something that is not true
+life: being alive
+light: what lets us see; hope
+line: one row of words in a poem or a play
+list: many things written one under the other
+loathing: very strong hate
+logic: clear thinking, step by step
+loneliness: feeling sad, because you are alone
+longevity: lasting or living for a long time
+loss: not having something any more
+love: a very strong feeling of liking
+madness: a crazy, wild situation
+magnitude: how big something is
+malice: wanting to hurt others
+manifestation: a clear sign of something hidden
+manipulation: controlling people in a clever, unfair way
+manner: the way someone acts toward others
+manners: polite ways of acting
+mastery: complete control
+matchmaking: finding a husband or a wife for someone
+maturity: sensible, adult behavior
+meaning: what something says or stands for
+meanness: being unkind
+means: a way to do something
+noun melancholy: a deep, quiet sadness
+melody: a line of notes in a song
+memorial: something that helps us remember the dead
+memory: something you remember
+mercy: not hurting someone when you could
+message: the main idea that a writer wants to share
+metaphor: one thing that is used to talk about another
+meter: the pattern of beats in a poem
+microcosm: a small world that shows what a bigger one is like
+might: great power
+mind: the part of you that thinks
+mindset: the way you think about things
+noun mirror: a thing that shows what something is like
+misanthropy: hating people in general
+miserliness: hating to spend any money
+misery: great unhappiness
+misfortune: bad luck
+noun mix: different things put together
+mixture: different things put together
+mockery: something that makes a person look silly
+model: a small copy that shows how something works
+modesty: not talking proudly about yourself
+moment: a very short time
+momentum: the force that keeps a thing moving
+money: coins and notes that you can buy things with
+monument: something built so that people remember
+noun moral: the lesson of a story
+morality: knowing right from wrong
+mortality: the fact that everyone must die
+motif: an idea or image that comes back again and again
+motion: moving
+motivation: a reason that makes you want to act
+motive: a reason for doing something
+mourning: showing sadness after a death
+movement: going from one place to another
+murder: killing a person on purpose
+music: sounds that are nice to listen to
+mystery: something that nobody can explain
+name: what a person or a thing is called
+narrative: a story, and the way it is told
+nature: the way something is
+necessity: something you can't live without
+negativity: seeing only the bad side of things
+neglect: not caring for someone who needs you
+negotiation: talking until both sides agree
+nerve: the courage to do something hard
+nerves: feeling nervous
+nervousness: a feeling of worry
+networking: meeting people who can be useful to you
+nickname: a friendly or funny name for someone
+nobility: the highest class in society; being good and brave
+nuance: a very small difference in meaning
+nudge: a small, gentle push
+number: how many there are
+numbness: feeling nothing at all
+obedience: doing what you are told
+obligation: something you must do
+obligations: things you must do
+obscurity: being hard to understand
+obsession: thinking about one thing all the time
+openness: honesty, hiding nothing
+opinion: what you think about something
+opposition: strong disagreement
+optimism: believing that good things will happen
+options: things you can choose from
+order: the way things follow each other
+originality: being new and different
+outcome: how something ends
+outcry: a loud, angry protest
+outrage: strong anger about something unfair
+ownership: having something that is yours
+pace: the speed of something
+pacing: how fast a story or a speech moves
+pain: the feeling when something hurts
+panic: sudden, strong fear that stops you thinking clearly
+parable: a short story that teaches a lesson
+paradox: two things that can't both be true, but are
+noun parallel: a way in which two things are the same
+paranoia: a strong fear that people want to hurt you
+noun parody: a funny copy of something serious
+part: one piece of something bigger
+passion: a very strong feeling
+patience: staying calm while you wait
+pattern: something that repeats in a regular way
+pause: a short stop
+peace: calm and quiet
+permanence: staying the same forever
+perseverance: going on, even when it is hard
+persistence: not stopping, even when it is hard
+personality: what a person is like
+perspective: the way someone sees things
+phrase: a few words that belong together
+noun picture: something that you can look at or see in your mind
+pitch: how high or low a sound is
+placement: where something is put
+plea: a strong, emotional request
+pleasure: a happy feeling
+point: the main idea
+poise: calm control of yourself
+poison: something that can kill you if you eat it
+politeness: having good manners
+politics: the fight for power
+portrait: a picture of a person
+portrayal: the way someone is shown
+position: your place in society or at work
+positivity: a hopeful, happy way of thinking
+possession: owning something
+possessions: the things you own
+possibilities: things that could happen
+potency: how strong something is
+potential: the power to become something more
+power: great strength
+powerlessness: having no power at all
+practicality: being useful and sensible
+pragmatism: thinking about what works, not about dreams
+presentation: the way something is shown
+pressure: a force that pushes
+prestige: being admired by other people
+pride: feeling pleased with what you did
+privilege: a special right that others don't have
+problem: something that is hard or wrong
+problems: things that go wrong
+product: what comes out of something
+profit: money that you make from something
+profitability: making more money than you spend
+profits: money that you make from something
+projection: a feeling of your own that you see in others
+proof: what shows that something is true
+property: land and houses that someone owns
+prosperity: having enough money and success
+protection: something that keeps you safe
+noun protest: words or actions against something unfair
+pull: a force that brings things closer
+pulse: a regular beat, like your heart
+punishment: something bad that you get for doing wrong
+purpose: a reason to live or to do something
+noun puzzle: something that is hard to understand
+quality: what something is like
+quantity: how much there is
+noun question: words that ask for an answer
+quotation: words taken from another text
+quote: words taken from another text
+rage: anger that is hard to control
+rank: your place, high or low, in a group
+noun reach: how far something can go
+reaction: what someone does because of something
+readiness: being ready
+reality: how things really are
+realization: suddenly understanding something
+noun reason: why something happens or why you do it
+reasoning: clear thinking, step by step
+reassurance: words or help that take away your worry
+rebellion: fighting against people in power
+recognition: being noticed and respected
+record: something that keeps facts from the past
+reference: words that point to something else
+reflection: something that shows what is inside
+refrain: a line that comes back again and again
+refuge: a safe place
+regret: feeling sorry about something
+rejection: being told that nobody wants you
+relentlessness: never stopping and never getting weaker
+relief: the good feeling when something bad is over
+reluctance: not really wanting to do something
+noun remark: a short thing that someone says
+remembrance: something that keeps a memory alive
+reminder: something that makes you remember
+remnant: a small part that is left
+remorse: feeling very sorry for something bad you did
+renewal: a new start
+repetition: saying the same thing again and again
+replacement: something that takes the place of another thing
+repository: a place where things are kept
+representation: a picture or a sign of something else
+reputation: what other people think of you
+resemblance: looking like something else
+resentment: anger about something unfair
+resignation: accepting something bad, because you can't change it
+resilience: the strength to stand up again after hard times
+resistance: fighting against something
+resolution: a strong decision
+resolve: a strong decision not to give up
+resonance: a deep sound that goes on
+respect: being polite because someone is important to you
+respectability: looking good in the eyes of society
+response: an answer
+responsibility: something you must take care of
+restlessness: not being able to stay still or relax
+result: what happens because of something
+revelation: a surprising truth that comes out
+reverence: deep respect
+reversal: a change to the opposite
+revolt: fighting against people in power
+rhetoric: the art of using words to change people's minds
+rhyme: words that end with the same sound
+rhythm: a pattern of sounds, like a beat
+riches: a lot of money
+riddle: a question that is hard to answer
+noun ridicule: words that make someone look silly
+rudeness: not being polite
+ruin: when something is completely destroyed
+sadness: the feeling of being unhappy
+safety: being safe
+salvation: being saved from something terrible
+sanctuary: a safe, peaceful place
+sarcasm: saying the opposite of what you mean, to hurt
+satire: using jokes to show what is wrong
+satisfaction: the good feeling when you get what you want
+savings: money that you keep for later
+scene: one part of a story or a play
+scorn: the feeling that someone is worth nothing
+noun secret: something that only a few people know
+security: being safe, with enough money
+self-doubt: not believing in yourself
+self-respect: knowing that you are worth something
+selfishness: caring only about yourself
+sentence: a group of words that says one thing
+sequence: things that follow each other in order
+serenity: deep calm and peace
+seriousness: being serious
+shame: feeling bad because you did something wrong
+shelter: a safe place in bad weather
+shyness: being nervous with other people
+sign: something that has a meaning
+significance: the meaning or importance of something
+silence: when there is no sound
+sin: something that is wrong in the eyes of God
+sincerity: really meaning what you say
+situation: the things that are happening
+size: how big something is
+skill: being able to do something well
+smallness: being small
+smile: a happy look on your face
+solace: comfort in a sad time
+solitude: being alone
+song: music with words
+sorrow: great sadness
+soul: the deepest part of a person
+sound: something that you hear
+space: an empty place
+noun spark: a small thing that starts something big
+speech: words that someone says aloud
+speed: how fast something happens
+spirit: energy and courage
+spirituality: thinking about God and the soul
+spite: wanting to hurt someone in small ways
+spur: something that pushes you to act
+stability: staying the same; not changing
+stamina: the strength to keep going for a long time
+stand-in: something that takes the place of another thing
+standards: how good something has to be
+standing: your place in society
+noun start: the first part of something
+statement: something that is said or written clearly
+status: your place in society
+stimulus: something that makes you act
+stinginess: hating to spend or share money
+story: what happens to people, told in words
+strategy: a plan to get what you want
+stream: something that flows without stopping
+strength: being strong
+strengthening: getting stronger
+stress: worry caused by problems
+strife: angry fighting between people
+structure: the way the parts are put together
+style: a way of doing something
+submission: giving in to someone with more power
+submissiveness: doing what others want, without saying no
+substitute: something that takes the place of another thing
+subtext: the meaning under the words
+subtlety: being small and hard to notice
+success: when something goes well
+noun suffering: pain and sadness
+suggestion: an idea that is not said directly
+summary: the main points in a few words
+superiority: being better or stronger than others
+noun support: help from other people
+supremacy: having the highest power
+surprise: the feeling when something happens that you did not expect
+survival: staying alive
+suspense: the excited worry of waiting to see what happens
+suspicion: thinking that others want to do something bad
+sustenance: what keeps you alive and strong
+sway: power over what happens
+symbol: a thing that stands for an idea
+symbolism: using things to stand for ideas
+sympathy: feeling sorry for someone
+syntax: the order of words in a sentence
+tactic: a small plan to get what you want
+tears: drops of water from your eyes
+technique: a special way of doing something
+temper: getting angry easily
+tempo: the speed of a piece of music
+tenacity: not giving up
+tension: a nervous feeling before something bad happens
+terror: very strong fear
+testament: clear proof of something
+testimony: words or signs that show the truth
+texture: how something feels when you touch or hear it
+theme: the main idea of a story or a poem
+thing: an object or an idea
+thrust: a strong push
+tide: the sea coming in and going out
+timidity: being shy and easily afraid
+timing: choosing the right moment
+tiredness: needing rest or sleep
+title: the name of a book or a poem
+titles: names like “Lord” or “Lady”
+token: a small thing that stands for something bigger
+tolerance: accepting things you don't like
+tone: the feeling in someone's voice or words
+torment: great pain in the mind
+toughness: being strong in a hard situation
+trace: a small sign that something was there
+tradition: what people have always done
+tragedy: a very sad event
+tranquility: peace and quiet
+transactions: buying and selling
+trauma: a deep shock that stays with you
+treatment: the way you act toward someone
+trepidation: fear about something that is going to happen
+noun trick: something clever that is done to fool people
+trophy: a prize for winning
+truth: what is really true
+truthfulness: always saying what is true
+tune: a line of notes in a song
+turmoil: a lot of trouble and worry
+twist: a sudden, surprising change
+uncertainty: not being sure
+understatement: making something sound smaller than it is
+undertone: a feeling hidden under the words
+unease: a worried feeling that something is wrong
+uneasiness: a worried feeling that something is wrong
+unhappiness: being sad
+uniqueness: being the only one of its kind
+uplift: something that makes you feel better
+urge: a strong wish to do something
+urgency: the feeling that something must happen now
+utility: being useful
+vagueness: not being clear
+valor: great courage
+vanity: too much pride in yourself
+variability: changing all the time
+variation: a small change or difference
+velocity: speed
+venom: great anger and hate in someone's words
+verdict: a decision about who is right or wrong
+vessel: something that holds something else
+victory: winning
+viewpoint: the way someone sees things
+violence: hitting and hurting people
+vitality: energy and life
+voice: the sound that you make when you speak
+vulnerabilities: ways in which someone is easy to hurt
+vulnerability: being easy to hurt
+warmth: friendly kindness
+warning: words that tell you about a danger
+water: what falls from the sky as rain
+way: how something is done
+weakness: not being strong
+wealth: a lot of money
+weariness: deep tiredness
+will: the strong wish to do something
+willingness: being ready to do something
+willpower: the strength to make yourself do something
+wing: the part of a bird that it flies with
+wisdom: knowing what is right, from experience
+wit: being clever and funny with words
+witness: someone or something that saw what happened
+woe: great sadness or trouble
+word: a group of letters with a meaning
+wording: the choice of words
+work: what you do to earn money
+worry: thinking about bad things that could happen
+wrath: very great anger
+youth: being young
+zeal: great energy for something you believe in
+
+# in some sentences only
+205 betray: hurts someone who trusts you
+1205 deny: says no to something
+303,1005 emphasize: says something strongly, because it is important
+604 irony: when the result is the opposite of what someone wanted
+402 lost: alone, and not knowing where to go
+1205 lower: makes something less
+104,1101 represent: shows something in a certain way
+1302 short: quick and a little rude when you speak
+104,1101,1301 use: does something with a thing, for a reason

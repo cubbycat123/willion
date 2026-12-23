@@ -1,134 +1,138 @@
 # Simple words, by part of speech. If one of these fits a sentence, it counts as Basic.
 # They come from levels A1 to B1 of the CEFR-J Wordlist (see CREDITS.md) and from the most common words in English. Then they were
-# read one by one: vivid words like "tumbled" and "terror" were taken out, and plain ones like "crawled" and "gross" put in.
+# read one by one: vivid words like "tragic" and "despair" were taken out, and plain ones like "gross" and "dumb" put in. Verbs are in
+# their plain form.
 
-past: absorbed acquired adventured apologised apologized appeared appropriated argued arose arrested arrived ate attacked backed bagged banged banked barfed
-past: batted beat bent biked bit bled blended blew boasted boated bobbed bombed booked bored bossed bottomed bought bounced bowled breakfasted breathed
-past: broke brushed bumped bunched burped bused busted came camped captured carried caught changed chatted checked cheered chickened choked circled claimed
-past: cleaned cleared climbed clubbed coasted collected colored coloured combated combatted complained confused continued coughed crashed crawled cried
-past: crossed cut cycled danced dealt deleted delivered destroyed devastated died disappeared dissolved dived divided dove downed dragged drank dreamed
-past: dreamt drew dropped drove drugged dug dumped earned ended enjoyed escaped exited failed farted fed fell felt fetched finished fished flew flipped
-past: floated flooded flowed folded followed fooled fought found froze gained gapped gassed gathered gave ghosted glanced golfed got grabbed guided gunned
-past: had headed held hesitated hid hopped horsed hugged hung hunted hurried hurt invaded jacked jogged joked jumped kicked kidded killed kissed knifed
-past: knitted knocked landed lasted laughed launched licked lied lifted lighted lit lived looked lowed lunched made marched mashed meditated melted milled
-past: misled motioned mourned mouthed moved murdered netted nicked nosed obtained operated painted partied passed paused peed peeked performed picked played
-past: pocketed pointed pooped popped poured powered prayed pressed pretended prized pulled punched pursued pushed quit raced rained ran reached reclaimed
-past: recovered remained removed rescued resisted rested retired returned ripped robbed rode rolled rose rushed sang sat saved scaled scattered schemed
-past: scored screamed scripted searched settled shifted shivered shone shook shouted shut skated skied skipped slid slipped smashed smiled smoked smoothed
-past: snowed sold soldiered soothed sped speeded spilled spilt spirited splashed stared started stayed stepped stirred stood stretched struck stuck suffered
-past: sunk surfed survived swallowed swam sweated swelled swore talked tanked tasted thought threw thumped tightened tipped took tossed toughed toured
-past: towered trafficked transferred transitioned traveled travelled tripped trucked turned twisted twittered unfolded vacationed voted waited walked
-past: wandered washed watched waved weathered went wheeled won worked wrapped wrote yelled zoomed
+verb: add agree annoy answer ask attack beat begin believe blame break bring build burn change check choose complain confuse connect continue control
+verb: copy cover create cut damage describe destroy dislike double draw end enjoy explain express feed feel fight fill find finish fix follow fool
+verb: forget get give go grow guess handle happen hate have hear help hide hold hurt imagine increase invent judge keep kill know laugh learn like
+verb: listen look lose love lower make mean measure meet mention mix move need notice open paint picture plant point prepare prove pull push put raise
+verb: read realize reduce refuse remember remove repeat ruin save say see send set shake show shrink solve start stop stretch study support surprise
+verb: take talk teach tell test think touch treat trick try turn understand use wait want warm wash waste water win wonder work worry write
 
-adj: abandoned absolute absorbing abundant academic acceptable accepting accessible accidental accurate active additional admiring adult advanced adverbial
-adj: affected afraid aged ageing aggressive aging agricultural alcoholic alternative amazing ambitious amused amusing angered angry animal animated annoyed
-adj: annoying annual anxious appropriate approving arithmetic artificial artistic ashamed associated athletic atomic attractive audio automatic auxiliary
-adj: average awake aware awful bad baked baking bald banging barbecued bare basic baying beached beautiful beloved bent big black bleeding blessed blind
-adj: blinding blue bluing boiling bone bored boring bossy bothered bothering bouncing brave bright broad broken bronze brown buried burned burning bursting
-adj: busy calculating calm calmed calming canned careful careless caring cautious celebrated celebrating central certain cheap cheerful cheering chemical
-adj: cherished chicken chocolate choked christian chronological circular classic classical classified clean clear close clouded cloudy cold collected
-adj: colored colorful coloured colourful comfortable comforted comforting comfy comic commercial common commonsense comparative competitive complaining
-adj: complete complicating concentrated concentrating concerned confident confirming conflicted conflicting confused confusing conscious conservative
-adj: considerable consonant constant continual continuous convinced cooked cooking cool corner correct coughing courageous crazy cringe crisp crowded
-adj: crying cultural cultured curly current custom cute daily damaged damned damp dancing dangerous daring dark dated dead deaf deep defensive defined
-adj: definite delayed delicious demanding democratic depressed destructive different differing difficult digital diligent direct dirty disappearing
-adj: disappointed disappointing disastrous disgusting dishonest disturbed diverse divine dizzy documentary documented dogged double downward drawn drowning
-adj: drugged drunk dumb dusty dying early east eastern easy easygoing ecological economic edged educational effective efficient elderly electric electrical
-adj: electronic embarrassing emotional empty enclosed encouraging endangered enjoyable entertaining enthusiastic environmental equal everyday evil
-adj: excellent excess excited exciting exhausted expecting expensive experienced exposed exposing extended extinct extra faded fading faithful fake faked
-adj: faking fallen falling false familiar famous fancy fantastic faraway fascinated fast fat fated favorable favorite favourable favourite female fetching
-adj: fifth final financial fine first fitting fixed flash flat floating focused focussed foggy foolish foreign forgiving forgotten formal fortunate fourth
-adj: frank free freezing frequent fresh fried friendly frightened frightening frozen frustrated full fun functioning funny future garbage garden gay
-adj: general genetic gentle geographical giant ginger glad global gold golden good graphic grassed grassy grateful gray grayed graying great greedy green
-adj: greenhouse greening grey greyed greying grilled gross guilty handheld handsome handy happy hard harmful healthy heated heavy helpful hesitating hidden
-adj: high highlighted hilly hip historic historical holy honest hopeful horrible horsing hot huge human humorous hungry iced icky ideal ignored illegal
-adj: illuminating immediate impaired important impossible impressed improper inconvenient incorrect incredible independent indirect individual indoor
-adj: industrial inexpensive informative informed informing inhaling inner inspired instant intelligent interested interesting intermediate internal
-adj: international invented inviting iron jade jealous jumbo key kind kindly labored laboured large last lasting late laughing lawful layered lazy legal
-adj: legit level liberating lifelong light lighted likely limited limping linked liquid literary little live lonely long loose lost loud lovely loving low
-adj: lowing loyal lucky lying lyric mad magic magical main major male marine marked mean meaningful medical meditating medium melted melting mental mere
-adj: messy metal mild military mineral mini mirrored missed missing mixed mobile moderate modern motionless motivated mourning muddy narrative narrow
-adj: narrowed narrowing nationalist natural near nearby necessary negative nervous new nice noisy nonsense normal north northeast northeastern northern
-adj: northwest northwestern noted noticeable novel nuclear nutritious obvious occasional official oily old old-fashioned opposing opposite oppressed
-adj: oppressing orange orderly ordinary organic outdoor outer outward pacific painful paired pale parental partial passive patient peaceful perfect
-adj: permanent personal phantom physical pink plain plastic pleasant pleased pleasing pointed polite political polluted poor popular positive possible
-adj: powered powerful prepared present preserved pretended pretty previous primitive private productive professional progressive pronounced proper
-adj: protected protective proud psychological public punished punishing pure purple quality quick quiet quieted quieting racial rainy random rare rational
-adj: raw real reasonable recent recycled red reduced reflecting regional regular related relaxed relaxing reliable religious renewed repeated repeating
-adj: reserved restricted resulting revealed rich riddled rising roasted rocky rooted rose rough round roundabout routine rubber rubbish rude ruined runaway
-adj: rushing sad salmon salted salty same sandy satisfied satisfying scared scary scientific screamed screaming searching seaside second secondhand secure
-adj: seeming selfish separate serious settled severe shaking shamed sharp shifting shining shiny shivering shocked shocking short shouting shy sick side
-adj: signal signature silenced silencing silly silver silvered similar simple simplified singing single sinking sleazy sleepless sleepy slim slow small
-adj: smart smelly smiled smiling smoked smooth snowed snowy social soft soiled soothed sore sorry south southeast southern southwest special specialised
-adj: specialized speeding spicy spiral spiritual spoiled square stable staged staring steady steamed steaming steep sticky stinking stinky stirred stone
-adj: stoned stormy straight strange stressed stressful stretched strict strong structured stubborn stupid styled subconscious successful sudden suffering
-adj: sufficient sugared suitable summary sunny sunrise sunset super superlative supportive supreme sure surface surprised surprising sweet swell swelled
-adj: swollen talkative tall tasty taxing technological teenage teeny temporary tempting terrible thankful thick thin third thirsty thorough threatening
-adj: tidy tight timely tiny tired tiring total touching traditional transitional trash trim tropical true trusting tumbling twisting typical ugly unafraid
-adj: uncertain unclear uncomfortable uncovered underwater undressed unfair unfit unfriendly unhappy unhealthy unheard uniform unifying unimportant
-adj: uninteresting unknown unlucky unnecessary unpleasant unrelated untidy unusual unwanted uplifted upset upward urgent useful useless usual valuable
-adj: varied various varying vegetable video violent virtual visual wandering warm warming warning wasteful watery weak weathering weird welcome welcoming
-adj: west westward wet white wicked wide widespread wild windy winning wise withered withering wonderful wondering wooden worn worried worrying worthwhile
-adj: worthy wrong yellow yellowing young yucky
+adj: abandoned absolute absorbing abundant academic acceptable accepting accessible accidental accurate active additional admiring adult advanced
+adj: adverbial affected afraid aged ageing aggressive aging agricultural alcoholic alone alternative amazing ambitious amused amusing angered angry
+adj: animal animated annoyed annoying annual anxious appropriate approving arithmetic artificial artistic ashamed associated athletic atomic attractive
+adj: audio automatic auxiliary average awake aware awful bad baked baking bald banging barbecued bare basic baying beached beautiful beloved bent big
+adj: black bleeding blessed blind blinding blue bluing boiling bone bored boring bossy bothered bothering bouncing brave bright broad broken bronze
+adj: brown buried burned burning bursting busy calculating calm calmed calming canned careful careless caring cautious celebrated celebrating central
+adj: certain cheap cheerful cheering chemical cherished chicken chocolate choked christian chronological circular classic classical classified clean
+adj: clear clever close closed clouded cloudy cold collected colored colorful coloured colourful comfortable comforted comforting comfy comic
+adj: commercial common commonsense comparative competitive complaining complete complicating concentrated concentrating concerned confident confirming
+adj: conflicted conflicting confused confusing conscious conservative considerable consonant constant continual continuous convinced cooked cooking
+adj: cool corner correct coughing courageous covered crazy creepy cringe crisp crowded crying cultural cultured curious curly current custom cute daily
+adj: damaged damned damp dancing dangerous daring dark dated dead deaf deep defensive defined definite delayed delicious demanding democratic depressed
+adj: depressing destructive different differing difficult digital diligent direct dirty disappearing disappointed disappointing disastrous disgusting
+adj: dishonest disturbed diverse divine dizzy documentary documented dogged done double downward drawn drowning drugged drunk dull dumb dusty dying
+adj: early east eastern easy easygoing ecological economic edged educational effective efficient elderly electric electrical electronic embarrassing
+adj: emotional empty enclosed encouraging endangered ended enjoyable entertaining enthusiastic environmental equal everyday evil excellent excess
+adj: excited exciting exhausted expecting expensive experienced exposed exposing extended extinct extra faded fading fair faithful fake faked faking
+adj: fallen falling false familiar famous fancy fantastic faraway fascinated fast fat fated favorable favorite favourable favourite female fetching
+adj: fifth final financial fine finished first fitting fixed flash flat floating focused focussed foggy foolish foreign forgiving forgotten formal
+adj: fortunate fourth frank free freezing frequent fresh fried friendly frightened frightening frozen frustrated full fun functioning funny future
+adj: garbage garden gay general genetic gentle geographical giant ginger glad global gold golden gone good graphic grassed grassy grateful gray grayed
+adj: graying great greedy green greenhouse greening grey greyed greying grilled gross guilty handheld handsome handy happy hard harmful healthy heated
+adj: heavy helpful hesitating hidden high highlighted hilly hip historic historical holy homeless honest hopeful horrible horsing hot huge human
+adj: humorous hungry hurt hurtful iced icky ideal ignored ill illegal illuminating immediate impaired important impossible impressed improper
+adj: inconvenient incorrect incredible independent indirect individual indoor industrial inexpensive informative informed informing inhaling inner
+adj: inspired instant intelligent interested interesting intermediate internal international invented inviting iron jade jealous jumbo kept key kind
+adj: kindly labored laboured large last lasting late laughing lawful layered lazy left-out legal legit level liberating lifelong light lighted likely
+adj: limited limping linked liquid literary little live lonely long loose lost loud lovely loving low lowing loyal lucky lying lyric mad magic magical
+adj: main major male marine marked mean meaningful medical meditating medium melted melting mental mere messy metal mild military mineral mini mirrored
+adj: missed missing mixed mobile moderate modern motionless motivated mourning muddy narrative narrow narrowed narrowing nationalist natural near
+adj: nearby necessary negative nervous new nice noisy nonsense normal north northeast northeastern northern northwest northwestern noted noticeable
+adj: novel nuclear nutritious nuts obvious occasional official oily old old-fashioned open opposing opposite oppressed oppressing orange orderly
+adj: ordinary organic outdoor outer outward over pacific painful paired pale parental partial passive patient peaceful perfect permanent personal
+adj: phantom physical pink plain plastic pleasant pleased pleasing pointed polite political polluted poor popular positive possible powered powerful
+adj: prepared present preserved pretended pretty previous primitive private productive professional progressive pronounced proper protected protective
+adj: proud psychological public punished punishing pure purple quality quick quiet quieted quieting racial rainy random rare rational raw real
+adj: reasonable recent recycled red reduced reflecting regional regular related relaxed relaxing reliable religious renewed repeated repeating reserved
+adj: responsible restricted resulting revealed rich riddled rising roasted rocky rooted rose rough round roundabout routine rubber rubbish rude ruined
+adj: runaway rushing sad salmon salted salty same sandy satisfied satisfying scared scary scientific screamed screaming searching seaside second
+adj: secondhand secret secure seeming selfish separate serious set settled severe shaking shamed sharp shifting shining shiny shivering shocked
+adj: shocking short shouting shy sick side signal signature silenced silencing silent silly silver silvered similar simple simplified singing single
+adj: sinking sleazy sleepless sleepy slim slow small smart smelly smiled smiling smoked smooth snowed snowy social soft soiled soothed sore sorry south
+adj: southeast southern southwest special specialised specialized speeding spicy spiral spiritual spoiled square stable staged staring steady steamed
+adj: steaming steep sticky stinking stinky stirred stone stoned stormy straight strange stressed stressful stretched strict strong structured stubborn
+adj: stuck stupid styled subconscious successful sudden suffering sufficient sugared suitable summary sunny sunrise sunset super superlative supportive
+adj: supreme sure surface surprised surprising sweet swell swelled swollen talkative tall tasty taxing technological teenage teeny temporary tempting
+adj: terrible terrified thankful thick thin third thirsty thorough threatening tidy tight timely tiny tired tiring total touching tough traditional
+adj: transitional trash trim tropical true trusting tumbling twisting typical ugly unafraid uncertain unclear uncomfortable uncovered underwater
+adj: undressed unfair unfit unfriendly unhappy unhealthy unheard uniform unifying unimportant uninteresting unknown unlucky unnecessary unpleasant
+adj: unrelated unsure untidy unusual unwanted uplifted upset upward urgent useful useless usual valuable varied various varying vegetable video violent
+adj: virtual visible visual wandering warm warming warning wasteful watery weak weathering weird welcome welcoming west westward wet white wicked wide
+adj: widespread wild windy winning wise withered withering wonderful wondering wooden worn worried worrying worthwhile worthy wrong yellow yellowing
+adj: young yucky
 
-adv: abnormally absolutely abundantly accidentally accurately actively actually adorably again allegedly almost already also always amazingly ambitiously
-adv: amusingly angrily annoyingly anyhow apparently appropriately athletically attractively automatically awesomely awfully bad badly barely beautifully
-adv: bodily briefly brightly busily calmly carefully certainly cheerfully classically cleanly clearly colorfully colourfully comfortably comically
-adv: competitively completely confidently confusingly consciously consequently controversially conveniently correctly courageously crazily cutely daily
-adv: dangerously darkly decidedly deeply defensively definitely deliciously depressingly designedly destructively devastatingly differently digitally
-adv: directly disappointedly disappointingly disgustingly dishonestly distantly distinctly divinely dizzily drily dryly earlier easily electrically
-adv: electronically embarrassingly emotionally encouragingly enormously enough enthusiastically entirely eternally even evenly eventually everywhere
-adv: evidently exactly excellently excitedly exclusively exhaustedly experimentally expressly extensively extraordinarily extremely falsely familiarly
-adv: famously fantastically fashionably fast faster finally finely first foolishly forever formerly fortunately frankly freely frequently freshly
-adv: frighteningly fully funnily gaily gayly generously gently gladly gorgeously gradually greatly handily handsomely happily hard harder hardly heavily
-adv: helpfully highly hopefully horribly hotly hugely hungrily illegally immediately impossibly improperly incidentally inconveniently incorrectly
-adv: increasingly incredibly indeed independently indirectly initially instantly intensively interestingly internally just kindly lately later lawfully
-adv: lazily lightly live loosely lots loud loudly loyally luckily lyrically madly magically markedly marvellously marvelously meaningfully meanly merely
-adv: merrily messily minutely moderately motionlessly musically nakedly narrowly nastily naturally nearly nervously never nevertheless next nicely nightly
-adv: noisily nonetheless nonstop normally obviously occasionally offensively officially often once only openly ordinarily originally outwardly overnight
-adv: overwhelmingly partially particularly partly peacefully peculiarly perfectly permanently personally persuasively physically plainly pleasantly
-adv: pleasingly politely poorly positively powerfully precisely presently prettily previously privately properly publicly quickly quietly quite randomly
+adv: abnormally absolutely abundantly accidentally accurately actively actually adorably again allegedly almost already also always amazingly
+adv: ambitiously amusingly angrily annoyingly anyhow apparently appropriately athletically attractively automatically awesomely awfully bad badly
+adv: barely beautifully bodily bravely briefly brightly busily calmly carefully certainly cheerfully classically cleanly clearly cleverly closely
+adv: colorfully colourfully comfortably comically competitively completely confidently confusingly consciously consequently controversially
+adv: conveniently correctly courageously crazily cutely daily dangerously darkly decidedly deeply defensively definitely deliciously depressingly
+adv: designedly destructively devastatingly differently digitally directly disappointedly disappointingly disgustingly dishonestly distantly distinctly
+adv: divinely dizzily drily dryly earlier easily electrically electronically embarrassingly emotionally encouragingly enormously enough
+adv: enthusiastically entirely eternally even evenly eventually everywhere evidently exactly excellently excitedly exclusively exhaustedly
+adv: experimentally expressly extensively extraordinarily extremely falsely familiarly famously fantastically fashionably fast faster finally finely
+adv: firmly first foolishly forever formerly fortunately frankly freely frequently freshly frighteningly fully funnily gaily gayly generously gently
+adv: gladly gorgeously gradually greatly greedily handily handsomely happily hard harder hardly heavily helpfully highly honestly hopefully horribly
+adv: hotly hugely hungrily illegally immediately impossibly improperly incidentally inconveniently incorrectly increasingly incredibly indeed
+adv: independently indirectly initially instantly intensively interestingly internally just kindly lately later lawfully lazily lightly live loosely
+adv: lots loud loudly loyally luckily lyrically madly magically markedly marvellously marvelously meaningfully meanly merely merrily messily minutely
+adv: moderately motionlessly musically nakedly narrowly nastily naturally nearly nervously never nevertheless next nicely nightly noisily nonetheless
+adv: nonstop normally obviously occasionally offensively officially often once only openly ordinarily originally outwardly overnight overwhelmingly
+adv: partially particularly partly peacefully peculiarly perfectly permanently personally persuasively physically plainly pleasantly pleasingly
+adv: politely poorly positively powerfully precisely presently prettily previously privately properly proudly publicly quickly quietly quite randomly
 adv: rarely readily realistically really reasonably recently remotely reportedly respectably responsibly rightly romantically roughly routinely royally
 adv: rudely sadly safely scarily secretly separately seriously shortly significantly silently simply sleepily slightly slowly smartly softly somehow
 adv: sometimes soon sorely sorrily specially specifically squarely still strangely strictly strongly stupidly subsequently substantially successfully
 adv: suddenly sufficiently suitably supposedly surely surprisingly sweetly systematically temporarily terribly terrifically thankfully then therefore
-adv: thirstily thoroughly thus tidily tightly tiredly together too totally truly twice typically uncomfortably unfairly unfortunately unhappily uniquely
-adv: unluckily unnecessarily unpleasantly untidily unusually uselessly usually vaguely visually vividly warmly weakly weirdly wonderfully woodenly
-adv: worriedly wrongly
+adv: thirstily thoroughly thus tidily tightly tiredly together too totally truly twice typically uncomfortably unfairly unfortunately unhappily
+adv: uniquely unluckily unnecessarily unpleasantly untidily unusually uselessly usually vaguely visually vividly warmly weakly weirdly wonderfully
+adv: woodenly worriedly wrongly
 
-noun: abandon ability absence abstractness acceptance action activeness activity adorableness adventure aliveness aloneness ambition anger angriness
-noun: anxiousness appeal appetite applause appreciation appropriateness argument art atmosphere attacks attention attitude attraction attractiveness
-noun: awareness awesomeness awfulness awkwardness badness balance bareness baseness battle beauty belief blackness blame blankness blindness boil booing
-noun: boos boringness boxing braveness breath breathlessness briefness brightness brokenness brotherhood burning bust busyness calm calmness care
-noun: carefulness carelessness cautiousness celebration challenges charity cheapness cheek cheer cheerfulness chuckle cinema circus cleanness clearness
-noun: cleverness closeness cloud cold coldness collapse colorfulness colourfulness combat comedy comfort comfortableness comments commitment commonness
-noun: competition competitiveness complaint completeness compromise concentration concern concerns conflict confusion connectedness consciousness
-noun: conservativeness consideration contrariness control convenience conversation cool coolness correctness courageousness crap craziness crazy
-noun: creativeness creativity crime crimes crisis crowdedness cry crying curiousness cuteness damage damp dampness danger dark darkness daze deadliness
-noun: deadness death deaths debate debris definiteness delay delicateness deliciousness demand demands depth desire desperateness destructiveness devotion
-noun: dialog dialogue differences difficulty diligence dirt dirtiness disagreement disappointment discussion disgustingness dislike dizziness doubt drama
-noun: dullness dump dustbin dustiness duty earliness easiness edge effectiveness effort embarrassment emotion emotions emphasis emptiness encouragement
-noun: endlessness enjoyment entertainment envy evenness exactness excellence excess excitement exclusiveness expensiveness explosion extinction failure
-noun: faintness fairness faithfulness falseness fanciness fear feeling feelings fever fiction fight fineness flatness flavor flavour flood fog fogginess
-noun: foolishness force foreignness forwardness freedom freeness freshness friendliness friendship fun funniness fuss gall gameness garbage gayness
-noun: generousness giggle gladness glory goodness gorgeousness gossip gratefulness gravy grayness greatness greediness greenness greyness guilt guiltiness
-noun: handiness happiness hardness hardship harmony hastiness hate healthiness heat heaven heaviness helpfulness hipness holiness homelessness honesty honor
-noun: honour hope humanness humor humour hunger hurry imagination impact impressiveness improvement incorrectness independence inexpensiveness injuries ink
-noun: inquiry insight inspiration intelligence intenseness interest jam joke joy judgement judgment juiciness junk justice kindliness kindness knowingness
-noun: knowledge laugh laughing laughter lawfulness laziness leisure levelness liberty lightness liquid liveness looseness loss loudness love loveliness
-noun: lovingness lowness loyalty luxury magic mash massiveness meanness meditation melt mess messiness misunderstanding moisture moss motivation mud murder
-noun: mysteriousness mystery nakedness narrowness nastiness naturalness negativeness nervousness niceness night noise noisiness nonsense nothing nothingness
-noun: objection offensiveness oldness oneness openness opera oppression orderliness ordinariness oxygen pain painfulness paradise passiveness pasta peace
-noun: peacefulness performance persuasiveness piety pile pit pity plainness pleasantness pleasure poetry poison politeness pollution pond poorness
-noun: positiveness possessiveness poverty power praise preciousness preciseness prejudice preparedness presence pressure pride privacy problems
-noun: procrastination productiveness progressiveness properness prosperity protectiveness protest proudness punishment pureness quality quickness quietness
-noun: rain randomness rawness realness reasonableness refusal religion remoteness respect richness ridiculousness rightness ripeness romance rottenness
-noun: roughness rubbish rudeness sacredness sadness safeness salad satisfaction sauce scare scariness scream selfishness sensation sense separateness
-noun: seriousness shadow shallowness shame sharpness shock shortness shout shyness sickness sigh silence silliness simpleness sin singing skill sleep
-noun: sleepiness sleeplessness slowness smartness smile smoothness softness solidness soreness soul sound soup speed spiciness spirit sportsmanship storm
-noun: straightness strangeness strength stress strictness struggle stubbornness stupidness stylishness success suddenness sunniness sunshine superstition
-noun: supportiveness sureness surprise survival sweat sweetness talent talkativeness taste tastelessness tastiness teamwork tears temper tenseness terrorism
-noun: thankfulness theater theatre threat thriller thunder tidiness tightness timeliness tiredness tone touch trash trouble trueness trustworthiness truth
-noun: ugliness uncomfortableness unexpectedness unfairness unfitness unfriendliness unhappiness unhealthiness unpleasantness untidiness upset usefulness
-noun: uselessness vagueness videos vividness voice volume war warmness warmth wars waste wastefulness water way weakness weirdness wetland wetness whisper
-noun: wonder wonderfulness worry wrongness yell
+noun: abandon ability absence abstractness acceptance account action activeness activity adorableness advantage adventure advice age aliveness
+noun: aloneness ambition amount anger angriness answer anxiousness appeal appearance appetite applause appreciation appropriateness argument art
+noun: atmosphere attacks attention attitude attraction attractiveness awareness awesomeness awfulness awkwardness badness bag balance bareness baseness
+noun: battle beat beauty behavior behaviour belief beliefs benefit benefits blackness blame blankness blindness body boil booing boos boringness bottle
+noun: bowl box boxing braveness bravery breath breathlessness briefness brightness brokenness brotherhood burning business bust busyness calm calmness
+noun: care carefulness carelessness cash cautiousness celebration challenges chance chances change changes character charity cheapness cheek cheer
+noun: cheerfulness children choice chuckle cinema circus class cleanness clearness cleverness climbing closeness cloud cold coldness collapse
+noun: collection colorfulness colourfulness combat comedy comfort comfortableness comment comments commitment commonness competition competitiveness
+noun: complaint completeness compromise concentration concern concerns conclusion conflict confusion connectedness connection consciousness
+noun: conservativeness consideration container contrariness control convenience conversation cool coolness copy correctness courageousness crap
+noun: craziness crazy creativeness creativity crime crimes crisis crowdedness cry crying curiousness cuteness damage damp dampness danger dark darkness
+noun: daughters daze deadliness deadness death deaths debate debris definiteness delay delicateness deliciousness demand demands depth description
+noun: desire desperateness destructiveness detail devotion dialog dialogue difference differences difficulty diligence direction dirt dirtiness
+noun: disagreement disappointment discussion disgustingness dislike dizziness doubt drama dreams dullness dump dustbin dustiness duty earliness
+noun: easiness edge effect effectiveness effort embarrassment emotion emotions emphasis emptiness encouragement end ending endlessness energy enjoyment
+noun: entertainment envy evenness everything exactness example excellence excess excitement exclusiveness expensiveness explanation explosion
+noun: extinction fact failure faintness fairness faithfulness falseness fame family fanciness fear feel feeling feelings fever fiction fight fineness
+noun: fire flatness flavor flavour flood focus fog fogginess food foolishness force foreignness form forwardness freedom freeness freshness
+noun: friendliness friendship fruit fun funniness fuss future gall game gameness garbage gayness generousness gift gifts giggle gladness glory goal
+noun: goals gold goodness gorgeousness gossip gratefulness gravy grayness greatness greed greediness greenness greyness guilt guiltiness handiness
+noun: happiness hardness hardship harmony hastiness hate health healthiness heart heat heaven heaviness help helpfulness hipness hold holiness
+noun: homelessness honesty honor honour hope house houses humanness humor humour hunger hurry idea imagination impact impressiveness improvement
+noun: incorrectness independence inexpensiveness injuries ink inquiry insight inspiration intelligence intenseness interest jam job joke joy judgement
+noun: judgment juiciness junk justice kindliness kindness knowingness knowledge land language laugh laughing laughter lawfulness laziness leisure
+noun: length lesson levelness liberty lie life light lightness line link liquid list liveness look looks looseness loss loudness love loveliness
+noun: lovingness lowness loyalty luck luxury magic mash massiveness meaning meanness meditation melt memory men mess message messiness method mind
+noun: misunderstanding mix moisture money mood moss motivation move movement movie mud murder music mysteriousness mystery nakedness name narrowness
+noun: nastiness naturalness nature need negativeness nervousness niceness night noise noisiness nonsense nothing nothingness number objection
+noun: offensiveness oldness oneness openness opera opportunities opportunity oppression order orderliness ordinariness oxygen pain painfulness paradise
+noun: part passage passiveness pasta peace peacefulness people performance permission person personality persuasiveness phrase picture piece piety pile
+noun: pit pity place places plainness plan pleasantness pleasure poetry point poison politeness pollution pond poorness position positiveness
+noun: possessiveness possibilities possibility poverty power praise preciousness preciseness prejudice preparedness presence pressure pride privacy
+noun: problem problems procrastination product productiveness progressiveness properness prosperity protectiveness protest proudness punishment
+noun: pureness push puzzle quality question quickness quietness quote rain randomness rate rawness reaction realness reason reasonableness reasons
+noun: refusal religion remoteness reply respect rest result richness ridiculousness right rightness ripeness romance room rottenness roughness rubbish
+noun: rudeness rules sacredness sadness safeness safety salad satisfaction sauce scale scare scariness scene scream secret selfishness sensation sense
+noun: sentence separateness seriousness shadow shallowness shame shape sharpness shock shortness shout shyness sickness sigh sign silence silliness
+noun: simpleness sin singing situation size skill skills sleep sleepiness sleeplessness slowness smartness smile smoothness society softness solidness
+noun: something song songs soreness soul sound soup speech speed spiciness spirit sportsmanship start statement stop storm story straightness
+noun: strangeness strength stress strictness struggle stubbornness stupidness style stylishness success suddenness sum summary sunniness sunshine
+noun: superstition supply support supportiveness sureness surprise survival sweat sweetness talent talkativeness taste tastelessness tastiness teamwork
+noun: tears temper tenseness terrorism thankfulness theater theatre thing things threat thriller thunder tidiness tightness time timeliness tiredness
+noun: title tone tools touch trash trick trouble trueness trust trustworthiness truth ugliness uncomfortableness unexpectedness unfairness unfitness
+noun: unfriendliness unhappiness unhealthiness unpleasantness untidiness upset usefulness uselessness vagueness version video videos view vividness
+noun: voice volume want war warmness warmth wars waste wastefulness water way ways weakness weight weirdness wetland wetness whisper wisdom wonder
+noun: wonderfulness word words work worry wrongness yell
