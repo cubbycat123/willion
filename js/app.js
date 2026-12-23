@@ -65,9 +65,11 @@
     const need = range.getBoundingClientRect().width;
     if (need > room) node.style.fontSize = Math.floor((parseFloat(getComputedStyle(node).fontSize) * room) / need * 10) / 10 + "px";
   }
+  // Behind a Perfect word: lines of dots in every direction, turning slowly
+  const RAYS = `<svg class="rays" viewBox="-100 -100 200 200" aria-hidden="true"><path d="${Array.from({ length: 36 }, (_, i) => { const x = Math.cos((i * Math.PI) / 18), y = Math.sin((i * Math.PI) / 18); return `M${(x * 14).toFixed(2)} ${(y * 14).toFixed(2)}L${(x * 100).toFixed(2)} ${(y * 100).toFixed(2)}`; }).join("")}" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".001 3.6"/></svg>`;
   function bookHtml(t, extra) {
     const [first, last] = LEVEL[t];
-    return `<div class="book t${t}">${extra || ""}${svg("t" + t, "mark")}<p class="lock${first ? " two" : ""}">${first ? `<span>${first}</span>` : ""}<b>${last}</b>${t ? `<small>${WS.TIERS[t - 1].points} points</small>` : ""}</p></div>`;
+    return `<div class="book t${t}">${extra || ""}${svg("d" + t, "mark")}<p class="lock${first ? " two" : ""}">${first ? `<span>${first}</span>` : ""}<b>${last}</b>${t ? `<small>${WS.TIERS[t - 1].points} points</small>` : ""}</p></div>`;
   }
 
   /* ---------- how much screen the keyboard leaves us ---------- */
@@ -133,7 +135,7 @@
     if (D.read().section !== section) D.save({ section });
     refreshTitle();
     onResize();
-    if (essays) WS.essay.front(); else demo(0);
+    if (essays) { WS.essay.front(); WS.essay.poster(!calm.matches); } else demo(0);
   }
   // The address decides, so each section can be bookmarked and sent. Without a name it means the words.
   addEventListener("hashchange", () => {
@@ -376,8 +378,8 @@
     const s = SENTENCE[rec.id], scene = $("scene"), card = $("card"), low = rec.tier === 2 ? 2 : 1;
     // The way up. Too Niche and Doesn't Fit are the same level, so a word only ever passes one of them.
     const path = [0].concat([low, 3, 4, 5].slice(0, Math.max(rec.tier && 1, rec.tier - 1)));
-    $("stack").innerHTML = path.map((t) => bookHtml(t, t === 5 ? '<div class="rays"></div>' : "")).join("");
-    $("rail").innerHTML = [5, 4, 3, low].map((t) => `<i class="t${t}">${svg("t" + t)}</i>`).join("") + '<b id="needle"></b>';
+    $("stack").innerHTML = path.map((t) => bookHtml(t, t === 5 ? RAYS : "")).join("");
+    $("rail").innerHTML = [5, 4, 3, low].map((t) => `<i><span class="tile t${t}">${svg("t" + t)}</span></i>`).join("") + '<b id="needle"></b>';
     show("reveal");
     card.classList.remove("up");
     scene.className = "scene t0";
@@ -456,7 +458,7 @@
     if (up) marks.push([end, up - 0.5]);
     Object.assign(climb, { V, end, marks });
     // Set each level's name and the word as large as the space allows.
-    const room = scene.clientWidth - $("rail").offsetWidth;
+    const room = scene.clientWidth - parseFloat(getComputedStyle(scene).getPropertyValue("--rail"));
     document.querySelectorAll("#stack .lock").forEach((n) => {
       n.style.removeProperty("--fs");
       const size = parseFloat(getComputedStyle(n).fontSize);
@@ -470,9 +472,9 @@
   // `h` is how high the word has got, counted in levels: 1.5 is halfway up the second one.
   function place(y, h) {
     $("stack").style.transform = `translate3d(0,${y}px,0)`;
-    const up = (h / 4) * climb.V, half = $("tag").offsetHeight / 2;
-    $("needle").style.transform = `translateY(${-up}px)`;
-    $("tag").style.transform = `translateY(${Math.max(half + 6, Math.min(climb.V - half - 6, climb.V - up))}px)`;
+    const rail = $("rail"), at = rail.offsetHeight * (1 - h / 4), half = $("tag").offsetHeight / 2;
+    $("needle").style.transform = `translateY(${at}px)`;
+    $("tag").style.transform = `translateY(${Math.max(half + 6, Math.min(climb.V - half - 6, rail.offsetTop + at))}px)`;
     const level = Math.min(climb.path.length - 1, Math.max(1, Math.ceil(h))), t = climb.path[level];
     if (t !== climb.tier) {
       if (level > 1 && !climb.landed) WS.sound.floor(t);
@@ -553,7 +555,7 @@
     const sum = totalOf(g.rounds), rank = rankOf(g.rounds), daily = g.mode === "daily";
     show("summary");
     $("verdict").className = "verdict t" + rank.n;
-    $("sMark").setAttribute("href", "#t" + rank.n);
+    $("sMark").setAttribute("href", "#d" + rank.n);
     $("sKind").textContent = daily ? `Daily no. ${g.day}` : "Endless practice";
     $("sRank").innerHTML = "";
     $("sRank").append(el("span", "", twoLines(rank.name)[0] + " "), el("b", "", twoLines(rank.name)[1]));
@@ -731,7 +733,7 @@
     const fit = () => {
       const r = document.createRange();
       r.selectNodeContents(h1);
-      h1.style.setProperty("--ems", (r.getBoundingClientRect().width / parseFloat(getComputedStyle(h1).fontSize)) * 1.01 || 6.12);
+      h1.style.setProperty("--ems", (r.getBoundingClientRect().width / parseFloat(getComputedStyle(h1).fontSize)) * 1.01 || 4.8);
     };
     fit();
     if (document.fonts) document.fonts.ready.then(fit);

@@ -10,8 +10,7 @@
 | [LemmInflect](https://github.com/bjascob/LemmInflect) by Brad Jascob, built on the NIH SPECIALIST Lexicon | Tenses, plurals and comparatives | MIT |
 | [CMU Pronouncing Dictionary](http://www.speech.cs.cmu.edu/cgi-bin/cmudict) | "a" or "an" | BSD style |
 | [LDNOOBW](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words) and [cuss](https://github.com/words/cuss) | Keeping slurs and the crudest words out | CC BY 4.0, MIT |
-| [Besley](https://github.com/indestructible-type/Besley) by Owen Earl | Headlines and scores | SIL Open Font License |
-| [Libre Franklin](https://github.com/impallari/Libre-Franklin) by Impallari Type | Everything else | SIL Open Font License |
+| [Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) by the Schibsted Grotesk Project Authors | All the lettering. The file holds only the characters and weights the page uses | SIL Open Font License |
 
 wordfreq draws on Wikipedia, OpenSubtitles, ParaCrawl, the Leeds Internet Corpus, [Google Books Ngrams](http://books.google.com/ngrams) and the freely available SUBTLEX word lists by Marc Brysbaert and colleagues.
 

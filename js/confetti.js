@@ -1,4 +1,4 @@
-/* Gold leaf, plus the letters of the winning word. */
+/* Gold dots, plus the letters of the winning word. */
 (function () {
   "use strict";
   const WS = (window.WS = window.WS || {});
@@ -23,7 +23,7 @@
       bits.push({
         x: side === 2 ? Math.random() * W : side ? W + 10 : -10, y: side === 2 ? -20 - Math.random() * H * 0.5 : H * (0.55 + Math.random() * 0.25),
         vx: Math.cos(a) * v * (side === 2 ? 0.3 : 0.62), vy: Math.sin(a) * v, r: Math.random() * 6.3, vr: (Math.random() - 0.5) * 9, f: Math.random() * 6.3, vf: 4 + Math.random() * 8,
-        w: letter ? 0 : 6 + Math.random() * 9, h: 9 + Math.random() * 10, letter, size: 20 + Math.random() * 22, c: GOLD[Math.random() * GOLD.length | 0]
+        w: letter ? 0 : 4 + Math.random() * 5, letter, size: 20 + Math.random() * 22, c: GOLD[Math.random() * GOLD.length | 0]
       });
     }
     let raf, t0 = performance.now(), last = t0;
@@ -40,8 +40,8 @@
         if (b.y > H + 40) continue;
         live++;
         g.save(); g.translate(b.x, b.y); g.rotate(b.r);
-        if (b.letter) { g.font = "900 " + b.size + "px Besley, Rockwell, Georgia, serif"; g.fillStyle = "#fffdf2"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(b.letter, 0, 0); }
-        else { const s = Math.cos(b.f); g.scale(1, s); g.fillStyle = s > 0 ? b.c : "#a66f00"; g.fillRect(-b.w / 2, -b.h / 2, b.w, b.h); }
+        if (b.letter) { g.font = "500 " + b.size + 'px "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif'; g.fillStyle = "#fffdf2"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(b.letter, 0, 0); }
+        else { const s = Math.cos(b.f); g.scale(1, s); g.fillStyle = s > 0 ? b.c : "#a66f00"; g.beginPath(); g.arc(0, 0, b.w, 0, 7); g.fill(); }
         g.restore();
       }
       if (age < 4.6 && live) raf = requestAnimationFrame(draw); else end();

@@ -18,7 +18,17 @@ python3 -m http.server 8000
 
 ## Put it online
 
-Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole page is about 730 KB compressed.
+Upload `index.html`, `css/`, `js/`, `data/` and `fonts/` to any static host. The whole page is about 700 KB compressed.
+
+## The look
+
+One typeface, thin lines, and one shape: the round dot. `js/dots.js` draws the pictures made of dots: an even grid on the left, and rows that break out of it and run to the right. In Essays, such rows lead to the words Thesis, Point, Evidence and Analysis, and texts by Shakespeare have the whole picture.
+
+That picture is also in the `art/` folder, 16:9, as an SVG in which every dot is a circle and as a PNG of 3840 × 2160. This draws both again. With a number, it draws another set of rows and saves them under their own name:
+
+```bash
+node tools/dots.mjs 12
+```
 
 ## Settings
 
@@ -183,7 +193,7 @@ A word the judge has never heard of isn't in the dictionary yet. Add it to `tool
 npm install && npm test
 ```
 
-They cover the judge, the categories and meanings, the daily deal, saved progress, the writing coach and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
+They cover the judge, the categories and meanings, the daily deal, saved progress, the writing coach, the dot pictures and the server. The server tests use a stand-in for the Anthropic API, so they need no key and cost nothing.
 
 ## Rebuild the word data
 

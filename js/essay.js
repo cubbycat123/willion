@@ -12,7 +12,7 @@
   let asking = null;                // a judgment on its way: { stop, at, job, seen, shown, result }
   let sorting = null;               // a paragraph the coach is sorting into its parts
   let warned = null;                // a text the student has been warned about and may now send anyway
-  let timer = 0, waitTimer = 0, demoTimer = 0, saveTimer = 0;
+  let timer = 0, waitTimer = 0, saveTimer = 0;
 
   /* ---------- a piece of writing ----------
      { id, text | work + question + lines, parts, at, done }. `text` is the id of a practice text.
@@ -80,35 +80,40 @@
   const nameOf = (i) => PARTS[piece.parts[i].kind].name + (paragraphOf(i) ? " " + (paragraphOf(i) + 1) : "");
   function book(n, name, small, art) {
     const [first, last] = name.includes(" ") ? app.twoLines(name) : ["", name];
-    return `<div class="book t${n}">${svg(art || "t" + n, "mark")}<p class="lock">${first ? `<span>${first}</span>` : ""}<b>${last}</b><small>${small}</small></p></div>`;
+    return `<div class="book t${n}">${svg(art || "d" + n, "mark")}<p class="lock">${first ? `<span>${first}</span>` : ""}<b>${last}</b><small>${small}</small></p></div>`;
   }
 
   /* ---------- the Essays section of the title ---------- */
-  // What a student's paragraph goes through: every part starts somewhere and climbs
-  const CLIMB = [[3, 0, 0, 0], [5, 0, 0, 0], [5, 4, 0, 0], [5, 4, 3, 0], [5, 4, 5, 0], [5, 4, 5, 3], [5, 4, 5, 4], [5, 4, 5, 5]];
-  function bars(i) {
-    clearTimeout(demoTimer);
-    const box = $("posterEssay"), still = app.calm.matches, now = still ? [5, 4, 3, 5] : CLIMB[i];
-    if (!box.firstChild) ORDER.forEach((k) => {
-      const b = el("div", "bar t0"), p = el("p");
-      p.append(el("b", "", PARTS[k].name), el("span", "", PARTS[k].short));
-      b.append(p, el("em"));
-      b.insertAdjacentHTML("afterbegin", svg("t0", "mark"));
-      box.append(b);
+  // Rows of dots leave the crowd, and at the end of four of them stand the parts of a paragraph.
+  // The others run between the words: how far, for the rows above, between and below them (0: that row stays where it is)
+  const LOOSE = [[0.34, 0, 0.62, 0.2, 0], [1, 0, 0.38, 0, 0.7, 0.24], [0.56, 0, 1, 0.42, 0, 0.3], [0.8, 0, 0.3, 0, 1, 0.5], [0.26, 0, 0.5, 0.9, 0]];
+  function poster(move) {
+    const box = $("posterEssay"), w = box.clientWidth, h = box.clientHeight;
+    if (!w || !h || (WS.dots.same(box) && !move)) return;
+    if (!box.querySelector(".bit")) ORDER.forEach((k) => { const p = el("p", "bit"); p.append(el("b", "", PARTS[k].name), el("span", "", PARTS[k].short)); box.append(p); });
+    const bits = Array.from(box.querySelectorAll(".bit")), size = parseFloat(getComputedStyle(bits[0].firstChild).fontSize);
+    const pitch = WS.dots.whole(Math.min(14, Math.max(7.5, h / 27))), cols = Math.ceil(w / pitch), rows = Math.floor(h / pitch + 0.2);
+    const edge = Math.round(cols * 0.31), stand = Math.round(cols * 0.56), room = cols - edge;
+    const at = bits.map((_, i) => Math.round(((i + 0.5) * rows) / 4 - 0.5)), above = Math.ceil((size * 0.5) / pitch), below = Math.ceil((bits[0].offsetHeight - size * 0.55) / pitch), runs = [], count = [0, 0, 0, 0, 0];
+    for (let r = 0; r < rows; r++) {
+      const i = at.indexOf(r), gap = at.filter((x) => x < r).length, near = at.some((x) => r >= x - above && r <= x + below);
+      const far = near ? 0 : LOOSE[gap][count[gap]++ % LOOSE[gap].length];
+      if (i >= 0) runs.push([r, 0, edge - 3], [r, edge, stand - 2]);
+      else if (far) runs.push([r, 0, edge - 1 - (r % 3)], [r, edge + ((r * 2) % 3), Math.min(cols - 1, edge + Math.round(far * room))]);
+      else runs.push([r, 0, edge - 1]);
+    }
+    bits.forEach((p, i) => {
+      p.style.left = stand * pitch + "px";
+      p.style.top = (at[i] + 0.5) * pitch + "px";
+      p.classList.toggle("on", !move);
     });
-    Array.from(box.children).forEach((b, k) => {
-      b.className = "bar t" + now[k];
-      b.querySelector("em").textContent = now[k] ? LEVELS[now[k] - 1].name : "";
-      b.querySelector("use").setAttribute("href", "#t" + now[k]);
-      b.querySelector("svg").style.visibility = now[k] ? "" : "hidden";
-    });
-    if (!still) demoTimer = setTimeout(() => bars((i + 1) % CLIMB.length), i === CLIMB.length - 1 ? 4200 : 1500);
+    WS.dots.draw(box, { runs, pitch, edge, move, arrived: (r) => { const i = at.indexOf(r); if (i >= 0) bits[i].classList.add("on"); } });
   }
   let all = false;                  // the whole list, or only the newest
   function front() {
     const list = shelf(), open = list.find((p) => !p.done), t = offer();
     $("esPitch").textContent = K.on ? "The AI coach checks every part and helps you do better." : "Go one step at a time, with a checklist for every part.";
-    $("esNote").textContent = K.route === "claude" ? "The coach is Claude, on your own account." : K.on ? "" : "No AI is connected here, so you check your own work.";
+    $("esNote").textContent = K.route === "claude" ? "The coach is Claude, on your own account." : K.on ? "" : "There is no AI here, so you are the coach.";
     $("esNote").hidden = !$("esNote").textContent;
     $("chCoach").hidden = !K.on;
     $("chWho").textContent = K.on ? `The coach is Claude, an AI made by Anthropic. It can be wrong, so check your quotes in the book, and listen to your teacher first. Your writing is saved only in this browser. When you press Check It, Claude reads it.${K.route === "claude" ? " That counts toward your own Claude usage." : ""}`
@@ -129,7 +134,6 @@
       b.append(row, el("b", "", a.title || a.question), el("span", "", !p.done ? `${PARTS[p.parts[p.at].kind].name} is next` : s.judged ? `${s.sum} out of ${s.max}` : `${s.met} of ${s.checks} checks`));
       const li = el("li"); li.append(b); $("shelfList").append(li);
     });
-    bars(0);
   }
 
   /* ---------- the text ---------- */
@@ -212,9 +216,12 @@
     $("rdKind").textContent = t === today() ? "Today’s text" : "Practice text";
     page($("rdPage"), piece);
     $("rdAsk").textContent = t.question;
+    $("rdArt").hidden = t.author !== "William Shakespeare";
     app.show("read");
+    art(!app.calm.matches);
     $("rdPage").firstChild.focus({ preventScroll: true });
   }
+  function art(move) { if (!$("rdArt").hidden) WS.dots.shakespeare($("rdArt"), move); }
 
   /* ---------- the student's own topic ---------- */
   const FORM = ["ownWork", "ownAsk", "ownLines", "ownDraft"];
@@ -588,7 +595,7 @@
     openMark(job);
     clearInterval(waitTimer);
     $("mStage").className = "stage self";
-    $("mStack").innerHTML = book(0, "Your turn", `Check your ${name} yourself.`, "t-own");
+    $("mStack").innerHTML = book(0, "Your turn", `Check your ${name} yourself.`, "d-own");
     $("mCard").className = "ruling self";
     $("mSay").textContent = "";
     $("mWhy").textContent = why || "";
@@ -645,7 +652,7 @@
     piece.done = true;
     keep();
     $("pField").className = "verdict " + (n ? "t" + n : "self");
-    $("pMark").setAttribute("href", n ? "#t" + n : "#t-own");
+    $("pMark").setAttribute("href", n ? "#d" + n : "#d-own");
     $("pKind").textContent = a.title || a.question;
     $("pTotal").textContent = s.judged ? s.sum : s.met;
     $("pMax").textContent = s.judged ? `out of ${s.max}` : `of ${s.checks} checks`;
@@ -682,12 +689,13 @@
 
   /* ---------- wiring ---------- */
   function resize(screen) {
+    if (screen === "title" && !$("posterEssay").hidden) poster(false);
+    if (screen === "read") art(false);
     if (screen === "mark") $("mStage").style.setProperty("--ph", $("mStage").clientHeight + "px");
     if (screen === "write") { box.style.height = "auto"; box.style.height = box.scrollHeight + 4 + "px"; }
   }
   function rest() {                        // leaving our screens
     if (!app) return;
-    clearTimeout(demoTimer);
     quiet();
     const p = piece;
     if (p && p.parts.length > 4 && p.parts.slice(-3).every((x) => !x.text.trim())) { p.parts.length -= 3; p.at = p.parts.length - 1; }
@@ -738,7 +746,7 @@
   }
 
   WS.essay = {
-    start, front, rest, resize, shareText, essayText: () => essay(piece),
+    start, front, poster, rest, resize, shareText, essayText: () => essay(piece),
     // A new version of the page reloads it. These two bring the student back to the same sentence.
     where() {
       const s = app && app.screen;

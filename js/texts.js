@@ -26,16 +26,25 @@ Signifying nothing.`,
     }
   },
   {
-    id: "frankenstein", title: "Frankenstein", author: "Mary Shelley", from: "Chapter 10",
-    intro: "The creature finds Victor Frankenstein, the man who made him and then ran away.",
-    text: `Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.`,
-    words: [["bliss", "great happiness"], ["irrevocably", "in a way that can never change"], ["benevolent", "kind"], ["misery", "great unhappiness"], ["fiend", "a cruel, evil creature"]],
-    question: "Who is to blame for what the creature becomes?",
+    id: "caesar", title: "Julius Caesar", author: "William Shakespeare", from: "Act 3, scene 2", verse: true,
+    intro: "Brutus has helped to kill Caesar. Antony was Caesar’s friend, and he speaks to the crowd at the funeral.",
+    text: `He was my friend, faithful and just to me;
+But Brutus says he was ambitious,
+And Brutus is an honourable man.
+He hath brought many captives home to Rome,
+Whose ransoms did the general coffers fill.
+Did this in Caesar seem ambitious?
+When that the poor have cried, Caesar hath wept;
+Ambition should be made of sterner stuff.
+Yet Brutus says he was ambitious,
+And Brutus is an honourable man.`,
+    words: [["ambitious", "wanting power very much"], ["honourable", "honest and good"], ["captives", "prisoners"], ["ransoms", "money paid to free prisoners"], ["general coffers", "the city’s money"], ["sterner", "harder"]],
+    question: "How does Antony turn the crowd against Brutus?",
     example: {
-      thesis: "In Frankenstein, Mary Shelley gives the creature the voice of an abandoned child to show that people often learn cruelty from those who should have cared for them.",
-      point: "The creature says that he was good until his maker turned him away.",
-      evidence: "He tells Victor, “I was benevolent and good; misery made me a fiend.”",
-      analysis: "The sentence is split in two, with “good” on one side and “fiend” on the other, and only “misery” stands between them. The verb “made” matters too, because Victor is the one who makes things in this novel. Shelley uses it to hand the blame back to him: he made the body, and then his rejection made the monster."
+      thesis: "In Julius Caesar, William Shakespeare lets Antony repeat kind words about Brutus until they sound like insults, which shows that a clever speaker can turn a crowd without one open attack.",
+      point: "Antony praises Brutus so often that the praise stops sounding true.",
+      evidence: "Each time he gives an example of Caesar’s kindness, he adds that “Brutus is an honourable man.”",
+      analysis: "The first time, “honourable” sounds polite. By the second time, the crowd has just heard that Caesar “wept” for the poor, so the word no longer fits the man who killed him. Antony never calls Brutus a liar. He lets the listeners reach that idea alone, and people hold on to an idea harder when they think it is their own."
     }
   },
   {
@@ -65,25 +74,16 @@ It asked a crumb of me.`,
     }
   },
   {
-    id: "caesar", title: "Julius Caesar", author: "William Shakespeare", from: "Act 3, scene 2", verse: true,
-    intro: "Brutus has helped to kill Caesar. Antony was Caesar’s friend, and he speaks to the crowd at the funeral.",
-    text: `He was my friend, faithful and just to me;
-But Brutus says he was ambitious,
-And Brutus is an honourable man.
-He hath brought many captives home to Rome,
-Whose ransoms did the general coffers fill.
-Did this in Caesar seem ambitious?
-When that the poor have cried, Caesar hath wept;
-Ambition should be made of sterner stuff.
-Yet Brutus says he was ambitious,
-And Brutus is an honourable man.`,
-    words: [["ambitious", "wanting power very much"], ["honourable", "honest and good"], ["captives", "prisoners"], ["ransoms", "money paid to free prisoners"], ["general coffers", "the city’s money"], ["sterner", "harder"]],
-    question: "How does Antony turn the crowd against Brutus?",
+    id: "frankenstein", title: "Frankenstein", author: "Mary Shelley", from: "Chapter 10",
+    intro: "The creature finds Victor Frankenstein, the man who made him and then ran away.",
+    text: `Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.`,
+    words: [["bliss", "great happiness"], ["irrevocably", "in a way that can never change"], ["benevolent", "kind"], ["misery", "great unhappiness"], ["fiend", "a cruel, evil creature"]],
+    question: "Who is to blame for what the creature becomes?",
     example: {
-      thesis: "In Julius Caesar, William Shakespeare lets Antony repeat kind words about Brutus until they sound like insults, which shows that a clever speaker can turn a crowd without one open attack.",
-      point: "Antony praises Brutus so often that the praise stops sounding true.",
-      evidence: "Each time he gives an example of Caesar’s kindness, he adds that “Brutus is an honourable man.”",
-      analysis: "The first time, “honourable” sounds polite. By the second time, the crowd has just heard that Caesar “wept” for the poor, so the word no longer fits the man who killed him. Antony never calls Brutus a liar. He lets the listeners reach that idea alone, and people hold on to an idea harder when they think it is their own."
+      thesis: "In Frankenstein, Mary Shelley gives the creature the voice of an abandoned child to show that people often learn cruelty from those who should have cared for them.",
+      point: "The creature says that he was good until his maker turned him away.",
+      evidence: "He tells Victor, “I was benevolent and good; misery made me a fiend.”",
+      analysis: "The sentence is split in two, with “good” on one side and “fiend” on the other, and only “misery” stands between them. The verb “made” matters too, because Victor is the one who makes things in this novel. Shelley uses it to hand the blame back to him: he made the body, and then his rejection made the monster."
     }
   },
   {

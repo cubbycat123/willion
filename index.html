@@ -7,9 +7,9 @@
 <meta name="description" content="Learn English one sentence at a time. Fill in the blank with the strongest word that fits, or write a thesis and a PEA paragraph with an AI coach.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#17171a" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f4553d' d='M2 21h6v9H2z'/%3E%3Cpath fill='%2358b6f5' d='M9.300 15h6v15h-6z'/%3E%3Cpath fill='%2315141b' d='M16.700 8.500h6V30h-6z'/%3E%3Cpath fill='%23ffc526' d='M24 2h6v28h-6z'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16'/%3E%3Cpath d='M9 9h.01M9 16h.01M16 16h.01M23 16h.01M9 23h.01M16 23h.01' stroke='%23fff' stroke-width='5.7' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/essay.css">
 </head>
@@ -23,6 +23,14 @@
   <symbol id="t4" viewBox="0 0 48 48"><path fill="currentColor" d="M24 2C14.300 2 7.500 8.900 7.500 17.800c0 6 3 9.700 6.100 13.100 1.700 1.900 2.700 3.300 2.900 5.600h15c.2-2.300 1.200-3.700 2.900-5.600 3.100-3.400 6.100-7.100 6.100-13.100C40.500 8.900 33.700 2 24 2z"/><path fill="currentColor" d="M16.500 38.500h15V42h-15zM19.500 44h9v2.500h-9z"/><path d="M17.500 19l6.500 5.500 6.500-5.500M24 24.500v12" fill="none" stroke="var(--hole)" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   <symbol id="t5" viewBox="0 0 48 48"><circle cx="24" cy="24" r="21.500" fill="currentColor"/><circle cx="24" cy="24" r="15.200" fill="var(--hole)"/><circle cx="24" cy="24" r="9.600" fill="currentColor"/><circle cx="24" cy="24" r="3.800" fill="var(--hole)"/></symbol>
   <symbol id="t-own" viewBox="0 0 48 48"><path d="M7 25.500l11.500 11.500L41 12.500" fill="none" stroke="currentColor" stroke-width="8.400"/></symbol>
+  <!-- The same marks, large, as pictures made of dots -->
+  <symbol id="d0" viewBox="-.5 -.5 32 32"><path d="M12 1h7.1M12 2h7.1M12 3h7.1M12 4h7.1M13 6h5.1M24 6h1.1M10 7h11.1M23 7h3.1M9 8h13.1M24 8h2.1M8 9h17.1M7 10h7.1M17 10h7.1M6 11h8.1M17 11h8.1M5 12h9.1M17 12h9.1M5 13h9.1M17 13h9.1M5 14h9.1M17 14h9.1M4 15h10.1M17 15h10.1M4 16h10.1M17 16h10.1M4 17h10.1M17 17h10.1M4 18h10.1M19 18h8.1M4 19h11.1M20 19h7.1M4 20h12.1M22 20h5.1M5 21h13.1M22 21h4.1M5 22h14.1M21 22h5.1M5 23h21.1M6 24h19.1M7 25h17.1M8 26h15.1M9 27h13.1M10 28h11.1M13 29h5.1" fill="none" stroke="currentColor" stroke-width=".68" stroke-linecap="round" stroke-dasharray=".001 .999"/></symbol>
+  <symbol id="d1" viewBox="-.5 -.5 32 32"><path d="M12 3h4.1M11 4h6.1M10 5h7.1M10 6h8.1M10 7h8.1M10 8h7.1M11 9h6.1M5 10h18.1M5 11h18.1M5 12h18.1M5 13h18.1M5 14h18.1M5 15h18.1M26 15h1.1M10 16h19.1M11 17h19.1M11 18h19.1M11 19h19.1M11 20h19.1M11 21h19.1M10 22h19.1M5 23h1.1M8 23h3.1M17 23h6.1M25 23h3.1M5 24h5.1M18 24h5.1M5 25h5.1M18 25h5.1M5 26h4.1M18 26h5.1M5 27h4.1M18 27h5.1M5 28h5.1M18 28h5.1" fill="none" stroke="currentColor" stroke-width=".68" stroke-linecap="round" stroke-dasharray=".001 .999"/></symbol>
+  <symbol id="d2" viewBox="-.5 -.5 32 32"><path d="M13 2h6.1M11 3h10.1M9 4h13.1M8 5h15.1M8 6h16.1M7 7h7.1M17 7h7.1M7 8h5.1M19 8h6.1M6 9h5.1M20 9h5.1M6 10h5.1M21 10h4.1M6 11h5.1M21 11h4.1M20 12h5.1M20 13h5.1M18 14h6.1M17 15h7.1M16 16h7.1M15 17h7.1M15 18h6.1M15 19h5.1M14 20h5.1M14 21h5.1M14 25h4.1M14 26h5.1M14 27h5.1M14 28h5.1M14 29h4.1M15 30h2.1" fill="none" stroke="currentColor" stroke-width=".68" stroke-linecap="round" stroke-dasharray=".001 .999"/></symbol>
+  <symbol id="d3" viewBox="-.5 -.5 32 32"><path d="M5 3h21.1M3 4h25.1M2 5h27.1M2 6h27.1M2 7h27.1M2 8h27.1M2 9h27.1M2 10h27.1M2 11h6.1M10 11h11.1M23 11h6.1M2 12h4.1M11 12h2.1M18 12h2.1M25 12h4.1M2 13h4.1M12 13h1.1M18 13h1.1M25 13h4.1M2 14h4.1M11 14h2.1M18 14h2.1M25 14h4.1M2 15h5.1M11 15h3.1M17 15h3.1M24 15h5.1M2 16h27.1M2 17h27.1M2 18h27.1M2 19h27.1M2 20h27.1M2 21h27.1M3 22h25.1M4 23h23.1M9 24h6.1M9 25h5.1M9 26h3.1M9 27h2.1M9 28h1.1M9 29h.1" fill="none" stroke="currentColor" stroke-width=".68" stroke-linecap="round" stroke-dasharray=".001 .999"/></symbol>
+  <symbol id="d4" viewBox="-.5 -.5 32 32"><path d="M15 1h1.1M11 2h9.1M9 3h13.1M8 4h15.1M7 5h17.1M7 6h17.1M6 7h19.1M6 8h19.1M5 9h21.1M5 10h21.1M5 11h21.1M5 12h5.1M13 12h5.1M21 12h5.1M5 13h5.1M14 13h3.1M21 13h5.1M5 14h6.1M15 14h1.1M20 14h6.1M6 15h6.1M19 15h6.1M6 16h8.1M17 16h8.1M7 17h7.1M17 17h7.1M7 18h7.1M17 18h7.1M8 19h6.1M17 19h6.1M9 20h5.1M17 20h5.1M10 21h4.1M17 21h4.1M11 22h3.1M17 22h3.1M11 23h3.1M17 23h3.1M11 26h9.1M11 27h9.1M13 29h5.1M13 30h5.1" fill="none" stroke="currentColor" stroke-width=".68" stroke-linecap="round" stroke-dasharray=".001 .999"/></symbol>
+  <symbol id="d5" viewBox="-.5 -.5 32 32"><path d="M11 2h9.1M9 3h13.1M8 4h15.1M6 5h19.1M5 6h6.1M20 6h6.1M5 7h4.1M22 7h4.1M4 8h4.1M23 8h4.1M3 9h4.1M24 9h4.1M3 10h3.1M13 10h5.1M25 10h3.1M2 11h4.1M12 11h7.1M25 11h4.1M2 12h3.1M11 12h9.1M26 12h3.1M2 13h3.1M10 13h4.1M17 13h4.1M26 13h3.1M2 14h3.1M10 14h3.1M18 14h3.1M26 14h3.1M2 15h3.1M10 15h2.1M19 15h2.1M26 15h3.1M2 16h3.1M10 16h2.1M19 16h2.1M26 16h3.1M2 17h3.1M10 17h3.1M18 17h3.1M26 17h3.1M2 18h3.1M10 18h4.1M17 18h4.1M26 18h3.1M2 19h3.1M11 19h9.1M26 19h3.1M2 20h4.1M12 20h7.1M25 20h4.1M3 21h3.1M13 21h5.1M25 21h3.1M3 22h4.1M24 22h4.1M4 23h4.1M23 23h4.1M5 24h4.1M22 24h4.1M5 25h6.1M20 25h6.1M6 26h19.1M8 27h15.1M9 28h13.1M11 29h9.1" fill="none" stroke="currentColor" stroke-width=".68" stroke-linecap="round" stroke-dasharray=".001 .999"/></symbol>
+  <symbol id="d-own" viewBox="-.5 -.5 32 32"><path d="M24 7h1.1M23 8h3.1M23 9h4.1M22 10h6.1M21 11h6.1M20 12h6.1M19 13h6.1M18 14h6.1M6 15h.1M17 15h6.1M5 16h2.1M16 16h6.1M4 17h4.1M15 17h7.1M3 18h6.1M14 18h7.1M3 19h7.1M13 19h7.1M4 20h15.1M5 21h13.1M6 22h11.1M7 23h9.1M8 24h7.1M9 25h5.1M10 26h3.1M11 27h1.1" fill="none" stroke="currentColor" stroke-width=".68" stroke-linecap="round" stroke-dasharray=".001 .999"/></symbol>
   <symbol id="i-on" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM15.500 9a4 4 0 010 6M18 6.500a7.700 7.700 0 010 11"/></symbol>
   <symbol id="i-off" viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500zM16 9.500l5 5M21 9.500l-5 5"/></symbol>
   <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M9.600 9.600a2.500 2.500 0 114 2c-1 .7-1.600 1.200-1.600 2.300M12 16.800v.1"/></symbol>
@@ -53,7 +61,7 @@
       <div class="stack" id="posterStack"></div>
       <p class="demo">Grandma <span class="blank"><b id="demoWord"></b></span> across the dance floor.</p>
     </div>
-    <div class="poster bars" id="posterEssay" aria-hidden="true" hidden></div>
+    <div class="poster dots" id="posterEssay" aria-hidden="true" hidden></div>
     <div class="front" id="frontWords">
       <p class="issue" id="dateline">Daily no. 1</p>
       <p class="pitch">Learn English one sentence at a time. <span>Fill in the blank with the strongest word that fits. You have <i data-seconds>20</i> seconds.</span></p>
@@ -145,7 +153,7 @@
   <!-- Summary -->
   <main id="summary" class="screen" hidden>
     <div class="verdict t1" id="verdict">
-      <svg class="mark" aria-hidden="true"><use id="sMark" href="#t1"/></svg>
+      <svg class="mark" aria-hidden="true"><use id="sMark" href="#d1"/></svg>
       <p class="kind" id="sKind">Daily no. 1</p>
       <p class="total"><b id="sTotal">0</b> <span id="sMax">out of 500</span></p>
       <h2 class="lock" id="sRank"></h2>
@@ -168,6 +176,7 @@
     <header class="head">
       <div class="deskTop"><button type="button" class="icon" data-act="essays" aria-label="Back to Essays"><svg><use href="#i-back"/></svg></button><p id="rdKind">Today’s text</p><button type="button" class="icon" data-act="coachHelp" aria-label="How the coach works"><svg><use href="#i-help"/></svg></button></div>
     </header>
+    <div class="dots" id="rdArt" aria-hidden="true" hidden></div>
     <section class="page" id="rdPage" aria-label="The text"></section>
     <section class="work">
       <h2 class="question" id="rdAsk" tabindex="-1"></h2>
@@ -249,7 +258,7 @@
   <!-- Essay coach: the finished paragraph -->
   <main id="paper" class="screen" hidden>
     <div class="verdict t1" id="pField">
-      <svg class="mark" aria-hidden="true"><use id="pMark" href="#t1"/></svg>
+      <svg class="mark" aria-hidden="true"><use id="pMark" href="#d1"/></svg>
       <p class="kind" id="pKind"></p>
       <p class="total"><b id="pTotal">0</b> <span id="pMax">out of 400</span></p>
       <h2 class="lock" id="pRank" tabindex="-1"></h2>
@@ -304,6 +313,7 @@
 <script src="js/store.js"></script>
 <script src="js/sound.js"></script>
 <script src="js/confetti.js"></script>
+<script src="js/dots.js"></script>
 <script src="js/appeal.js"></script>
 <script src="js/texts.js"></script>
 <script src="js/coach.js"></script>
